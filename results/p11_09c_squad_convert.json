@@ -1,0 +1,50 @@
+{
+  "experiment": "P11-09C",
+  "dataset": "real-jiakai/chinese-squadv2",
+  "revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+  "model_tokenizer": "models/base/Qwen3-0.6B",
+  "maximum_length": 1024,
+  "sample_count": 80,
+  "format_pass_count": 80,
+  "format_review_count": 0,
+  "splits": [
+    {
+      "split": "train",
+      "sample_count": 60,
+      "label_counts": {
+        "UNANSWERABLE": 30,
+        "ANSWERABLE": 30
+      },
+      "format_counts": {
+        "PASS": 60
+      },
+      "min_tokens": 207,
+      "max_tokens": 489,
+      "mean_tokens": 289.3833333333333,
+      "output_file": "data/processed/public_quarantine/squad_train_candidate.jsonl",
+      "output_sha256": "cc8594ba850f98ea035429fc70661297447cc34e567cd10b4961907451873fe0",
+      "training_enabled": false
+    },
+    {
+      "split": "validation",
+      "sample_count": 20,
+      "label_counts": {
+        "ANSWERABLE": 10,
+        "UNANSWERABLE": 10
+      },
+      "format_counts": {
+        "PASS": 20
+      },
+      "min_tokens": 202,
+      "max_tokens": 498,
+      "mean_tokens": 284.35,
+      "output_file": "data/processed/public_quarantine/squad_validation_candidate.jsonl",
+      "output_sha256": "bf5648bf36264b397f62ab289fe6c77945a1848d5e5b48cbf385b1da2dd6fb2f",
+      "training_enabled": false
+    }
+  ],
+  "semantic_review": "PENDING",
+  "license_review": "REVIEW_REQUIRED",
+  "training_enabled": false,
+  "status": "CONVERSION_COMPLETED"
+}

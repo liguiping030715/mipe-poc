@@ -1,0 +1,50 @@
+Browser tab: 1, Title: "MIPE 商用密码辅助评估", URL: "http://localhost:8501/".
+0 AXWebArea MIPE 商用密码辅助评估, URL: localhost:8501/
+	1 container
+		3 container
+			4 link Description: Skip to main content, Value: localhost:8501/#stMain
+			5 container Description: Sidebar, ID: stSidebar
+				6 container
+					46 button (expanded) Description: Collapse sidebar, Secondary Actions: Collapse
+					7 heading MIPE, Value: 1
+						8 text MIPE
+					9 text 商用密码应用安全性辅助评估
+					10 text 模拟项目 · 本地单用户PoC
+					11 Description: 业务功能, ID: react-aria2634024872-:r5:
+						12 container
+							13 radio button (settable, integer) Description: 项目概览, Value: 0
+							14 text 项目概览
+						15 container
+							16 radio button (settable, integer) Description: 密评知识问答, Value: 0
+							17 text 密评知识问答
+						18 container
+							19 radio button (settable, integer) Description: 证据辅助核查, Value: 0
+							20 text 证据辅助核查
+						21 container
+							22 radio button (settable, integer) Description: 缺陷辅助判定, Value: 0
+							23 text 缺陷辅助判定
+						24 container
+							25 radio button (settable, integer) Description: 报告辅助生成, Value: 1
+							26 text 报告辅助生成
+					27 text 项目编号
+					28 text PROJECT-DEMO-001
+					29 text 模型：Qwen3-0.6B M3
+					30 text 知识库：PostgreSQL 18.6
+					31 text 向量检索：pgvector 0.8.1
+					32 text 混合检索：BM25 + BGE + RRF
+					33 button 清空当前证据
+						34 text 清空当前证据
+			35 container
+				36 button Deploy
+				37 pop up button (collapsed) Description: Main menu, Secondary Actions: Expand
+			38 container stMain
+				39 heading 商用密码应用安全性辅助评估系统, Value: 1, ID: 3a72edd7
+					40 text 商用密码应用安全性辅助评估系统
+					41 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#3a72edd7
+				42 text 本系统仅用于模拟工程验证。知识、规则及审核记录不构成正式密评依据。请勿上传未经授权的实际项目材料。
+				43 heading 辅助评估报告, Value: 3, ID: 2948e3c6
+					44 text 辅助评估报告
+					45 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#2948e3c6
+				47 text 请先完成缺陷辅助判定
+
+The focused UI element is 25 radio button (settable, integer) Description: 报告辅助生成, Value: 1

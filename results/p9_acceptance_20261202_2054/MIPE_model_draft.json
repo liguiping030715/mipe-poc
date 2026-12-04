@@ -1,0 +1,12 @@
+{
+  "contract": "REVIEW_REQUIRED",
+  "semantic_review": "UNVERIFIED",
+  "inference": {
+    "response": "{\n  \"status\": \"UNKNOWN\",\n  \"defect_refs\": [\n    {\n      \"ref\": \"D1\",\n      \"对象\": \"DB-04\",\n      \"检查项\": \"存储加密配置\",\n      \"期望\": true,\n      \"实际\": false\n    }\n  ],\n  \"pending_refs\": [\n    {\n      \"ref\": \"P1\",\n      \"对象\": \"DB-01\",\n      \"缺少核查\": [\"算法及使用方式\", \"密钥管理\"]\n    },\n    {\n      \"ref\": \"P2\",\n      \"对象\": \"DB-02\",\n      \"缺少核查\": [\"算法及使用方式\", \"密钥管理\"]\n    },\n    {\n      \"ref\": \"P3\",\n      \"对象\": \"DB-03\",\n      \"缺少核查\": [\"算法及使用方式\", \"密钥管理\"]\n    },\n    {\n      \"ref\": \"P4\",\n      \"对象\": \"DB-04\",\n      \"缺少核查\": [\"算法及使用方式\", \"密钥管理\"]\n    }\n  ],\n  \"draft\": \"待核查事项需补充相关证据并重新核查。\"\n}",
+    "prompt_tokens": 417,
+    "generated_tokens": 240,
+    "inference_seconds": 6.5382,
+    "peak_allocated_mib": 1230.83
+  },
+  "validation_error": "Invalid reference type"
+}

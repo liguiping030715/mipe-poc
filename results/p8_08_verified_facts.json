@@ -1,0 +1,54 @@
+[
+  {
+    "evidence_id": "EV-f3da309cac76eceddf6d398a4b1e9cfe4cb6dd24c59e5eecfe7510ecc525205f",
+    "candidate_id": "f3da309cac76eceddf6d398a4b1e9cfe4cb6dd24c59e5eecfe7510ecc525205f",
+    "project_id": "PROJECT-DEMO-001",
+    "object_id": "DB-01",
+    "evidence_type": "E01",
+    "field": "encryption_enabled",
+    "value": true,
+    "verified": true,
+    "reviewer_id": "DEMO-REVIEWER",
+    "review_mode": "synthetic_demo",
+    "source_ref": "DOC-003/3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8/Sheet:Database!A2;Sheet:Database!B2"
+  },
+  {
+    "evidence_id": "EV-122829d7cd9800a7a580c32031af6319c26592959dcd0957bb841748af9a32ea",
+    "candidate_id": "122829d7cd9800a7a580c32031af6319c26592959dcd0957bb841748af9a32ea",
+    "project_id": "PROJECT-DEMO-001",
+    "object_id": "DB-02",
+    "evidence_type": "E01",
+    "field": "encryption_enabled",
+    "value": true,
+    "verified": true,
+    "reviewer_id": "DEMO-REVIEWER",
+    "review_mode": "synthetic_demo",
+    "source_ref": "DOC-003/3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8/Sheet:Database!A3;Sheet:Database!B3"
+  },
+  {
+    "evidence_id": "EV-be676aff2df838a705e27df1a5e7385c4b44f7fb18e6852f73ddd26107593648",
+    "candidate_id": "be676aff2df838a705e27df1a5e7385c4b44f7fb18e6852f73ddd26107593648",
+    "project_id": "PROJECT-DEMO-001",
+    "object_id": "DB-03",
+    "evidence_type": "E01",
+    "field": "encryption_enabled",
+    "value": true,
+    "verified": true,
+    "reviewer_id": "DEMO-REVIEWER",
+    "review_mode": "synthetic_demo",
+    "source_ref": "DOC-003/3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8/Sheet:Database!A4;Sheet:Database!B4"
+  },
+  {
+    "evidence_id": "EV-093f89ad9294e07f399e0fd1958d8ad34baa5a783b6d9ae5250278af23f05ee2",
+    "candidate_id": "093f89ad9294e07f399e0fd1958d8ad34baa5a783b6d9ae5250278af23f05ee2",
+    "project_id": "PROJECT-DEMO-001",
+    "object_id": "DB-04",
+    "evidence_type": "E01",
+    "field": "encryption_enabled",
+    "value": false,
+    "verified": true,
+    "reviewer_id": "DEMO-REVIEWER",
+    "review_mode": "synthetic_demo",
+    "source_ref": "DOC-003/3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8/Sheet:Database!A5;Sheet:Database!B5"
+  }
+]

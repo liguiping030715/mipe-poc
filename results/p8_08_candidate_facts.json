@@ -1,0 +1,467 @@
+[
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "DOC-001",
+    "filename": "inspection_report.pdf",
+    "file_sha256": "5740c0d4020c37e9b99af2129a8f67d8ab6854f9277f5f8d70b95990fa0de2a1",
+    "object_id": "DB-01",
+    "field": "encryption_enabled",
+    "value": true,
+    "semantic_type": "INSPECTION_DECLARATION",
+    "source_blocks": [
+      {
+        "block_id": "DOC-001-B0001",
+        "location": "Page:1",
+        "content": "Synthetic inspection report\nObject: DB-01\nEncryption configuration: enabled\nAlgorithm: SM4"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "fab6fc4f0bc3dd815bdde1b6c50edfd2a06c4226f0677dba4c40beb28ed9c7c3"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "DOC-001",
+    "filename": "inspection_report.pdf",
+    "file_sha256": "5740c0d4020c37e9b99af2129a8f67d8ab6854f9277f5f8d70b95990fa0de2a1",
+    "object_id": "DB-04",
+    "field": "encryption_enabled",
+    "value": false,
+    "semantic_type": "INSPECTION_DECLARATION",
+    "source_blocks": [
+      {
+        "block_id": "DOC-001-B0002",
+        "location": "Page:2",
+        "content": "Object: DB-04\nEncryption configuration: disabled"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "86b9714382819f0caa4deddbe8d2d9bed03f7ee782b7b537e0dc49ff6d19adc4"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "DOC-002",
+    "filename": "crypto_application_plan.docx",
+    "file_sha256": "da50266ec94603f4ee2361098dff40d03ab9a9c5734efacd83e893033d516508",
+    "object_id": "DB-01",
+    "field": "planned_algorithm",
+    "value": "SM4",
+    "semantic_type": "DESIGN_REQUIREMENT",
+    "source_blocks": [
+      {
+        "block_id": "DOC-002-B0003",
+        "location": "Paragraph:3",
+        "content": "数据库DB-01计划采用SM4实施数据存储加密。"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "9f4c720627083b1bf9e7d47a75a294cfc2c3aa5a8c6f2d17de661d03227efafa"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "DOC-003",
+    "filename": "database_config.xlsx",
+    "file_sha256": "3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8",
+    "object_id": "DB-01",
+    "field": "encryption_enabled",
+    "value": true,
+    "semantic_type": "CONFIG_DECLARATION",
+    "source_blocks": [
+      {
+        "block_id": "DOC-003-B0004",
+        "location": "Sheet:Database!A2",
+        "content": "DB-01"
+      },
+      {
+        "block_id": "DOC-003-B0005",
+        "location": "Sheet:Database!B2",
+        "content": "True"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "f3da309cac76eceddf6d398a4b1e9cfe4cb6dd24c59e5eecfe7510ecc525205f"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "DOC-003",
+    "filename": "database_config.xlsx",
+    "file_sha256": "3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8",
+    "object_id": "DB-01",
+    "field": "algorithm_name",
+    "value": "SM4",
+    "semantic_type": "CONFIG_DECLARATION",
+    "source_blocks": [
+      {
+        "block_id": "DOC-003-B0004",
+        "location": "Sheet:Database!A2",
+        "content": "DB-01"
+      },
+      {
+        "block_id": "DOC-003-B0006",
+        "location": "Sheet:Database!C2",
+        "content": "SM4"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "8930271dde5382f8a7ab9c7e9749115b93d0c05cfc4aa44a3634d18ea40f8954"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "DOC-003",
+    "filename": "database_config.xlsx",
+    "file_sha256": "3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8",
+    "object_id": "DB-02",
+    "field": "encryption_enabled",
+    "value": true,
+    "semantic_type": "CONFIG_DECLARATION",
+    "source_blocks": [
+      {
+        "block_id": "DOC-003-B0008",
+        "location": "Sheet:Database!A3",
+        "content": "DB-02"
+      },
+      {
+        "block_id": "DOC-003-B0009",
+        "location": "Sheet:Database!B3",
+        "content": "True"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "122829d7cd9800a7a580c32031af6319c26592959dcd0957bb841748af9a32ea"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "DOC-003",
+    "filename": "database_config.xlsx",
+    "file_sha256": "3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8",
+    "object_id": "DB-02",
+    "field": "algorithm_name",
+    "value": "SM4",
+    "semantic_type": "CONFIG_DECLARATION",
+    "source_blocks": [
+      {
+        "block_id": "DOC-003-B0008",
+        "location": "Sheet:Database!A3",
+        "content": "DB-02"
+      },
+      {
+        "block_id": "DOC-003-B0010",
+        "location": "Sheet:Database!C3",
+        "content": "SM4"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "bd2bcacdc1c06fdeea6e8c4048137fa241531810d30278596c2883dcc9e979c3"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "DOC-003",
+    "filename": "database_config.xlsx",
+    "file_sha256": "3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8",
+    "object_id": "DB-03",
+    "field": "encryption_enabled",
+    "value": true,
+    "semantic_type": "CONFIG_DECLARATION",
+    "source_blocks": [
+      {
+        "block_id": "DOC-003-B0011",
+        "location": "Sheet:Database!A4",
+        "content": "DB-03"
+      },
+      {
+        "block_id": "DOC-003-B0012",
+        "location": "Sheet:Database!B4",
+        "content": "True"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "be676aff2df838a705e27df1a5e7385c4b44f7fb18e6852f73ddd26107593648"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "DOC-003",
+    "filename": "database_config.xlsx",
+    "file_sha256": "3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8",
+    "object_id": "DB-03",
+    "field": "algorithm_name",
+    "value": "SM4",
+    "semantic_type": "CONFIG_DECLARATION",
+    "source_blocks": [
+      {
+        "block_id": "DOC-003-B0011",
+        "location": "Sheet:Database!A4",
+        "content": "DB-03"
+      },
+      {
+        "block_id": "DOC-003-B0013",
+        "location": "Sheet:Database!C4",
+        "content": "SM4"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "83e41cdcf818c3c5b0ba7e65803f229dc890cb25043b4ac35a66b65e8131b549"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "DOC-003",
+    "filename": "database_config.xlsx",
+    "file_sha256": "3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8",
+    "object_id": "DB-04",
+    "field": "encryption_enabled",
+    "value": false,
+    "semantic_type": "CONFIG_DECLARATION",
+    "source_blocks": [
+      {
+        "block_id": "DOC-003-B0014",
+        "location": "Sheet:Database!A5",
+        "content": "DB-04"
+      },
+      {
+        "block_id": "DOC-003-B0015",
+        "location": "Sheet:Database!B5",
+        "content": "False"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "093f89ad9294e07f399e0fd1958d8ad34baa5a783b6d9ae5250278af23f05ee2"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "IMG-001",
+    "filename": "db01_encryption_enabled.png",
+    "file_sha256": "35563b3ef6c50ed687ff71d764b3a11eb29bf9dae7d73e9db09b4b8db21c5474",
+    "object_id": "DB-01",
+    "field": "encryption_enabled",
+    "value": true,
+    "semantic_type": "SCREENSHOT_DECLARATION",
+    "source_blocks": [
+      {
+        "block_id": "IMG-001-B0001",
+        "location": "Image:(37,24,421,71)",
+        "content": "数据库安全管理系统"
+      },
+      {
+        "block_id": "IMG-001-B0002",
+        "location": "Image:(51,142,357,189)",
+        "content": "对象编号：DB-01"
+      },
+      {
+        "block_id": "IMG-001-B0003",
+        "location": "Image:(53,231,437,275)",
+        "content": "存储加密状态：已启用"
+      },
+      {
+        "block_id": "IMG-001-B0004",
+        "location": "Image:(54,316,329,358)",
+        "content": "密码算法：SM4"
+      },
+      {
+        "block_id": "IMG-001-B0005",
+        "location": "Image:(53,401,477,444)",
+        "content": "配置来源：模拟测试环境"
+      },
+      {
+        "block_id": "IMG-001-B0006",
+        "location": "Image:(54,488,438,528)",
+        "content": "本截图仅用于工程验证"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "35aecaf8f3ffeeaf3a7a1ece00cb5a60898e0890eb1d2090882d7f68deda95f1"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "IMG-002",
+    "filename": "db04_encryption_disabled.png",
+    "file_sha256": "3bf41acd8b5ac7d7719d9ba91416224d4ec63fd413cd16deef19e96822785c1a",
+    "object_id": "DB-04",
+    "field": "encryption_enabled",
+    "value": false,
+    "semantic_type": "SCREENSHOT_DECLARATION",
+    "source_blocks": [
+      {
+        "block_id": "IMG-002-B0001",
+        "location": "Image:(37,25,421,72)",
+        "content": "数据库安全管理系统"
+      },
+      {
+        "block_id": "IMG-002-B0002",
+        "location": "Image:(51,142,364,189)",
+        "content": "对象编号：DB-04"
+      },
+      {
+        "block_id": "IMG-002-B0003",
+        "location": "Image:(52,229,437,275)",
+        "content": "存储加密状态：未启用"
+      },
+      {
+        "block_id": "IMG-002-B0004",
+        "location": "Image:(53,315,288,359)",
+        "content": "密码算法：无"
+      },
+      {
+        "block_id": "IMG-002-B0005",
+        "location": "Image:(53,401,476,444)",
+        "content": "配置来源：模拟测试环境"
+      },
+      {
+        "block_id": "IMG-002-B0006",
+        "location": "Image:(54,488,438,528)",
+        "content": "本截图仅用于工程验证"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "33eb0960269cecd58c11ae72fb0d47716209506ff6379eb1d8f3bae5ce4e2c51"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "PCAP-001",
+    "filename": "http_demo.pcap",
+    "file_sha256": "568e40955246bd120456d07eba87ce57e85dbc9417718f017d0b7006732e01e6",
+    "object_id": null,
+    "field": "protocol_observation",
+    "value": "HTTP_OBSERVED",
+    "semantic_type": "NETWORK_OBSERVATION",
+    "source_blocks": [
+      {
+        "block_id": "PCAP-001-B000001",
+        "location": "Packet:1",
+        "content": "Packet 1: eth:ethertype:ip:tcp:http"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "609ede4ed722892eb44803a2ae3990c3b4a14ea365a635b3011e7b7495593f6d"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "PCAP-001",
+    "filename": "http_demo.pcap",
+    "file_sha256": "568e40955246bd120456d07eba87ce57e85dbc9417718f017d0b7006732e01e6",
+    "object_id": null,
+    "field": "protocol_observation",
+    "value": "HTTP_OBSERVED",
+    "semantic_type": "NETWORK_OBSERVATION",
+    "source_blocks": [
+      {
+        "block_id": "PCAP-001-B000002",
+        "location": "Packet:2",
+        "content": "Packet 2: eth:ethertype:ip:tcp:http:data"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "daee2b29ca901e8de70ca57b14c34edf9e8d89d9a8e3164f7b5db18343a76b07"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "PCAP-002",
+    "filename": "tls_demo.pcap",
+    "file_sha256": "92c904d42951c9c8ccdde370e82d40d456b347403e503c2551e7e5a6ab06859c",
+    "object_id": null,
+    "field": "protocol_observation",
+    "value": "TLS_OBSERVED",
+    "semantic_type": "NETWORK_OBSERVATION",
+    "source_blocks": [
+      {
+        "block_id": "PCAP-002-B000001",
+        "location": "Packet:1",
+        "content": "Packet 1: eth:ethertype:ip:tcp:tls"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "a2e33c70ac7e23a550f0735e5a9def29b29390e1a4ffcd8013535b402c01a65d"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "PCAP-002",
+    "filename": "tls_demo.pcap",
+    "file_sha256": "92c904d42951c9c8ccdde370e82d40d456b347403e503c2551e7e5a6ab06859c",
+    "object_id": null,
+    "field": "protocol_observation",
+    "value": "TLS_CLIENT_HELLO_OBSERVED",
+    "semantic_type": "NETWORK_OBSERVATION",
+    "source_blocks": [
+      {
+        "block_id": "PCAP-002-B000001",
+        "location": "Packet:1",
+        "content": "Packet 1: eth:ethertype:ip:tcp:tls"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "28aed8f53f8d22dd1887c6eaed07e6d97150f59848a33bb1e438539533c9a31a"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "PCAP-003",
+    "filename": "mixed_demo.pcap",
+    "file_sha256": "3f0a81a4dbacadaf382778d958e2197d2a5bb09c6d0c3089c3a9ee2c044e9643",
+    "object_id": null,
+    "field": "protocol_observation",
+    "value": "HTTP_OBSERVED",
+    "semantic_type": "NETWORK_OBSERVATION",
+    "source_blocks": [
+      {
+        "block_id": "PCAP-003-B000001",
+        "location": "Packet:1",
+        "content": "Packet 1: eth:ethertype:ip:tcp:http"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "d4bd432b9462d8e304f895b8bd86ebdbccedbb47a462a7848bec2f2e41dcef97"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "PCAP-003",
+    "filename": "mixed_demo.pcap",
+    "file_sha256": "3f0a81a4dbacadaf382778d958e2197d2a5bb09c6d0c3089c3a9ee2c044e9643",
+    "object_id": null,
+    "field": "protocol_observation",
+    "value": "HTTP_OBSERVED",
+    "semantic_type": "NETWORK_OBSERVATION",
+    "source_blocks": [
+      {
+        "block_id": "PCAP-003-B000002",
+        "location": "Packet:2",
+        "content": "Packet 2: eth:ethertype:ip:tcp:http:data"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "b8d5d5b20d312157d1e08492e070bb24b77d193fdf1aaf1a438c146c84201377"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "PCAP-003",
+    "filename": "mixed_demo.pcap",
+    "file_sha256": "3f0a81a4dbacadaf382778d958e2197d2a5bb09c6d0c3089c3a9ee2c044e9643",
+    "object_id": null,
+    "field": "protocol_observation",
+    "value": "TLS_OBSERVED",
+    "semantic_type": "NETWORK_OBSERVATION",
+    "source_blocks": [
+      {
+        "block_id": "PCAP-003-B000003",
+        "location": "Packet:3",
+        "content": "Packet 3: eth:ethertype:ip:tcp:tls"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "fe951bf9e714996318b6b6b25c1238b2308edd333978fc133be0a448894747ea"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "PCAP-003",
+    "filename": "mixed_demo.pcap",
+    "file_sha256": "3f0a81a4dbacadaf382778d958e2197d2a5bb09c6d0c3089c3a9ee2c044e9643",
+    "object_id": null,
+    "field": "protocol_observation",
+    "value": "TLS_CLIENT_HELLO_OBSERVED",
+    "semantic_type": "NETWORK_OBSERVATION",
+    "source_blocks": [
+      {
+        "block_id": "PCAP-003-B000003",
+        "location": "Packet:3",
+        "content": "Packet 3: eth:ethertype:ip:tcp:tls"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "341c986f0ff30179908da92f51ff58abc9c8efeb3867d8dd8c1d4ca2a6a843c1"
+  }
+]

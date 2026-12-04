@@ -1,0 +1,114 @@
+{
+  "experiment": "P10-03-04",
+  "source_backend": "SQLite",
+  "target_backend": "PostgreSQL",
+  "source_database": "knowledge_base/mipe_knowledge.db",
+  "target_database": "mipe_knowledge",
+  "target_table": "mipe.knowledge_units",
+  "storage_type": "JSONB",
+  "source_count": 6,
+  "target_count": 6,
+  "inserted_count": 0,
+  "already_exists_count": 6,
+  "lossless_migration": true,
+  "domain_count": 5,
+  "object_type_count": 6,
+  "migration_records": [
+    {
+      "knowledge_id": "MIPE-DEMO-001",
+      "version": "0.1.0",
+      "status": "ALREADY_EXISTS",
+      "content_sha256": "0732a2e713076698ab6746c78e2ddd4f20839916b738c038f6392b4e3ea07507"
+    },
+    {
+      "knowledge_id": "MIPE-DEMO-002",
+      "version": "0.1.0",
+      "status": "ALREADY_EXISTS",
+      "content_sha256": "10944161c2070caeeeb5a64c87df208a97f050a36c7743e7b21f2de02794fd8a"
+    },
+    {
+      "knowledge_id": "MIPE-DEMO-003",
+      "version": "0.1.0",
+      "status": "ALREADY_EXISTS",
+      "content_sha256": "340337bae134ec408aeef43773c0619fa412f9972aa29eb24b3049e0e1803862"
+    },
+    {
+      "knowledge_id": "MIPE-DEMO-004",
+      "version": "0.1.0",
+      "status": "ALREADY_EXISTS",
+      "content_sha256": "1eb514c52c91a0b78c8e3f43fcf1ca9121bda95269caf2d4318a2c4b25884da7"
+    },
+    {
+      "knowledge_id": "MIPE-DEMO-005",
+      "version": "0.1.0",
+      "status": "ALREADY_EXISTS",
+      "content_sha256": "1077e57667abc58fe471a199e8d52f8bdf2d0f8d5f74d9409b9873556cca65e9"
+    },
+    {
+      "knowledge_id": "MIPE-DEMO-006",
+      "version": "0.1.0",
+      "status": "ALREADY_EXISTS",
+      "content_sha256": "a7ef5c0cb49504e67331cef26ee5865ceac7431a92463ca063eaae782fdc8c61"
+    }
+  ],
+  "source_preserved": true,
+  "production_enabled": false,
+  "embedding_migrated": false,
+  "tests": [
+    {
+      "test": "T01 Previous PostgreSQL verification",
+      "passed": true
+    },
+    {
+      "test": "T02 SQLite source count",
+      "passed": true
+    },
+    {
+      "test": "T03 SQLite knowledge integrity",
+      "passed": true
+    },
+    {
+      "test": "T04 PostgreSQL knowledge table",
+      "passed": true
+    },
+    {
+      "test": "T05 Migrated knowledge count and keys",
+      "passed": true
+    },
+    {
+      "test": "T06 Lossless knowledge migration",
+      "passed": true
+    },
+    {
+      "test": "T07 Domain and object filtering",
+      "passed": true
+    },
+    {
+      "test": "T08 Idempotent insertion",
+      "passed": true
+    },
+    {
+      "test": "T09 Version conflict rejected",
+      "passed": true
+    },
+    {
+      "test": "T10 Production flag constraint",
+      "passed": true
+    },
+    {
+      "test": "T11 JSONB identity constraint",
+      "passed": true
+    },
+    {
+      "test": "T12 Hash tampering detected",
+      "passed": true
+    },
+    {
+      "test": "T13 Persistent database retrieval",
+      "passed": true
+    }
+  ],
+  "total_tests": 13,
+  "passed_tests": 13,
+  "status": "PASS"
+}

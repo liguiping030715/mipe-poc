@@ -1,0 +1,29 @@
+{
+  "experiment": "P0-10",
+  "model": "Qwen3-0.6B",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "method": "BF16 LoRA",
+  "trainable_parameters": 1146880,
+  "tests": [
+    {
+      "sequence_length": 256,
+      "loss": 0.9207148551940918,
+      "updated_parameter_tensors": 112,
+      "training_seconds": 0.885,
+      "peak_allocated_mib": 1683.83,
+      "peak_reserved_mib": 1720.0,
+      "status": "PASS"
+    },
+    {
+      "sequence_length": 1024,
+      "loss": 0.23951594531536102,
+      "updated_parameter_tensors": 112,
+      "training_seconds": 0.368,
+      "peak_allocated_mib": 3305.54,
+      "peak_reserved_mib": 3412.0,
+      "status": "PASS"
+    }
+  ],
+  "adapter_path": "models/checkpoints/p0_lora_adapter",
+  "status": "PASS"
+}

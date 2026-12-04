@@ -1,0 +1,229 @@
+{
+  "experiment": "P8-03",
+  "embedding_model": "BAAI/bge-small-zh-v1.5",
+  "embedding_model_sha256": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+  "embedding_dimension": 512,
+  "corpus_size": 6,
+  "corpus_sha256": "7d65aa9249045d683be5632bbe5d5c8e458521d2d084065878397dbb881e9867",
+  "retrieval_method": "BM25+BGE+RRF",
+  "rrf_k": 60,
+  "total_queries": 6,
+  "hit_at_1": 1.0,
+  "hit_at_3": 1.0,
+  "domain_filter": "PASS",
+  "object_filter": "PASS",
+  "empty_candidate_handling": "PASS",
+  "records": [
+    {
+      "query": "数据库的重要数据存储保密性如何核查？",
+      "expected": "MIPE-DEMO-001",
+      "top1_hit": true,
+      "top3_hit": true,
+      "rankings": [
+        {
+          "knowledge_id": "MIPE-DEMO-001",
+          "version": "0.1.0",
+          "bm25_score": 12.556925534292814,
+          "bm25_rank": 1,
+          "dense_score": 0.7728529572486877,
+          "dense_rank": 1,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "knowledge_id": "MIPE-DEMO-004",
+          "version": "0.1.0",
+          "bm25_score": 5.521871658065914,
+          "bm25_rank": 2,
+          "dense_score": 0.6585161685943604,
+          "dense_rank": 2,
+          "rrf_score": 0.03225806451612903
+        },
+        {
+          "knowledge_id": "MIPE-DEMO-002",
+          "version": "0.1.0",
+          "bm25_score": 3.7315789630304907,
+          "bm25_rank": 3,
+          "dense_score": 0.6207318305969238,
+          "dense_rank": 3,
+          "rrf_score": 0.031746031746031744
+        }
+      ]
+    },
+    {
+      "query": "怎样防止网络通信中的业务信息被明文读取？",
+      "expected": "MIPE-DEMO-002",
+      "top1_hit": true,
+      "top3_hit": true,
+      "rankings": [
+        {
+          "knowledge_id": "MIPE-DEMO-002",
+          "version": "0.1.0",
+          "bm25_score": 19.483383020861808,
+          "bm25_rank": 1,
+          "dense_score": 0.6192693710327148,
+          "dense_rank": 1,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "knowledge_id": "MIPE-DEMO-004",
+          "version": "0.1.0",
+          "bm25_score": 3.8425618170952003,
+          "bm25_rank": 2,
+          "dense_score": 0.4808177947998047,
+          "dense_rank": 2,
+          "rrf_score": 0.03225806451612903
+        },
+        {
+          "knowledge_id": "MIPE-DEMO-003",
+          "version": "0.1.0",
+          "bm25_score": 0.6353882427343089,
+          "bm25_rank": 4,
+          "dense_score": 0.479006826877594,
+          "dense_rank": 3,
+          "rrf_score": 0.03149801587301587
+        }
+      ]
+    },
+    {
+      "query": "如何验证登录服务器的用户身份？",
+      "expected": "MIPE-DEMO-003",
+      "top1_hit": true,
+      "top3_hit": true,
+      "rankings": [
+        {
+          "knowledge_id": "MIPE-DEMO-003",
+          "version": "0.1.0",
+          "bm25_score": 16.957632529057296,
+          "bm25_rank": 1,
+          "dense_score": 0.7112172842025757,
+          "dense_rank": 1,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "knowledge_id": "MIPE-DEMO-005",
+          "version": "0.1.0",
+          "bm25_score": 3.6879988556867094,
+          "bm25_rank": 2,
+          "dense_score": 0.5327986478805542,
+          "dense_rank": 2,
+          "rrf_score": 0.03225806451612903
+        },
+        {
+          "knowledge_id": "MIPE-DEMO-004",
+          "version": "0.1.0",
+          "bm25_score": 2.561551279903886,
+          "bm25_rank": 3,
+          "dense_score": 0.4995742440223694,
+          "dense_rank": 3,
+          "rrf_score": 0.031746031746031744
+        }
+      ]
+    },
+    {
+      "query": "怎样发现重要业务数据被非法篡改？",
+      "expected": "MIPE-DEMO-004",
+      "top1_hit": true,
+      "top3_hit": true,
+      "rankings": [
+        {
+          "knowledge_id": "MIPE-DEMO-004",
+          "version": "0.1.0",
+          "bm25_score": 12.53243818023517,
+          "bm25_rank": 1,
+          "dense_score": 0.5686933994293213,
+          "dense_rank": 1,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "knowledge_id": "MIPE-DEMO-001",
+          "version": "0.1.0",
+          "bm25_score": 4.33008846843448,
+          "bm25_rank": 2,
+          "dense_score": 0.5108259916305542,
+          "dense_rank": 2,
+          "rrf_score": 0.03225806451612903
+        },
+        {
+          "knowledge_id": "MIPE-DEMO-003",
+          "version": "0.1.0",
+          "bm25_score": 0.26803998658992184,
+          "bm25_rank": 5,
+          "dense_score": 0.4848492741584778,
+          "dense_rank": 3,
+          "rrf_score": 0.03125763125763126
+        }
+      ]
+    },
+    {
+      "query": "机房出入口如何核查人员身份认证？",
+      "expected": "MIPE-DEMO-005",
+      "top1_hit": true,
+      "top3_hit": true,
+      "rankings": [
+        {
+          "knowledge_id": "MIPE-DEMO-005",
+          "version": "0.1.0",
+          "bm25_score": 23.702283768025037,
+          "bm25_rank": 1,
+          "dense_score": 0.6425037384033203,
+          "dense_rank": 1,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "knowledge_id": "MIPE-DEMO-003",
+          "version": "0.1.0",
+          "bm25_score": 5.451543392359604,
+          "bm25_rank": 2,
+          "dense_score": 0.6380670666694641,
+          "dense_rank": 2,
+          "rrf_score": 0.03225806451612903
+        },
+        {
+          "knowledge_id": "MIPE-DEMO-002",
+          "version": "0.1.0",
+          "bm25_score": 1.5677598588702275,
+          "bm25_rank": 3,
+          "dense_score": 0.4756312966346741,
+          "dense_rank": 3,
+          "rrf_score": 0.031746031746031744
+        }
+      ]
+    },
+    {
+      "query": "如何检查密钥生成、更新和销毁的管理制度？",
+      "expected": "MIPE-DEMO-006",
+      "top1_hit": true,
+      "top3_hit": true,
+      "rankings": [
+        {
+          "knowledge_id": "MIPE-DEMO-006",
+          "version": "0.1.0",
+          "bm25_score": 29.99058347113983,
+          "bm25_rank": 1,
+          "dense_score": 0.6792808771133423,
+          "dense_rank": 1,
+          "rrf_score": 0.03278688524590164
+        },
+        {
+          "knowledge_id": "MIPE-DEMO-001",
+          "version": "0.1.0",
+          "bm25_score": 4.667493329908181,
+          "bm25_rank": 2,
+          "dense_score": 0.5617390871047974,
+          "dense_rank": 3,
+          "rrf_score": 0.03200204813108039
+        },
+        {
+          "knowledge_id": "MIPE-DEMO-005",
+          "version": "0.1.0",
+          "bm25_score": 1.2254231894772611,
+          "bm25_rank": 5,
+          "dense_score": 0.5647597312927246,
+          "dense_rank": 2,
+          "rrf_score": 0.0315136476426799
+        }
+      ]
+    }
+  ],
+  "status": "PASS"
+}

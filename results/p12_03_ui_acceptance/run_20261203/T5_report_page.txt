@@ -1,0 +1,164 @@
+Browser tab: 1, Title: "MIPE 商用密码辅助评估", URL: "http://localhost:8501/".
+0 AXWebArea MIPE 商用密码辅助评估, URL: localhost:8501/
+	1 container
+		3 container
+			4 link Description: Skip to main content, Value: localhost:8501/#stMain
+			5 container Description: Sidebar, ID: stSidebar
+				6 container
+					244 button (expanded) Description: Collapse sidebar, Secondary Actions: Collapse
+					7 heading MIPE, Value: 1
+						8 text MIPE
+					9 text 商用密码应用安全性辅助评估
+					10 text 模拟项目 · 本地单用户PoC
+					11 Description: 业务功能, ID: react-aria2634024872-:r5:
+						12 container
+							13 radio button (settable, integer) Description: 项目概览, Value: 0
+							14 text 项目概览
+						15 container
+							16 radio button (settable, integer) Description: 密评知识问答, Value: 0
+							17 text 密评知识问答
+						18 container
+							19 radio button (settable, integer) Description: 证据辅助核查, Value: 0
+							20 text 证据辅助核查
+						21 container
+							22 radio button (settable, integer) Description: 缺陷辅助判定, Value: 0
+							23 text 缺陷辅助判定
+						24 container
+							25 radio button (settable, integer) Description: 报告辅助生成, Value: 1
+							26 text 报告辅助生成
+					27 text 项目编号
+					28 text PROJECT-DEMO-001
+					29 text 模型：Qwen3-0.6B M3
+					30 text 知识库：PostgreSQL 18.6
+					31 text 向量检索：pgvector 0.8.1
+					32 text 混合检索：BM25 + BGE + RRF
+					33 button 清空当前证据
+						34 text 清空当前证据
+			35 container
+				36 button Deploy
+				37 pop up button (collapsed) Description: Main menu, Secondary Actions: Expand
+			38 container stMain
+				39 heading 商用密码应用安全性辅助评估系统, Value: 1, ID: 3a72edd7
+					40 text 商用密码应用安全性辅助评估系统
+					41 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#3a72edd7
+				42 text 本系统仅用于模拟工程验证。知识、规则及审核记录不构成正式密评依据。请勿上传未经授权的实际项目材料。
+				43 heading 辅助评估报告, Value: 3, ID: 2948e3c6
+					44 text 辅助评估报告
+					45 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#2948e3c6
+				245 container
+					246 heading 模拟商用密码应用安全性辅助评估, Value: 1, ID: 4c4ecb32
+						247 text 模拟商用密码应用安全性辅助评估
+						248 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#4c4ecb32
+					249 text 仅用于PoC技术验证，不得作为正式密评报告。
+					250 heading 一、测评信息, Value: 2, ID: 91de8ba4
+						251 text 一、测评信息
+						252 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#91de8ba4
+					253 content list
+						254 container
+							255 AXListMarker • 
+							256 text 项目：PROJECT-DEMO-001
+						257 container
+							258 AXListMarker • 
+							259 text 测评项：重要数据存储保密性核查
+						260 container
+							261 AXListMarker • 
+							262 text 知识编号：MIPE-DEMO-001
+						263 container
+							264 AXListMarker • 
+							265 text 知识版本：0.1.0
+						266 container
+							267 AXListMarker • 
+							268 text 正式标准条款：尚未核实
+					269 heading 二、辅助判定结果, Value: 2, ID: 91204ca4
+						270 text 二、辅助判定结果
+						271 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#91204ca4
+					272 text 证据不足
+					273 content list
+						274 container
+							275 AXListMarker • 
+							276 text 符合：0个对象
+						277 container
+							278 AXListMarker • 
+							279 text 不符合：1个对象
+						280 container
+							281 AXListMarker • 
+							282 text 证据不足：3个对象
+						283 container
+							284 AXListMarker • 
+							285 text 不适用：0个对象
+					286 heading 三、已确认问题（模拟审批）, Value: 2, ID: 1d574221
+						287 text 三、已确认问题（模拟审批）
+						288 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#1d574221
+					289 heading D1 DB-04, Value: 3, ID: d1-db-04
+						290 text D1 DB-04
+						291 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#d1-db-04
+					292 content list
+						293 container
+							294 AXListMarker • 
+							295 text 检查项：存储加密配置
+						296 container
+							297 AXListMarker • 
+							298 text 期望值：True
+						299 container
+							300 AXListMarker • 
+							301 text 实际值：False
+						302 container
+							303 AXListMarker • 
+							304 text 风险等级：待正式核查
+						305 container
+							306 AXListMarker • 
+							307 text 证据编号：EV-0bbb552e4bab0335593c857638a8458ed0507a0da6e155b51538d622a301a033
+						308 container
+							309 AXListMarker • 
+							310 text 证据位置：UPLOAD-001/3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8/Sheet :Database !A5;Sheet :Database !B5
+					311 heading 四、待核查事项, Value: 2, ID: 419baa9a
+						312 text 四、待核查事项
+						313 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#419baa9a
+					314 content list
+						315 container
+							316 AXListMarker • 
+							317 text P1 DB-01：算法及使用方式、密钥管理
+						318 container
+							319 AXListMarker • 
+							320 text P2 DB-02：算法及使用方式、密钥管理
+						321 container
+							322 AXListMarker • 
+							323 text P3 DB-03：算法及使用方式、密钥管理
+						324 container
+							325 AXListMarker • 
+							326 text P4 DB-04：算法及使用方式、密钥管理
+					327 heading 五、整改及补充核查建议, Value: 2, ID: dccb5e16
+						328 text 五、整改及补充核查建议
+						329 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#dccb5e16
+					330 content list
+						331 container
+							332 AXListMarker • 
+							333 text DB-04：结合适用要求核查存储加密机制，针对已确认的问题制定整改措施。
+						334 container
+							335 AXListMarker • 
+							336 text DB-01：补充算法及使用方式、密钥管理相关核查记录。
+						337 container
+							338 AXListMarker • 
+							339 text DB-02：补充算法及使用方式、密钥管理相关核查记录。
+						340 container
+							341 AXListMarker • 
+							342 text DB-03：补充算法及使用方式、密钥管理相关核查记录。
+						343 container
+							344 AXListMarker • 
+							345 text DB-04：补充算法及使用方式、密钥管理相关核查记录。
+					346 heading 六、审核说明, Value: 2, ID: 8e6a1976
+						347 text 六、审核说明
+						348 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#8e6a1976
+					349 text 本报告中的判定状态和事实来自确定性规则引擎及模拟审批记录。 模型草稿须另行审核，不得直接替代正式测评结论。
+				350 button 下载辅助评估报告
+					351 text 下载辅助评估报告
+				352 button 下载结构化判定结果
+					353 text 下载结构化判定结果
+				241 heading 独立模型草稿, Value: 3, ID: a4df0b67
+					242 text 独立模型草稿
+					243 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#a4df0b67
+				354 text 模型草稿未纳入确定性报告，需要另行审核
+				355 button 下载模型原始推理及校验记录
+					356 text 下载模型原始推理及校验记录
+
+The focused UI element is 25 radio button (settable, integer) Description: 报告辅助生成, Value: 1

@@ -1,0 +1,46 @@
+[
+  {
+    "evidence_id": "EV-DB-01-SCOPE",
+    "project_id": "PROJECT-DEMO-001",
+    "object_id": "DB-01",
+    "evidence_type": "SCOPE",
+    "field": "requires_confidentiality",
+    "value": true,
+    "verified": true,
+    "source_ref": "synthetic_scope_review/DB-01",
+    "review_mode": "synthetic_demo"
+  },
+  {
+    "evidence_id": "EV-DB-02-SCOPE",
+    "project_id": "PROJECT-DEMO-001",
+    "object_id": "DB-02",
+    "evidence_type": "SCOPE",
+    "field": "requires_confidentiality",
+    "value": true,
+    "verified": true,
+    "source_ref": "synthetic_scope_review/DB-02",
+    "review_mode": "synthetic_demo"
+  },
+  {
+    "evidence_id": "EV-DB-03-SCOPE",
+    "project_id": "PROJECT-DEMO-001",
+    "object_id": "DB-03",
+    "evidence_type": "SCOPE",
+    "field": "requires_confidentiality",
+    "value": true,
+    "verified": true,
+    "source_ref": "synthetic_scope_review/DB-03",
+    "review_mode": "synthetic_demo"
+  },
+  {
+    "evidence_id": "EV-DB-04-SCOPE",
+    "project_id": "PROJECT-DEMO-001",
+    "object_id": "DB-04",
+    "evidence_type": "SCOPE",
+    "field": "requires_confidentiality",
+    "value": true,
+    "verified": true,
+    "source_ref": "synthetic_scope_review/DB-04",
+    "review_mode": "synthetic_demo"
+  }
+]

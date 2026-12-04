@@ -1,0 +1,114 @@
+{
+  "tested_at": "2026-12-02T21:01:42.892336+08:00",
+  "fixture": "/mnt/d/MIPE-PoC/outputs/new_material_20261202/new_database_config.xlsx",
+  "fixture_sha256": "6dd4be13fc904a9074c8fd92520ecace0c2fe349e889a80ded70ce1b0f38dc58",
+  "initial_result": "FAIL: Unknown worksheet dimensions",
+  "fix": "Infer dimensions while reading; retain worksheet rectangle size bound.",
+  "modified_application_file": "src/document_parser.py",
+  "regression_checks": "New dimensionless workbook parsed; original demo workbook parsed; oversized sparse workbook rejected.",
+  "ui_steps": [
+    "Uploaded original new file",
+    "Parsed 1 document / 6 candidates",
+    "Reviewed source cells and approved four synthetic encryption facts",
+    "Confirmed four applicable objects and complete inventory",
+    "Executed rule engine",
+    "Called real M3",
+    "Downloaded report, rule result and model validation record"
+  ],
+  "assessment_status": "UNKNOWN",
+  "defects": [
+    "DB-02",
+    "DB-03"
+  ],
+  "pending_objects": [
+    "DB-01",
+    "DB-02",
+    "DB-03",
+    "DB-04"
+  ],
+  "checks": [
+    {
+      "name": "Original dimensionless-XLSX failure reproduced",
+      "result": "PASS"
+    },
+    {
+      "name": "New fixture differs from old sample",
+      "result": "PASS"
+    },
+    {
+      "name": "New parsed document snapshot matches fixture",
+      "result": "PASS"
+    },
+    {
+      "name": "Six candidates, four booleans and two algorithms",
+      "result": "PASS"
+    },
+    {
+      "name": "Two enabled and two disabled",
+      "result": "PASS"
+    },
+    {
+      "name": "Overall UNKNOWN with complete inventory",
+      "result": "PASS"
+    },
+    {
+      "name": "Expected four object statuses",
+      "result": "PASS"
+    },
+    {
+      "name": "Exactly DB-02 and DB-03 encryption defects",
+      "result": "PASS"
+    },
+    {
+      "name": "Four objects pending",
+      "result": "PASS"
+    },
+    {
+      "name": "AES not promoted into verified compliance",
+      "result": "PASS"
+    },
+    {
+      "name": "Two defects traced to new file rows",
+      "result": "PASS"
+    },
+    {
+      "name": "Previous DB-04 defect absent from report",
+      "result": "PASS"
+    },
+    {
+      "name": "M3 executed",
+      "result": "PASS"
+    },
+    {
+      "name": "Contract failure isolated",
+      "result": "PASS"
+    },
+    {
+      "name": "Actual new M3 output independently rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Validation left rule context unchanged",
+      "result": "PASS"
+    },
+    {
+      "name": "Model prose excluded from deterministic report",
+      "result": "PASS"
+    }
+  ],
+  "checks_passed": 17,
+  "model_contract": "REVIEW_REQUIRED",
+  "validation_error": "Invalid reference type",
+  "inference_metrics": {
+    "prompt_tokens": 452,
+    "generated_tokens": 251,
+    "inference_seconds": 8.3487,
+    "peak_allocated_mib": 1230.83
+  },
+  "limitations": [
+    "This is a new-content test under the existing fixed schema, not an arbitrary-format generalisation test.",
+    "No new RAG questions, PDFs, Word documents, screenshots, PCAPs or cross-document conflict cases tested in this run.",
+    "Expert semantic accuracy remains UNVERIFIED."
+  ],
+  "official_reference": "https://openpyxl.readthedocs.io/en/stable/optimized.html"
+}

@@ -1,0 +1,12 @@
+Browser tab: 1, Title: "MIPE 商用密码辅助评估", URL: "http://localhost:8501/".
+0 AXWebArea MIPE 商用密码辅助评估, URL: localhost:8501/
+	1 container
+		2 text 3 options available.
+		3 combo box (expanded, settable) Description: 审核决定, Value: 待核查, ID: react-aria2634024872-:rke:, Secondary Actions: Collapse
+		4 list 审核决定 Open, ID: react-aria2634024872-:rkb:
+			5 (selected) Value: 待核查, ID: react-aria2634024872-:rkb:-option-0
+			6 Value: 拒绝, ID: react-aria2634024872-:rkb:-option-1
+			7 Value: 解决分歧, ID: react-aria2634024872-:rkb:-option-2
+		8 button Description: Dismiss, ID: react-aria2634024872-:rln:
+
+The focused UI element is 3 combo box (expanded, settable) Description: 审核决定, Value: 待核查, ID: react-aria2634024872-:rke:, Secondary Actions: Collapse

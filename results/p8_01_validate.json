@@ -1,0 +1,36 @@
+{
+  "experiment": "P8-01",
+  "knowledge_id": "MIPE-DEMO-001",
+  "schema_validation": "PASS",
+  "positive_cases": 1,
+  "negative_cases": 6,
+  "negative_cases_rejected": 6,
+  "production_enabled": false,
+  "records": [
+    {
+      "test": "Missing normative basis",
+      "rejected": true
+    },
+    {
+      "test": "Invalid operator",
+      "rejected": true
+    },
+    {
+      "test": "Unapproved production use",
+      "rejected": true
+    },
+    {
+      "test": "Unsupported severity",
+      "rejected": true
+    },
+    {
+      "test": "Missing partial criteria",
+      "rejected": true
+    },
+    {
+      "test": "Duplicate evidence ID",
+      "rejected": true
+    }
+  ],
+  "status": "PASS"
+}

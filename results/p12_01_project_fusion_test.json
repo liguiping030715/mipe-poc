@@ -1,0 +1,205 @@
+{
+  "experiment": "P12-01A",
+  "test_type": "synthetic_project_fusion_unit_test",
+  "automatic_approval": false,
+  "total_tests": 14,
+  "passed_tests": 14,
+  "tests": [
+    {
+      "test": "T01 Cross-file agreement merged",
+      "passed": true
+    },
+    {
+      "test": "T02 Cross-file evidence conflict isolated",
+      "passed": true
+    },
+    {
+      "test": "T03 Model disagreement distinguished",
+      "passed": true
+    },
+    {
+      "test": "T04 Model-only priority review",
+      "passed": true
+    },
+    {
+      "test": "T05 Different objects remain separate",
+      "passed": true
+    },
+    {
+      "test": "T06 Model-only disagreement isolated",
+      "passed": true
+    },
+    {
+      "test": "T07 Cross-project input rejected",
+      "passed": true
+    },
+    {
+      "test": "T08 Unknown object rejected",
+      "passed": true
+    },
+    {
+      "test": "T09 Duplicate document rejected",
+      "passed": true
+    },
+    {
+      "test": "T10 Invalid source rejected",
+      "passed": true
+    },
+    {
+      "test": "T11 Automatic approval rejected",
+      "passed": true
+    },
+    {
+      "test": "T12 All review groups remain unverified",
+      "passed": true
+    },
+    {
+      "test": "T13 Project review routing correct",
+      "passed": true
+    },
+    {
+      "test": "T14 Empty input does not create facts",
+      "passed": true
+    }
+  ],
+  "demo_result": {
+    "ordinary_review": [
+      {
+        "project_id": "PROJECT-P12-DEMO",
+        "object_id": "DB-03",
+        "field": "encryption_enabled",
+        "rule_values": [
+          false
+        ],
+        "model_values": [],
+        "proposals": [
+          {
+            "method": "RULE",
+            "candidate": {
+              "project_id": "PROJECT-P12-DEMO",
+              "document_id": "DOC-006",
+              "filename": "DOC-006.docx",
+              "file_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+              "object_id": "DB-03",
+              "field": "encryption_enabled",
+              "value": false,
+              "semantic_type": "INSPECTION_DECLARATION",
+              "source_blocks": [
+                {
+                  "block_id": "B1",
+                  "location": "Paragraph:1",
+                  "content": "数据库DB-03目前未启用存储加密功能。"
+                }
+              ],
+              "verified": false
+            }
+          }
+        ],
+        "verified": false,
+        "value": false,
+        "requires_resolution": false,
+        "status": "ORDINARY_REVIEW"
+      }
+    ],
+    "priority_review": [
+      {
+        "project_id": "PROJECT-P12-DEMO",
+        "object_id": "DB-02",
+        "field": "encryption_enabled",
+        "rule_values": [],
+        "model_values": [
+          true
+        ],
+        "proposals": [
+          {
+            "method": "MODEL",
+            "candidate": {
+              "project_id": "PROJECT-P12-DEMO",
+              "document_id": "DOC-005",
+              "filename": "DOC-005.docx",
+              "file_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+              "object_id": "DB-02",
+              "field": "encryption_enabled",
+              "value": true,
+              "semantic_type": "INSPECTION_DECLARATION",
+              "source_blocks": [
+                {
+                  "block_id": "B1",
+                  "location": "Paragraph:1",
+                  "content": "数据库DB-02目前已启用存储加密功能。"
+                }
+              ],
+              "verified": false
+            }
+          }
+        ],
+        "verified": false,
+        "value": true,
+        "requires_resolution": false,
+        "status": "PRIORITY_REVIEW"
+      }
+    ],
+    "evidence_conflicts": [
+      {
+        "project_id": "PROJECT-P12-DEMO",
+        "object_id": "DB-01",
+        "field": "encryption_enabled",
+        "rule_values": [
+          false,
+          true
+        ],
+        "model_values": [],
+        "proposals": [
+          {
+            "method": "RULE",
+            "candidate": {
+              "project_id": "PROJECT-P12-DEMO",
+              "document_id": "DOC-001",
+              "filename": "DOC-001.docx",
+              "file_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+              "object_id": "DB-01",
+              "field": "encryption_enabled",
+              "value": true,
+              "semantic_type": "INSPECTION_DECLARATION",
+              "source_blocks": [
+                {
+                  "block_id": "B1",
+                  "location": "Paragraph:1",
+                  "content": "数据库DB-01目前已启用存储加密功能。"
+                }
+              ],
+              "verified": false
+            }
+          },
+          {
+            "method": "RULE",
+            "candidate": {
+              "project_id": "PROJECT-P12-DEMO",
+              "document_id": "DOC-003",
+              "filename": "DOC-003.docx",
+              "file_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+              "object_id": "DB-01",
+              "field": "encryption_enabled",
+              "value": false,
+              "semantic_type": "INSPECTION_DECLARATION",
+              "source_blocks": [
+                {
+                  "block_id": "B1",
+                  "location": "Paragraph:1",
+                  "content": "数据库DB-01目前未启用存储加密功能。"
+                }
+              ],
+              "verified": false
+            }
+          }
+        ],
+        "verified": false,
+        "value": null,
+        "requires_resolution": true,
+        "status": "EVIDENCE_CONFLICT"
+      }
+    ],
+    "model_disagreements": []
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,8 @@
+{"id": "sft_0001", "messages": [{"role": "user", "content": "SM2属于什么类型的密码算法？"}, {"role": "assistant", "content": "SM2属于公钥密码算法。"}], "source_id": "knowledge_001"}
+{"id": "sft_0002", "messages": [{"role": "user", "content": "SM3的杂凑输出长度是多少？"}, {"role": "assistant", "content": "256比特。"}], "source_id": "knowledge_002"}
+{"id": "sft_0003", "messages": [{"role": "user", "content": "SM4的密钥长度是多少？"}, {"role": "assistant", "content": "128比特。"}], "source_id": "knowledge_003"}
+{"id": "sft_0004", "messages": [{"role": "user", "content": "对称加密是否依赖共享秘密密钥？"}, {"role": "assistant", "content": "是。"}], "source_id": "knowledge_004"}
+{"id": "sft_0005", "messages": [{"role": "user", "content": "缺少必要证据时能否直接判定符合？"}, {"role": "assistant", "content": "不能，应补充核查必要证据。"}], "source_id": "knowledge_005"}
+{"id": "sft_0006", "messages": [{"role": "user", "content": "系统使用SM4是否足以证明密码应用整体符合要求？"}, {"role": "assistant", "content": "不足以证明，还需核查实际使用方式、密钥管理及适用要求。"}], "source_id": "knowledge_006"}
+{"id": "sft_0007", "messages": [{"role": "user", "content": "能否直接使用其他项目的历史结论替代当前项目证据？"}, {"role": "assistant", "content": "不能，历史结论只能作为参考。"}], "source_id": "knowledge_007"}
+{"id": "sft_0008", "messages": [{"role": "user", "content": "整改建议可以建立在未经证实的缺陷上吗？"}, {"role": "assistant", "content": "不应当，整改建议应建立在有依据的问题之上。"}], "source_id": "knowledge_008"}

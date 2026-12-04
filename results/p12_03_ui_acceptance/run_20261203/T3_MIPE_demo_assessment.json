@@ -1,0 +1,112 @@
+{
+  "project_id": "PROJECT-DEMO-001",
+  "knowledge_id": "MIPE-DEMO-001",
+  "knowledge_version": "0.1.0",
+  "mode": "synthetic_demo_only",
+  "production_enabled": false,
+  "inventory_complete": true,
+  "status": "UNKNOWN",
+  "status_name": "证据不足",
+  "counts": {
+    "PASS": 0,
+    "FAIL": 0,
+    "UNKNOWN": 4,
+    "NA": 0
+  },
+  "confirmed_defects": [],
+  "pending_objects": [
+    "DB-01",
+    "DB-02",
+    "DB-03",
+    "DB-04"
+  ],
+  "objects": [
+    {
+      "object_id": "DB-01",
+      "applicability": {
+        "field": "requires_confidentiality",
+        "operator": "eq",
+        "expected": true,
+        "evidence_ids": [
+          "UI-SCOPE-DB-01"
+        ],
+        "actual": true,
+        "status": "PASS"
+      },
+      "conditions": [
+        {
+          "field": "encryption_enabled",
+          "operator": "eq",
+          "expected": true,
+          "evidence_ids": [],
+          "status": "UNKNOWN",
+          "reason": "Missing verified evidence"
+        },
+        {
+          "field": "algorithm_usage_verified",
+          "operator": "eq",
+          "expected": true,
+          "evidence_ids": [],
+          "status": "UNKNOWN",
+          "reason": "Missing verified evidence"
+        },
+        {
+          "field": "key_management_verified",
+          "operator": "eq",
+          "expected": true,
+          "evidence_ids": [],
+          "status": "UNKNOWN",
+          "reason": "Missing verified evidence"
+        }
+      ],
+      "confirmed_defects": [],
+      "review_required": true,
+      "status": "UNKNOWN"
+    },
+    {
+      "object_id": "DB-02",
+      "applicability": {
+        "field": "requires_confidentiality",
+        "operator": "eq",
+        "expected": true,
+        "evidence_ids": [],
+        "status": "UNKNOWN",
+        "reason": "Missing verified evidence"
+      },
+      "conditions": [],
+      "confirmed_defects": [],
+      "review_required": true,
+      "status": "UNKNOWN"
+    },
+    {
+      "object_id": "DB-03",
+      "applicability": {
+        "field": "requires_confidentiality",
+        "operator": "eq",
+        "expected": true,
+        "evidence_ids": [],
+        "status": "UNKNOWN",
+        "reason": "Missing verified evidence"
+      },
+      "conditions": [],
+      "confirmed_defects": [],
+      "review_required": true,
+      "status": "UNKNOWN"
+    },
+    {
+      "object_id": "DB-04",
+      "applicability": {
+        "field": "requires_confidentiality",
+        "operator": "eq",
+        "expected": true,
+        "evidence_ids": [],
+        "status": "UNKNOWN",
+        "reason": "Missing verified evidence"
+      },
+      "conditions": [],
+      "confirmed_defects": [],
+      "review_required": true,
+      "status": "UNKNOWN"
+    }
+  ]
+}

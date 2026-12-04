@@ -1,0 +1,73 @@
+{
+  "experiment": "P8-06",
+  "mode": "synthetic_image_test",
+  "engine": "RapidOCR",
+  "rapidocr_version": "3.10.0",
+  "onnxruntime_version": "1.32.0",
+  "documents": 2,
+  "total_blocks": 12,
+  "mean_ocr_confidence": 0.9998375,
+  "low_confidence_blocks": 0,
+  "verified_documents": 0,
+  "tests": [
+    {
+      "test": "T01 Chinese title recognition",
+      "passed": true
+    },
+    {
+      "test": "T02 Enabled object recognition",
+      "passed": true
+    },
+    {
+      "test": "T03 Enabled status recognition",
+      "passed": true
+    },
+    {
+      "test": "T04 Algorithm recognition",
+      "passed": true
+    },
+    {
+      "test": "T05 Disabled object recognition",
+      "passed": true
+    },
+    {
+      "test": "T06 Disabled status recognition",
+      "passed": true
+    },
+    {
+      "test": "T07 Negative status not reversed",
+      "passed": true
+    },
+    {
+      "test": "T08 Confidence range",
+      "passed": true
+    },
+    {
+      "test": "T09 Bounding box validation",
+      "passed": true
+    },
+    {
+      "test": "T10 Source fingerprints",
+      "passed": true
+    },
+    {
+      "test": "T11 OCR output remains unverified",
+      "passed": true
+    },
+    {
+      "test": "T12 Blank image requires review",
+      "passed": true
+    },
+    {
+      "test": "T13 Corrupted image rejection",
+      "passed": true
+    },
+    {
+      "test": "T14 Extension mismatch rejection",
+      "passed": true
+    }
+  ],
+  "total_tests": 14,
+  "passed_tests": 14,
+  "status": "PASS"
+}

@@ -1,0 +1,798 @@
+{
+  "experiment": "P10-06-07",
+  "original_backend": "In-memory BGE",
+  "new_backend": "PostgreSQL+pgvector",
+  "embedding_model": "BAAI/bge-small-zh-v1.5",
+  "encoder_sha256": "947131714671736c9d46272389a1fd68ec9b2792fe9f0e84ebbcd1410ed6aea5",
+  "knowledge_count": 6,
+  "embedding_shape": [
+    6,
+    512
+  ],
+  "document_reencoding": false,
+  "query_encoding": true,
+  "query_count": 12,
+  "target_query_count": 6,
+  "target_hit1_count": 6,
+  "target_hit1": 1.0,
+  "ranking_consistency_count": 12,
+  "dense_max_absolute_error": 7.608446750406728e-08,
+  "bm25_max_absolute_error": 0.0,
+  "rrf_max_absolute_error": 0.0,
+  "filter_cases": 6,
+  "assessment_status": "UNKNOWN",
+  "confirmed_defects": 1,
+  "rule_regression": "PASS",
+  "report_regression": "PASS",
+  "comparisons": [
+    {
+      "query": "重要数据存储保密性核查",
+      "expected_top1": "MIPE-DEMO-001",
+      "original_ranking": [
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ]
+      ],
+      "postgresql_ranking": [
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ]
+      ],
+      "same_ranking": true,
+      "original_seconds": 0.01615866900101537,
+      "postgresql_seconds": 0.04233523999937461
+    },
+    {
+      "query": "通信数据传输保密性核查",
+      "expected_top1": "MIPE-DEMO-002",
+      "original_ranking": [
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ]
+      ],
+      "postgresql_ranking": [
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ]
+      ],
+      "same_ranking": true,
+      "original_seconds": 0.0061921150008856785,
+      "postgresql_seconds": 0.03881655299846898
+    },
+    {
+      "query": "设备用户身份鉴别核查",
+      "expected_top1": "MIPE-DEMO-003",
+      "original_ranking": [
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ]
+      ],
+      "postgresql_ranking": [
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ]
+      ],
+      "same_ranking": true,
+      "original_seconds": 0.007058944000164047,
+      "postgresql_seconds": 0.03944709999996121
+    },
+    {
+      "query": "重要数据完整性保护核查",
+      "expected_top1": "MIPE-DEMO-004",
+      "original_ranking": [
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ]
+      ],
+      "postgresql_ranking": [
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ]
+      ],
+      "same_ranking": true,
+      "original_seconds": 0.006414010000298731,
+      "postgresql_seconds": 0.038362215000233846
+    },
+    {
+      "query": "门禁系统身份鉴别核查",
+      "expected_top1": "MIPE-DEMO-005",
+      "original_ranking": [
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ]
+      ],
+      "postgresql_ranking": [
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ]
+      ],
+      "same_ranking": true,
+      "original_seconds": 0.0062739790009800345,
+      "postgresql_seconds": 0.0399480920023052
+    },
+    {
+      "query": "密码密钥管理制度核查",
+      "expected_top1": "MIPE-DEMO-006",
+      "original_ranking": [
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ]
+      ],
+      "postgresql_ranking": [
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ]
+      ],
+      "same_ranking": true,
+      "original_seconds": 0.005974716001219349,
+      "postgresql_seconds": 0.041145612001855625
+    },
+    {
+      "query": "数据库中的重要信息如何进行加密保护？",
+      "expected_top1": null,
+      "original_ranking": [
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ]
+      ],
+      "postgresql_ranking": [
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ]
+      ],
+      "same_ranking": true,
+      "original_seconds": 0.008695407999766758,
+      "postgresql_seconds": 0.04139731000032043
+    },
+    {
+      "query": "如何检查网络链路的数据传输加密措施？",
+      "expected_top1": null,
+      "original_ranking": [
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ]
+      ],
+      "postgresql_ranking": [
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ]
+      ],
+      "same_ranking": true,
+      "original_seconds": 0.007526091001636814,
+      "postgresql_seconds": 0.03734256699681282
+    },
+    {
+      "query": "服务器登录用户的身份鉴别需要什么证据？",
+      "expected_top1": null,
+      "original_ranking": [
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ]
+      ],
+      "postgresql_ranking": [
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ]
+      ],
+      "same_ranking": true,
+      "original_seconds": 0.00944084799994016,
+      "postgresql_seconds": 0.038012636003259104
+    },
+    {
+      "query": "如何验证应用系统的重要数据未被篡改？",
+      "expected_top1": null,
+      "original_ranking": [
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ]
+      ],
+      "postgresql_ranking": [
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ]
+      ],
+      "same_ranking": true,
+      "original_seconds": 0.0069136800011619925,
+      "postgresql_seconds": 0.03653103999749874
+    },
+    {
+      "query": "物理门禁是否具备身份认证能力？",
+      "expected_top1": null,
+      "original_ranking": [
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ]
+      ],
+      "postgresql_ranking": [
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ]
+      ],
+      "same_ranking": true,
+      "original_seconds": 0.009682410996902036,
+      "postgresql_seconds": 0.03653058000054443
+    },
+    {
+      "query": "如何核查密钥生命周期相关的管理制度？",
+      "expected_top1": null,
+      "original_ranking": [
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ]
+      ],
+      "postgresql_ranking": [
+        [
+          "MIPE-DEMO-006",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-001",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-005",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-002",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-004",
+          "0.1.0"
+        ],
+        [
+          "MIPE-DEMO-003",
+          "0.1.0"
+        ]
+      ],
+      "same_ranking": true,
+      "original_seconds": 0.006505674999061739,
+      "postgresql_seconds": 0.04046874800042133
+    }
+  ],
+  "total_tests": 14,
+  "passed_tests": 14,
+  "tests": [
+    {
+      "test": "T01 Previous embedding verification",
+      "passed": true
+    },
+    {
+      "test": "T02 Startup without document encoding",
+      "passed": true
+    },
+    {
+      "test": "T03 Knowledge source consistency",
+      "passed": true
+    },
+    {
+      "test": "T04 Six knowledge target queries",
+      "passed": true
+    },
+    {
+      "test": "T05 Full retrieval ranking consistency",
+      "passed": true
+    },
+    {
+      "test": "T06 Dense similarity tolerance",
+      "passed": true
+    },
+    {
+      "test": "T07 BM25 RRF and ranking consistency",
+      "passed": true
+    },
+    {
+      "test": "T08 Structured filtering consistency",
+      "passed": true
+    },
+    {
+      "test": "T09 Top-K consistency",
+      "passed": true
+    },
+    {
+      "test": "T10 Invalid query rejection",
+      "passed": true
+    },
+    {
+      "test": "T11 Actual pgvector search execution",
+      "passed": true
+    },
+    {
+      "test": "T12 Query-only BGE encoding",
+      "passed": true
+    },
+    {
+      "test": "T13 Rule assessment regression",
+      "passed": true
+    },
+    {
+      "test": "T14 Deterministic report regression",
+      "passed": true
+    }
+  ],
+  "status": "PASS"
+}

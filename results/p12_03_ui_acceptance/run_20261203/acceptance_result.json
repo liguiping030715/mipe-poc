@@ -1,0 +1,323 @@
+{
+  "experiment": "P12-03",
+  "tested_at_singapore": "2026-12-03 10:26:47",
+  "scope": "Actual Streamlit web UI acceptance using synthetic project materials",
+  "ui_groups_total": 6,
+  "ui_groups_passed": 6,
+  "artifact_checks_passed": 26,
+  "source_or_model_modified_by_this_test": false,
+  "model_semantic_error_observed": true,
+  "assessment_model_contract": "REVIEW_REQUIRED",
+  "assessment_model_error": "Invalid reference type",
+  "ui_checks": [
+    {
+      "test": "T1",
+      "passed": true,
+      "observed": "6知识单元；检索首位MIPE-DEMO-001；真实M3回答且标记语义正确性尚未审核"
+    },
+    {
+      "test": "T2",
+      "passed": true,
+      "observed": "8份文件解析成功，24原始候选，12项非E01观察单独隔离；4普通审核组；0已核验事实；已检查原文、单元格/页码/OCR位置及文件指纹"
+    },
+    {
+      "test": "T3",
+      "passed": true,
+      "observed": "真实M3+RAG将N07计划抽取True，人工REJECT保留原因；0已核验事实；DB-01存储加密UNKNOWN；0缺陷；报告未认定已启用或未启用"
+    },
+    {
+      "test": "T4",
+      "passed": true,
+      "observed": "N10两相反候选及来源完整保留，规则冲突1组；动作仅待核查/拒绝/解决分歧，无普通确认；未解决、0核验事实"
+    },
+    {
+      "test": "T5",
+      "passed": true,
+      "observed": "4条E01审批，整体UNKNOWN，0符合/1不符合/3证据不足/0NA；DB-04缺陷及A5/B5溯源保留，4对象待核查；辅助M3草稿契约失败仍不影响确定性报告"
+    },
+    {
+      "test": "T6",
+      "passed": true,
+      "observed": "DB-04改为REJECT后核验事实降至3；旧报告及模型草稿下载被阻止；重新确认完整适用范围后0缺陷、4UNKNOWN，DB-04 E01未知而非相反状态"
+    }
+  ],
+  "artifact_checks": [
+    {
+      "check": "Six UI groups passed",
+      "passed": true
+    },
+    {
+      "check": "T2 no verified facts",
+      "passed": true
+    },
+    {
+      "check": "T2 four ordinary review groups",
+      "passed": true
+    },
+    {
+      "check": "T2 twelve excluded observations",
+      "passed": true
+    },
+    {
+      "check": "T2 out-of-scope fields excluded",
+      "passed": true
+    },
+    {
+      "check": "T3 real M3+RAG batch",
+      "passed": true
+    },
+    {
+      "check": "T3 actual model candidate in priority queue",
+      "passed": true
+    },
+    {
+      "check": "T3 refusal reason preserved",
+      "passed": true
+    },
+    {
+      "check": "T3 zero verified facts",
+      "passed": true
+    },
+    {
+      "check": "T3 zero defects and UNKNOWN result",
+      "passed": true
+    },
+    {
+      "check": "T3 DB-01 encryption unknown",
+      "passed": true
+    },
+    {
+      "check": "T4 both conflict values preserved",
+      "passed": true
+    },
+    {
+      "check": "T4 unresolved conflict cannot materialize facts",
+      "passed": true
+    },
+    {
+      "check": "T5 four approved E01 facts",
+      "passed": true
+    },
+    {
+      "check": "T5 expected count distribution",
+      "passed": true
+    },
+    {
+      "check": "T5 DB-04 defect preserved",
+      "passed": true
+    },
+    {
+      "check": "T5 four pending objects and UNKNOWN",
+      "passed": true
+    },
+    {
+      "check": "T5 source cells and file fingerprint in report",
+      "passed": true
+    },
+    {
+      "check": "T5 model contract failure separately exported",
+      "passed": true
+    },
+    {
+      "check": "T6 old report and model download buttons absent",
+      "passed": true
+    },
+    {
+      "check": "T6 approved facts reduced to three",
+      "passed": true
+    },
+    {
+      "check": "T6 approval and rejection history preserved",
+      "passed": true
+    },
+    {
+      "check": "T6 rejected fact not inverted",
+      "passed": true
+    },
+    {
+      "check": "T6 zero defects and four unknown objects",
+      "passed": true
+    },
+    {
+      "check": "Audit batch and snapshots consistent for revocation",
+      "passed": true
+    },
+    {
+      "check": "Synthetic production boundary preserved",
+      "passed": true
+    }
+  ],
+  "downloads": [
+    {
+      "test": "T2",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T2_MIPE_review_audit.json",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_review_audit.json"
+    },
+    {
+      "test": "T3_before",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T3_before_MIPE_review_audit.json",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_review_audit (1).json"
+    },
+    {
+      "test": "T3_rejected",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T3_rejected_MIPE_review_audit.json",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_review_audit (2).json"
+    },
+    {
+      "test": "T3",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T3_MIPE_demo_assessment.md",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_demo_assessment (2).md"
+    },
+    {
+      "test": "T3",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T3_MIPE_demo_assessment.json",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_demo_assessment (2).json"
+    },
+    {
+      "test": "T4",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T4_MIPE_review_audit.json",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_review_audit (3).json"
+    },
+    {
+      "test": "T5_approved",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T5_approved_MIPE_review_audit.json",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_review_audit (4).json"
+    },
+    {
+      "test": "T5",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T5_MIPE_demo_assessment.md",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_demo_assessment (3).md"
+    },
+    {
+      "test": "T5",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T5_MIPE_demo_assessment.json",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_demo_assessment (3).json"
+    },
+    {
+      "test": "T5",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T5_MIPE_model_draft.json",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_model_draft (2).json"
+    },
+    {
+      "test": "T6_revoked",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T6_revoked_MIPE_review_audit.json",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_review_audit (5).json"
+    },
+    {
+      "test": "T6",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T6_MIPE_demo_assessment.md",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_demo_assessment (4).md"
+    },
+    {
+      "test": "T6",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T6_MIPE_demo_assessment.json",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_demo_assessment (4).json"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "T2_MIPE_review_audit.json",
+      "bytes": 33203,
+      "sha256": "38c2b3f5850be5771890e7c4b056b7cad697e01a271475b3bc425cae81a0ebb2"
+    },
+    {
+      "name": "T3_before_MIPE_review_audit.json",
+      "bytes": 3266,
+      "sha256": "73e5305fbbb0eb126ca4c0765e61685d70499ea9096d49477e195769028a6d44"
+    },
+    {
+      "name": "T3_MIPE_demo_assessment.json",
+      "bytes": 2715,
+      "sha256": "c577beec9aae966de46ec51d4206b871558ce6198f641bcc3e17be5c20c71a61"
+    },
+    {
+      "name": "T3_MIPE_demo_assessment.md",
+      "bytes": 1239,
+      "sha256": "ee17d819e5f4d010a4a4879094b7143219b7936a8d63d1e9fbc3b52e0774979c"
+    },
+    {
+      "name": "T3_rejected_MIPE_review_audit.json",
+      "bytes": 4453,
+      "sha256": "9446c81675c8f86280e5c1063bc2af61054d51e890e981704ddaa7dab6f4df8b"
+    },
+    {
+      "name": "T4_MIPE_review_audit.json",
+      "bytes": 4068,
+      "sha256": "2a6a57ca65703392b1c34fa4df96b023e2c63e456b5db7c35750713405c7e0d0"
+    },
+    {
+      "name": "T5_approved_MIPE_review_audit.json",
+      "bytes": 26474,
+      "sha256": "d72c18eec46ac4c77e78de2b64900ad45f427198eef371eeb90556674c97450c"
+    },
+    {
+      "name": "T5_MIPE_demo_assessment.json",
+      "bytes": 5619,
+      "sha256": "953ad26bc10de300a12bae3e38a9920793156b4ea5b39d58beedd360fd8a69b6"
+    },
+    {
+      "name": "T5_MIPE_demo_assessment.md",
+      "bytes": 1673,
+      "sha256": "e8f4f663309ebaa7b65d47cda3a6f8018bb417e191c72029e759017f5bea9ae8"
+    },
+    {
+      "name": "T5_MIPE_model_draft.json",
+      "bytes": 1166,
+      "sha256": "8f172e80f246046bd82ba82aff5049cd135d449371880bd2454f154ccf8df146"
+    },
+    {
+      "name": "T6_MIPE_demo_assessment.json",
+      "bytes": 5040,
+      "sha256": "612755f8af1baea4227b0129433d2adf12ebda3a898d4b242291448dc58a1231"
+    },
+    {
+      "name": "T6_MIPE_demo_assessment.md",
+      "bytes": 1311,
+      "sha256": "659c4dbf99bb6c9ff975b01bc5b35efc3959ecec0e39d050b573481f281b56b1"
+    },
+    {
+      "name": "T6_revoked_MIPE_review_audit.json",
+      "bytes": 26329,
+      "sha256": "213a0b720956d9d67f185be4cc7c0e9048ed0f418236df928fa0d70662096d84"
+    }
+  ],
+  "source_fingerprints": [
+    {
+      "path": "app.py",
+      "sha256": "2df7fe4db47fce8e721986cd21f3b7f587e23365c082a53ab1631071d48b5d17"
+    },
+    {
+      "path": "src\\review_workflow.py",
+      "sha256": "715aa6b8903d574416cfa61a72de63c9158e1b90cb118a71f56e43b12d70a879"
+    },
+    {
+      "path": "src\\review_batch.py",
+      "sha256": "1b4235f7782cb250feecf6e0049297ffbcf5c5a793fb33407aad9edb49b32258"
+    },
+    {
+      "path": "src\\safe_review.py",
+      "sha256": "bfcf98f5f51b297433694d4e1a71c08e7be08e4b3cdc3ac9a73d20a7cdc59f89"
+    },
+    {
+      "path": "src\\project_evidence_fusion.py",
+      "sha256": "47643bfdeb536ced64946b02c0d552c16e510455076130398f3ad71289800e47"
+    },
+    {
+      "path": "src\\assessment_assistant.py",
+      "sha256": "9ba2d108f2187b2b8bbf5299dd511eff19ae4d6dea30d5578a6b5e157bb8994e"
+    }
+  ],
+  "existing_backend_records": {
+    "P12_01A": "14/14 PASS",
+    "P12_02B": "24/24 PASS",
+    "P12_02A": "16/16 PASS",
+    "P12_01B": "33/33 PASS"
+  },
+  "limitations": [
+    "Existing backend records were inspected, not rerun in this UI acceptance.",
+    "Six synthetic UI scenarios do not establish professional model accuracy or production readiness.",
+    "Previously downloaded historical reports cannot be remotely revoked; the test checks that the application prevents generating stale reports.",
+    "No forced prompt manipulation, source tampering or code/model changes were performed."
+  ],
+  "final_state": "Independent test browser session: three approved facts, DB-04 rejected, reassessed UNKNOWN with zero confirmed defects."
+}

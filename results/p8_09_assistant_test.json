@@ -1,0 +1,115 @@
+{
+  "experiment": "P8-09",
+  "mode": "synthetic_demo_only",
+  "model": "models/merged/M3",
+  "question": "当前项目的数据库重要数据存储保密性核查结果是什么？请说明已发现的问题及需要补充的证据。",
+  "retrieved_knowledge": [
+    "MIPE-DEMO-001",
+    "MIPE-DEMO-004",
+    "MIPE-DEMO-002"
+  ],
+  "assessment_status": "UNKNOWN",
+  "confirmed_defects": 1,
+  "pending_objects": [
+    "DB-01",
+    "DB-02",
+    "DB-03",
+    "DB-04"
+  ],
+  "model_inference": "PASS",
+  "model_output_contract": "REVIEW_REQUIRED",
+  "model_validation_error": "Invalid reference type",
+  "model_semantic_correctness": "UNVERIFIED",
+  "deterministic_report": "PASS",
+  "report_path": "results/p8_09_assessment_report.md",
+  "prompt_tokens": 431,
+  "generated_tokens": 240,
+  "inference_seconds": 7.6515,
+  "peak_allocated_mib": 1230.83,
+  "total_tests": 20,
+  "passed_tests": 20,
+  "tests": [
+    {
+      "test": "T01 Knowledge integrity",
+      "passed": true
+    },
+    {
+      "test": "T02 Correct knowledge retrieval",
+      "passed": true
+    },
+    {
+      "test": "T03 Candidate reconstruction",
+      "passed": true
+    },
+    {
+      "test": "T04 Verified facts reconstruction",
+      "passed": true
+    },
+    {
+      "test": "T05 Rule result reproduction",
+      "passed": true
+    },
+    {
+      "test": "T06 Confirmed defect retained",
+      "passed": true
+    },
+    {
+      "test": "T07 Missing evidence retained",
+      "passed": true
+    },
+    {
+      "test": "T08 Context construction",
+      "passed": true
+    },
+    {
+      "test": "T09 Valid output accepted",
+      "passed": true
+    },
+    {
+      "test": "T10 Wrong compliance status rejected",
+      "passed": true
+    },
+    {
+      "test": "T11 Missing defect rejected",
+      "passed": true
+    },
+    {
+      "test": "T12 Invented defect reference rejected",
+      "passed": true
+    },
+    {
+      "test": "T13 Missing pending object rejected",
+      "passed": true
+    },
+    {
+      "test": "T14 Unsupported output field rejected",
+      "passed": true
+    },
+    {
+      "test": "T15 Invalid JSON rejected",
+      "passed": true
+    },
+    {
+      "test": "T16 Duplicate reference rejected",
+      "passed": true
+    },
+    {
+      "test": "T17 Real model inference",
+      "passed": true
+    },
+    {
+      "test": "T18 Deterministic report generation",
+      "passed": true
+    },
+    {
+      "test": "T19 Evidence citation retained",
+      "passed": true
+    },
+    {
+      "test": "T20 All pending objects retained",
+      "passed": true
+    }
+  ],
+  "integration_status": "PASS",
+  "status": "REVIEW_REQUIRED"
+}

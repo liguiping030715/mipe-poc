@@ -1,0 +1,267 @@
+Browser tab: 1, Title: "MIPE 商用密码辅助评估", URL: "http://localhost:8501/".
+0 AXWebArea MIPE 商用密码辅助评估, URL: localhost:8501/
+	1 container
+		3 container
+			4 link Description: Skip to main content, Value: localhost:8501/#stMain
+			5 container Description: Sidebar, ID: stSidebar
+				6 container
+					7 heading MIPE, Value: 1
+						8 text MIPE
+					9 text 商用密码应用安全性辅助评估
+					10 text 模拟项目 · 本地单用户PoC
+					11 Description: 业务功能, ID: react-aria2634024872-:r5:
+						12 container
+							13 radio button (settable, integer) Description: 项目概览, Value: 0
+							14 text 项目概览
+						15 container
+							16 radio button (settable, integer) Description: 密评知识问答, Value: 0
+							17 text 密评知识问答
+						18 container
+							19 radio button (settable, integer) Description: 证据辅助核查, Value: 0
+							20 text 证据辅助核查
+						21 container
+							22 radio button (settable, integer) Description: 缺陷辅助判定, Value: 1
+							23 text 缺陷辅助判定
+						24 container
+							25 radio button (settable, integer) Description: 报告辅助生成, Value: 0
+							26 text 报告辅助生成
+					27 text 项目编号
+					28 text PROJECT-DEMO-001
+					29 text 模型：Qwen3-0.6B M3
+					30 text 知识库：PostgreSQL 18.6
+					31 text 向量检索：pgvector 0.8.1
+					32 text 混合检索：BM25 + BGE + RRF
+					33 button 清空当前证据
+						34 text 清空当前证据
+			35 container
+				36 button Deploy
+				37 pop up button (collapsed) Description: Main menu, Secondary Actions: Expand
+			38 container stMain
+				39 heading 商用密码应用安全性辅助评估系统, Value: 1, ID: 3a72edd7
+					40 text 商用密码应用安全性辅助评估系统
+					41 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#3a72edd7
+				42 text 本系统仅用于模拟工程验证。知识、规则及审核记录不构成正式密评依据。请勿上传未经授权的实际项目材料。
+				43 heading 数据库存储保密性辅助判定, Value: 3, ID: 25a32510
+					44 text 数据库存储保密性辅助判定
+					45 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#25a32510
+				46 text 当前仅支持 MIPE-DEMO-001 / 0.1.0
+				47 container
+					48 container Selected values
+						49 container DB-01
+							50 text DB-01
+							51 button Remove DB-01
+						52 container DB-02
+							53 text DB-02
+							54 button Remove DB-02
+						55 container DB-03
+							56 text DB-03
+							57 button Remove DB-03
+						58 container DB-04
+							59 text DB-04
+							60 button Remove DB-04
+					61 combo box (collapsed, settable) Description: 已核查为适用的数据库对象, ID: react-aria2634024872-:r14o:, Secondary Actions: Expand
+					62 button Description: Clear all, ID: react-aria2634024872-:r15o:
+					63 pop up button (collapsed) Description: Open, ID: react-aria2634024872-:r14k:, Secondary Actions: Expand
+				64 container
+					65 checkbox (settable, integer) Description: 确认四个模拟数据库对象的清单完整, Value: 1
+					66 text 确认四个模拟数据库对象的清单完整
+				67 button 执行确定性规则判定
+					68 text 执行确定性规则判定
+				232 container
+					233 text 辅助判定结果
+					234 text 证据不足
+				235 container
+					236 text 已确认问题
+					237 text 1
+				238 container
+					239 text 待核查对象
+					240 text 4
+				241 heading 对象级判定, Value: 3, ID: 86a4ec5f
+					242 text 对象级判定
+					243 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#86a4ec5f
+				244 container
+					245 container (opacity: 0)
+						246 button (opacity: 0) Show/hide columns
+						247 button (opacity: 0) Download as CSV
+						248 button (opacity: 0) Search
+						249 button (opacity: 0) Fullscreen
+					250 image
+						392 table
+							393 row 对象 结果 缺陷数 是否待核查
+								394 cell (selectable) 对象
+								395 cell (selectable) 结果
+								396 cell (selectable) 缺陷数
+								397 cell (selectable) 是否待核查
+							398 container
+								399 row (selectable) DB-01 证据不足 0 true
+									400 cell (selectable) Value: DB-01, ID: glide-cell-0-0
+									401 cell (selectable) Value: 证据不足, ID: glide-cell-1-0
+									402 cell (selectable) Value: 0, ID: glide-cell-2-0
+									403 cell (selectable) Value: true, ID: glide-cell-3-0
+								404 row (selectable) DB-02 证据不足 0 true
+									405 cell (selectable) Value: DB-02, ID: glide-cell-0-1
+									406 cell (selectable) Value: 证据不足, ID: glide-cell-1-1
+									407 cell (selectable) Value: 0, ID: glide-cell-2-1
+									408 cell (selectable) Value: true, ID: glide-cell-3-1
+								409 row (selectable) DB-03 证据不足 0 true
+									410 cell (selectable) Value: DB-03, ID: glide-cell-0-2
+									411 cell (selectable) Value: 证据不足, ID: glide-cell-1-2
+									412 cell (selectable) Value: 0, ID: glide-cell-2-2
+									413 cell (selectable) Value: true, ID: glide-cell-3-2
+								414 row (selectable) DB-04 不符合 1 true
+									415 cell (selectable) Value: DB-04, ID: glide-cell-0-3
+									416 cell (selectable) Value: 不符合, ID: glide-cell-1-3
+									417 cell (selectable) Value: 1, ID: glide-cell-2-3
+									418 cell (selectable) Value: true, ID: glide-cell-3-3
+				251 heading 已确认问题, Value: 3, ID: 1b278d99
+					252 text 已确认问题
+					253 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#1b278d99
+				254 container
+					255 text [
+					256 container
+						257 text 0 :
+					258 text {
+					259 container
+						260 text " object_id "
+					261 text :
+					262 container
+						263 text " DB-04 "
+					264 container
+						265 text " field "
+					266 text :
+					267 container
+						268 text " encryption_enabled "
+					269 container
+						270 text " expected "
+					271 text :
+					272 text true
+					273 container
+						274 text " actual "
+					275 text :
+					276 text false
+					277 container
+						278 text " evidence_ids " :
+					279 text [
+					280 container
+						281 text 0 :
+					282 container
+						283 text " EV-0bbb552e4bab0335593c857638a8458ed0507a0da6e155b51538d622a301a033 "
+					284 text ] } ]
+				285 heading 待核查事项, Value: 3, ID: 41311bf1
+					286 text 待核查事项
+					287 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#41311bf1
+				288 container
+					289 text [
+					290 container
+						291 text 0 :
+					292 text {
+					293 container
+						294 text " ref "
+					295 text :
+					296 container
+						297 text " P1 "
+					298 container
+						299 text " object_id "
+					300 text :
+					301 container
+						302 text " DB-01 "
+					303 container
+						304 text " missing " :
+					305 text [
+					306 container
+						307 text 0 :
+					308 container
+						309 text " 算法及使用方式 "
+					310 container
+						311 text 1 :
+					312 container
+						313 text " 密钥管理 "
+					314 text ] }
+					315 container
+						316 text 1 :
+					317 text {
+					318 container
+						319 text " ref "
+					320 text :
+					321 container
+						322 text " P2 "
+					323 container
+						324 text " object_id "
+					325 text :
+					326 container
+						327 text " DB-02 "
+					328 container
+						329 text " missing " :
+					330 text [
+					331 container
+						332 text 0 :
+					333 container
+						334 text " 算法及使用方式 "
+					335 container
+						336 text 1 :
+					337 container
+						338 text " 密钥管理 "
+					339 text ] }
+					340 container
+						341 text 2 :
+					342 text {
+					343 container
+						344 text " ref "
+					345 text :
+					346 container
+						347 text " P3 "
+					348 container
+						349 text " object_id "
+					350 text :
+					351 container
+						352 text " DB-03 "
+					353 container
+						354 text " missing " :
+					355 text [
+					356 container
+						357 text 0 :
+					358 container
+						359 text " 算法及使用方式 "
+					360 container
+						361 text 1 :
+					362 container
+						363 text " 密钥管理 "
+					364 text ] }
+					365 container
+						366 text 3 :
+					367 text {
+					368 container
+						369 text " ref "
+					370 text :
+					371 container
+						372 text " P4 "
+					373 container
+						374 text " object_id "
+					375 text :
+					376 container
+						377 text " DB-04 "
+					378 container
+						379 text " missing " :
+					380 text [
+					381 container
+						382 text 0 :
+					383 container
+						384 text " 算法及使用方式 "
+					385 container
+						386 text 1 :
+					387 container
+						388 text " 密钥管理 "
+					389 text ] } ]
+				390 button (collapsed) 完整规则执行记录, Secondary Actions: Expand
+					391 text 完整规则执行记录
+				230 button 调用M3生成辅助分析
+					231 text 调用M3生成辅助分析
+				419 heading M3辅助分析结果, Value: 3, ID: m3
+					420 text M3辅助分析结果
+					421 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#m3
+				422 text 模型输出契约未通过，不影响规则判定结果
+				423 text Invalid reference type
+				424 button (collapsed) 查看模型原始输出, Secondary Actions: Expand
+					425 text 查看模型原始输出
+
+The focused UI element is 230 button 调用M3生成辅助分析

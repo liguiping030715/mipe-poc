@@ -1,0 +1,200 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MIPE Knowledge Unit",
+  "type": "object",
+  "required": [
+    "knowledge_id",
+    "version",
+    "assessment_item",
+    "normative_basis",
+    "evidence_types",
+    "defect_description",
+    "severity",
+    "remediation",
+    "applicability",
+    "decision_rule",
+    "provenance"
+  ],
+  "properties": {
+    "knowledge_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string"
+    },
+    "assessment_item": {
+      "type": "object",
+      "required": ["domain", "name", "object_type"],
+      "properties": {
+        "domain": {
+          "enum": [
+            "物理和环境安全",
+            "网络和通信安全",
+            "设备和计算安全",
+            "应用和数据安全",
+            "管理制度",
+            "人员管理",
+            "建设运行",
+            "应急处置"
+          ]
+        },
+        "name": {
+          "type": "string"
+        },
+        "object_type": {
+          "type": "string"
+        }
+      }
+    },
+    "normative_basis": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "source",
+          "clause",
+          "verified"
+        ],
+        "properties": {
+          "source": {
+            "type": "string"
+          },
+          "clause": {
+            "type": ["string", "null"]
+          },
+          "verified": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "evidence_types": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["evidence_id", "type", "required"],
+        "properties": {
+          "evidence_id": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "required": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "defect_description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "severity": {
+      "type": "object",
+      "required": ["level", "basis", "verified"],
+      "properties": {
+        "level": {
+          "type": ["string", "null"]
+        },
+        "basis": {
+          "type": ["string", "null"]
+        },
+        "verified": {
+          "type": "boolean"
+        }
+      }
+    },
+    "remediation": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "applicability": {
+      "$ref": "#/$defs/condition"
+    },
+    "decision_rule": {
+      "type": "object",
+      "required": [
+        "conditions",
+        "object_logic",
+        "aggregation_logic",
+        "partial_criteria",
+        "unknown_policy"
+      ],
+      "properties": {
+        "conditions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        },
+        "object_logic": {
+          "enum": ["all", "any"]
+        },
+        "aggregation_logic": {
+          "const": "object_status_count"
+        },
+        "partial_criteria": {
+          "const": "pass_count_gt_0_and_fail_count_gt_0"
+        },
+        "unknown_policy": {
+          "const": "require_review"
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "source_type",
+        "review_status",
+        "production_enabled"
+      ],
+      "properties": {
+        "source_type": {
+          "enum": [
+            "standard",
+            "historical_case",
+            "synthetic_demo"
+          ]
+        },
+        "review_status": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        },
+        "production_enabled": {
+          "type": "boolean"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "condition": {
+      "type": "object",
+      "required": ["field", "operator", "value"],
+      "properties": {
+        "field": {
+          "type": "string"
+        },
+        "operator": {
+          "enum": ["eq", "neq"]
+        },
+        "value": {
+          "type": ["boolean", "string", "number"]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

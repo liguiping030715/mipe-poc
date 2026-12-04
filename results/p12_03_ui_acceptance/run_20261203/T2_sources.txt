@@ -1,0 +1,307 @@
+Browser tab: 1, Title: "MIPE 商用密码辅助评估", URL: "http://localhost:8501/".
+0 AXWebArea MIPE 商用密码辅助评估, URL: localhost:8501/
+	1 container
+		2 container
+			3 link Description: Skip to main content, Value: localhost:8501/#stMain
+			4 container Description: Sidebar, ID: stSidebar
+				5 container
+					6 heading MIPE, Value: 1
+						7 text MIPE
+					8 text 商用密码应用安全性辅助评估
+					9 text 模拟项目 · 本地单用户PoC
+					10 Description: 业务功能, ID: react-aria2634024872-:r5:
+						11 container
+							12 radio button (settable, integer) Description: 项目概览, Value: 0
+							13 text 项目概览
+						14 container
+							15 radio button (settable, integer) Description: 密评知识问答, Value: 0
+							16 text 密评知识问答
+						17 container
+							18 radio button (settable, integer) Description: 证据辅助核查, Value: 1
+							19 text 证据辅助核查
+						20 container
+							21 radio button (settable, integer) Description: 缺陷辅助判定, Value: 0
+							22 text 缺陷辅助判定
+						23 container
+							24 radio button (settable, integer) Description: 报告辅助生成, Value: 0
+							25 text 报告辅助生成
+					26 text 项目编号
+					27 text PROJECT-DEMO-001
+					28 text 模型：Qwen3-0.6B M3
+					29 text 知识库：PostgreSQL 18.6
+					30 text 向量检索：pgvector 0.8.1
+					31 text 混合检索：BM25 + BGE + RRF
+					32 button 清空当前证据
+						33 text 清空当前证据
+			34 container
+				35 button Deploy
+				36 pop up button (collapsed) Description: Main menu, Secondary Actions: Expand
+			37 container stMain
+				38 heading 商用密码应用安全性辅助评估系统, Value: 1, ID: 3a72edd7
+					39 text 商用密码应用安全性辅助评估系统
+					40 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#3a72edd7
+				41 text 本系统仅用于模拟工程验证。知识、规则及审核记录不构成正式密评依据。请勿上传未经授权的实际项目材料。
+				42 heading 上传测评证据, Value: 3, ID: 285a7917
+					43 text 上传测评证据
+					44 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#285a7917
+				46 container
+					47 Description: 本次抽取方式, ID: react-aria2634024872-:r15:
+						48 container
+							49 radio button (settable, integer) Description: 仅规则（默认）, Value: 1
+							50 text 仅规则（默认）
+						51 container
+							52 radio button (settable, integer) Description: 规则 + M3, Value: 0
+							53 text 规则 + M3
+						54 container
+							55 radio button (settable, integer) Description: 规则 + M3 + RAG, Value: 0
+							56 text 规则 + M3 + RAG
+				196 container
+					197 container 选择模拟证据文件
+						198 button (opacity: 0) file upload
+						199 button Upload
+							200 text Upload
+						201 text 20MB per file
+						202 text  • PDF, DOCX, XLSX, PNG, JPG, PCAP, PCAPNG
+				57 text 点击解析将替换当前证据并使旧审批、判定及报告失效。模型抽取仅支持Word。切换抽取方式本身不会改变已加载批次。
+				58 button 解析上传文件
+					59 text 解析上传文件
+				203 text 当前批次：2 | 抽取方式：RULE | 快照：87c81ac537b113e5197686706c6423b439903f52000284b7975afdda26d95cc0
+				204 container
+					205 text 证据文件
+					206 text 8
+				207 container
+					208 text 原始候选
+					209 text 24
+				210 container
+					211 text 已审批事实
+					212 text 0
+				213 heading 原始证据, Value: 3, ID: 49ec38c
+					214 text 原始证据
+					215 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#49ec38c
+				216 container
+					217 container (opacity: 0)
+						218 button (opacity: 0) Show/hide columns
+						219 button (opacity: 0) Download as CSV
+						220 button (opacity: 0) Search
+						221 button (opacity: 0) Fullscreen
+					222 image
+						223 table
+							224 row 文件编号 文件名称 内容块 解析状态
+								225 cell (selectable) 文件编号
+								226 cell (selectable) 文件名称
+								227 cell (selectable) 内容块
+								228 cell (selectable) 解析状态
+							229 container
+								230 row (selectable) UPLOAD-001 inspection_report.pdf 2 PARSED
+									231 cell (selectable) Value: UPLOAD-001, ID: glide-cell-0-0
+									232 cell (selectable) Value: inspection_report.pdf, ID: glide-cell-1-0
+									233 cell (selectable) Value: 2, ID: glide-cell-2-0
+									234 cell (selectable) Value: PARSED, ID: glide-cell-3-0
+								235 row (selectable) UPLOAD-002 crypto_application_plan.docx 18 PARSED
+									236 cell (selectable) Value: UPLOAD-002, ID: glide-cell-0-1
+									237 cell (selectable) Value: crypto_application_plan.docx, ID: glide-cell-1-1
+									238 cell (selectable) Value: 18, ID: glide-cell-2-1
+									239 cell (selectable) Value: PARSED, ID: glide-cell-3-1
+								240 row (selectable) UPLOAD-003 database_config.xlsx 15 PARSED_WITH_WARNINGS
+									241 cell (selectable) Value: UPLOAD-003, ID: glide-cell-0-2
+									242 cell (selectable) Value: database_config.xlsx, ID: glide-cell-1-2
+									243 cell (selectable) Value: 15, ID: glide-cell-2-2
+									244 cell (selectable) Value: PARSED_WITH_WARNINGS, ID: glide-cell-3-2
+								245 row (selectable) UPLOAD-004 db01_encryption_enabled.png 6 PARSED
+									246 cell (selectable) Value: UPLOAD-004, ID: glide-cell-0-3
+									247 cell (selectable) Value: db01_encryption_enabled.png, ID: glide-cell-1-3
+									248 cell (selectable) Value: 6, ID: glide-cell-2-3
+									249 cell (selectable) Value: PARSED, ID: glide-cell-3-3
+								250 row (selectable) UPLOAD-005 db04_encryption_disabled.png 6 PARSED
+									251 cell (selectable) Value: UPLOAD-005, ID: glide-cell-0-4
+									252 cell (selectable) Value: db04_encryption_disabled.png, ID: glide-cell-1-4
+									253 cell (selectable) Value: 6, ID: glide-cell-2-4
+									254 cell (selectable) Value: PARSED, ID: glide-cell-3-4
+								255 row (selectable) UPLOAD-006 http_demo.pcap 2 PARSED_WITH_WARNINGS
+									256 cell (selectable) Value: UPLOAD-006, ID: glide-cell-0-5
+									257 cell (selectable) Value: http_demo.pcap, ID: glide-cell-1-5
+									258 cell (selectable) Value: 2, ID: glide-cell-2-5
+									259 cell (selectable) Value: PARSED_WITH_WARNINGS, ID: glide-cell-3-5
+								260 row (selectable) UPLOAD-007 tls_demo.pcap 1 PARSED_WITH_WARNINGS
+									261 cell (selectable) Value: UPLOAD-007, ID: glide-cell-0-6
+									262 cell (selectable) Value: tls_demo.pcap, ID: glide-cell-1-6
+									263 cell (selectable) Value: 1, ID: glide-cell-2-6
+									264 cell (selectable) Value: PARSED_WITH_WARNINGS, ID: glide-cell-3-6
+								265 row (selectable) UPLOAD-008 mixed_demo.pcap 4 PARSED_WITH_WARNINGS
+									266 cell (selectable) Value: UPLOAD-008, ID: glide-cell-0-7
+									267 cell (selectable) Value: mixed_demo.pcap, ID: glide-cell-1-7
+									268 cell (selectable) Value: 4, ID: glide-cell-2-7
+									269 cell (selectable) Value: PARSED_WITH_WARNINGS, ID: glide-cell-3-7
+				165 container
+					166 combo box (collapsed, settable) Description: 查看证据解析详情, Value: UPLOAD-001, ID: react-aria2634024872-:r2m:, Secondary Actions: Expand
+					167 pop up button (collapsed) Description: Open, ID: react-aria2634024872-:r2i:, Secondary Actions: Expand
+				270 button (collapsed) 解析内容及文件指纹, Secondary Actions: Expand
+					271 text 解析内容及文件指纹
+				170 button 下载当前原始证据
+					171 text 下载当前原始证据
+				272 button (collapsed) 抽取诊断及模型原始输出, Secondary Actions: Expand
+					273 text 抽取诊断及模型原始输出
+				172 button (collapsed) 非E01观察（禁止审批为存储加密事实）, Secondary Actions: Expand
+					173 text 非E01观察（禁止审批为存储加密事实）
+				274 heading 分级人工审核, Value: 3, ID: 335d6d5a
+					275 text 分级人工审核
+					276 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#335d6d5a
+				277 text 格式校验通过不代表事实真实。请核对实际状态、时间、对象和保护范围；模型与规则分歧不得直接通过。
+				278 text 普通审核（4组）
+				284 container
+					285 button (expanded) DB-01 | encryption_enabled | 待核查, Secondary Actions: Collapse
+						286 text DB-01 | encryption_enabled | 待核查
+					287 text 规则值：
+					288 container
+						289 text [
+						290 container
+							291 text 0 :
+						292 text true
+						293 text ]
+					294 text 模型值：
+					295 container
+						296 text [
+						297 text ]
+					298 text RULE | True | inspection_report.pdf | eb12e7aba9e2
+					299 container
+						300 text Page :1  | UPLOAD-001-B0001 | SHA256: 5740c0d4020c37e9b99af2129a8f67d8ab6854f9277f5f8d70b95990fa0de2a1
+					301 text Synthetic inspection report
+Object: DB-01
+Encryption configuration: enabled
+Algorithm: SM4
+					302 text RULE | True | database_config.xlsx | 8d5fb095afb1
+					303 container
+						304 text Sheet :Database !A2 | UPLOAD-003-B0004 | SHA256: 3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8
+					305 text DB-01
+					306 container
+						307 text Sheet :Database !B2 | UPLOAD-003-B0005 | SHA256: 3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8
+					308 text True
+					309 text RULE | True | database_config.xlsx | b82d3134cf9b
+					310 container
+						311 text Sheet :Database !A1 | UPLOAD-003-B0001 | SHA256: 3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8
+					312 text object_id
+					313 container
+						314 text Sheet :Database !B1 | UPLOAD-003-B0002 | SHA256: 3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8
+					315 text encryption_enabled
+					316 container
+						317 text Sheet :Database !A2 | UPLOAD-003-B0004 | SHA256: 3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8
+					318 text DB-01
+					319 container
+						320 text Sheet :Database !B2 | UPLOAD-003-B0005 | SHA256: 3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8
+					321 text True
+					322 text RULE | True | db01_encryption_enabled.png | 3e5f0188c614
+					323 text Image:(37,24,421,71) | UPLOAD-004-B0001 | SHA256: 35563b3ef6c50ed687ff71d764b3a11eb29bf9dae7d73e9db09b4b8db21c5474
+					324 text 数据库安全管理系统
+					325 text Image:(51,142,357,189) | UPLOAD-004-B0002 | SHA256: 35563b3ef6c50ed687ff71d764b3a11eb29bf9dae7d73e9db09b4b8db21c5474
+					326 text 对象编号：DB-01
+					327 text Image:(53,231,437,275) | UPLOAD-004-B0003 | SHA256: 35563b3ef6c50ed687ff71d764b3a11eb29bf9dae7d73e9db09b4b8db21c5474
+					328 text 存储加密状态：已启用
+					329 text Image:(54,316,329,358) | UPLOAD-004-B0004 | SHA256: 35563b3ef6c50ed687ff71d764b3a11eb29bf9dae7d73e9db09b4b8db21c5474
+					330 text 密码算法：SM4
+					331 text Image:(53,401,477,444) | UPLOAD-004-B0005 | SHA256: 35563b3ef6c50ed687ff71d764b3a11eb29bf9dae7d73e9db09b4b8db21c5474
+					332 text 配置来源：模拟测试环境
+					333 text Image:(54,488,438,528) | UPLOAD-004-B0006 | SHA256: 35563b3ef6c50ed687ff71d764b3a11eb29bf9dae7d73e9db09b4b8db21c5474
+					334 text 本截图仅用于工程验证
+					335 text 当前审核记录：
+					336 container
+						337 text {
+						338 container
+							339 text " snapshot_id "
+						340 text :
+						341 container
+							342 text " 87c81ac537b113e5197686706c6423b439903f52000284b7975afdda26d95cc0 "
+						343 container
+							344 text " group_id "
+						345 text :
+						346 container
+							347 text " d62189e24890b763a0e7c6c801ba3b83db5236e9df812d82792b3895c9a982c3 "
+						348 container
+							349 text " project_id "
+						350 text :
+						351 container
+							352 text " PROJECT-DEMO-001 "
+						353 container
+							354 text " object_id "
+						355 text :
+						356 container
+							357 text " DB-01 "
+						358 container
+							359 text " field "
+						360 text :
+						361 container
+							362 text " encryption_enabled "
+						363 container
+							364 text " queue "
+						365 text :
+						366 container
+							367 text " ordinary_review "
+						368 container
+							369 text " decision "
+						370 text :
+						371 container
+							372 text " PENDING "
+						373 container
+							374 text " reason "
+						375 text :
+						376 container
+							377 text " "
+						378 container
+							379 text " reviewer_id "
+						380 text :
+						381 text NULL
+						382 container
+							383 text " selected_candidate_id "
+						384 text :
+						385 text NULL
+						386 container
+							387 text " candidate_dispositions " :
+						388 text {
+						389 container
+							390 text " eb12e7aba9e282995bc326d10ea3d520d4e750d7764f9c6033b4efc3dd2f85c3 "
+						391 text :
+						392 container
+							393 text " PENDING "
+						394 container
+							395 text " 8d5fb095afb11abb77d7d7373fe3bf6638aa0dc43102867efe4af684a9921e8c "
+						396 text :
+						397 container
+							398 text " PENDING "
+						399 container
+							400 text " b82d3134cf9bbec36d157884733d8bdccba14e9b1d6ebbf76e98475cab9e9064 "
+						401 text :
+						402 container
+							403 text " PENDING "
+						404 container
+							405 text " 3e5f0188c614d0590f72889c47fc2b8be513b5d2d082271bc0cefba25e9663b5 "
+						406 text :
+						407 container
+							408 text " PENDING "
+						409 text } }
+					410 container
+						411 combo box (collapsed, settable) Description: 审核决定, Value: 待核查, ID: react-aria2634024872-:r7b:, Secondary Actions: Expand
+						412 pop up button (collapsed) Description: Open, ID: react-aria2634024872-:r77:, Secondary Actions: Expand
+					413 container
+						414 combo box (collapsed, settable) Description: 确认或解决分歧时选择具体证据（拒绝/待核查须不选择）, Value: 不选择, ID: react-aria2634024872-:r7q:, Secondary Actions: Expand
+						415 pop up button (collapsed) Description: Open, ID: react-aria2634024872-:r7m:, Secondary Actions: Expand
+					416 container
+						417 text entry area (settable) Description: 审核依据 / 拒绝原因 / 补证事项, ID: :r83:
+					418 container
+						419 checkbox (settable, integer) Description: 确认已核对原始证据、对象、时间及保护范围, Value: 0
+						420 text 确认已核对原始证据、对象、时间及保护范围
+					421 button 保存本组审核决定
+						422 text 保存本组审核决定
+				181 button (collapsed) DB-02 | encryption_enabled | 待核查, Secondary Actions: Expand
+					182 text DB-02 | encryption_enabled | 待核查
+				183 button (collapsed) DB-03 | encryption_enabled | 待核查, Secondary Actions: Expand
+					184 text DB-03 | encryption_enabled | 待核查
+				185 button (collapsed) DB-04 | encryption_enabled | 待核查, Secondary Actions: Expand
+					186 text DB-04 | encryption_enabled | 待核查
+				281 text 重点复核（模型独有）（0组）
+				189 text 规则候选冲突（0组）
+				190 text 模型分歧（0组）
+				282 button (collapsed) 当前已审批事实及审核记录, Secondary Actions: Expand
+					283 text 当前已审批事实及审核记录
+				194 button 下载当前批次审核及错误记录
+					195 text 下载当前批次审核及错误记录
+
+The focused UI element is 285 button (expanded) DB-01 | encryption_enabled | 待核查, Secondary Actions: Collapse

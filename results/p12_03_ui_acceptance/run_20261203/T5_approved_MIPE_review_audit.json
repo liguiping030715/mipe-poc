@@ -1,0 +1,663 @@
+{
+  "project_id": "PROJECT-DEMO-001",
+  "snapshot_id": "2b494d1c68e87ca18408cfc2a453aa3982757eeea3dac53c02553252d6e81f4e",
+  "batch_id": 5,
+  "extraction_mode": "RULE",
+  "review_view": {
+    "snapshot_id": "2b494d1c68e87ca18408cfc2a453aa3982757eeea3dac53c02553252d6e81f4e",
+    "project_id": "PROJECT-DEMO-001",
+    "batch_id": 5,
+    "allowed_objects": [
+      "DB-01",
+      "DB-02",
+      "DB-03",
+      "DB-04"
+    ],
+    "queues": {
+      "ordinary_review": [
+        {
+          "project_id": "PROJECT-DEMO-001",
+          "object_id": "DB-01",
+          "field": "encryption_enabled",
+          "rule_values": [
+            true
+          ],
+          "model_values": [],
+          "proposals": [
+            {
+              "method": "RULE",
+              "candidate": {
+                "project_id": "PROJECT-DEMO-001",
+                "document_id": "UPLOAD-001",
+                "filename": "database_config.xlsx",
+                "file_sha256": "3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8",
+                "object_id": "DB-01",
+                "field": "encryption_enabled",
+                "value": true,
+                "semantic_type": "CONFIG_DECLARATION",
+                "source_blocks": [
+                  {
+                    "block_id": "UPLOAD-001-B0004",
+                    "location": "Sheet:Database!A2",
+                    "content": "DB-01"
+                  },
+                  {
+                    "block_id": "UPLOAD-001-B0005",
+                    "location": "Sheet:Database!B2",
+                    "content": "True"
+                  }
+                ],
+                "verified": false,
+                "candidate_id": "46758b59b862e47cfa8975815033f9b40d5f70659b290b843fe1956472ab4491"
+              }
+            },
+            {
+              "method": "RULE",
+              "candidate": {
+                "project_id": "PROJECT-DEMO-001",
+                "document_id": "UPLOAD-001",
+                "filename": "database_config.xlsx",
+                "file_sha256": "3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8",
+                "object_id": "DB-01",
+                "field": "encryption_enabled",
+                "value": true,
+                "semantic_type": "CONFIG_DECLARATION",
+                "source_blocks": [
+                  {
+                    "block_id": "UPLOAD-001-B0001",
+                    "location": "Sheet:Database!A1",
+                    "content": "object_id"
+                  },
+                  {
+                    "block_id": "UPLOAD-001-B0002",
+                    "location": "Sheet:Database!B1",
+                    "content": "encryption_enabled"
+                  },
+                  {
+                    "block_id": "UPLOAD-001-B0004",
+                    "location": "Sheet:Database!A2",
+                    "content": "DB-01"
+                  },
+                  {
+                    "block_id": "UPLOAD-001-B0005",
+                    "location": "Sheet:Database!B2",
+                    "content": "True"
+                  }
+                ],
+                "verified": false,
+                "extraction_method": "STRUCTURED_V2",
+                "candidate_id": "b09d67f0798393a8385c9b441bf60fc5ed144299b88a1280eddf7f09f211e10a"
+              }
+            }
+          ],
+          "verified": false,
+          "value": true,
+          "requires_resolution": false,
+          "status": "ORDINARY_REVIEW",
+          "queue": "ordinary_review",
+          "group_id": "ceb08ffeb45603b5b492caee7c57b3f2c5a7b32e2a4804d972c2bbaeffb3dc46"
+        },
+        {
+          "project_id": "PROJECT-DEMO-001",
+          "object_id": "DB-02",
+          "field": "encryption_enabled",
+          "rule_values": [
+            true
+          ],
+          "model_values": [],
+          "proposals": [
+            {
+              "method": "RULE",
+              "candidate": {
+                "project_id": "PROJECT-DEMO-001",
+                "document_id": "UPLOAD-001",
+                "filename": "database_config.xlsx",
+                "file_sha256": "3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8",
+                "object_id": "DB-02",
+                "field": "encryption_enabled",
+                "value": true,
+                "semantic_type": "CONFIG_DECLARATION",
+                "source_blocks": [
+                  {
+                    "block_id": "UPLOAD-001-B0008",
+                    "location": "Sheet:Database!A3",
+                    "content": "DB-02"
+                  },
+                  {
+                    "block_id": "UPLOAD-001-B0009",
+                    "location": "Sheet:Database!B3",
+                    "content": "True"
+                  }
+                ],
+                "verified": false,
+                "candidate_id": "8ebbd6329d1c7e47adaf7c5a845c925cf2d808f55751a1e20f0d6f44db362141"
+              }
+            },
+            {
+              "method": "RULE",
+              "candidate": {
+                "project_id": "PROJECT-DEMO-001",
+                "document_id": "UPLOAD-001",
+                "filename": "database_config.xlsx",
+                "file_sha256": "3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8",
+                "object_id": "DB-02",
+                "field": "encryption_enabled",
+                "value": true,
+                "semantic_type": "CONFIG_DECLARATION",
+                "source_blocks": [
+                  {
+                    "block_id": "UPLOAD-001-B0001",
+                    "location": "Sheet:Database!A1",
+                    "content": "object_id"
+                  },
+                  {
+                    "block_id": "UPLOAD-001-B0002",
+                    "location": "Sheet:Database!B1",
+                    "content": "encryption_enabled"
+                  },
+                  {
+                    "block_id": "UPLOAD-001-B0008",
+                    "location": "Sheet:Database!A3",
+                    "content": "DB-02"
+                  },
+                  {
+                    "block_id": "UPLOAD-001-B0009",
+                    "location": "Sheet:Database!B3",
+                    "content": "True"
+                  }
+                ],
+                "verified": false,
+                "extraction_method": "STRUCTURED_V2",
+                "candidate_id": "d2a3f08f524189a1bf7d70310fec8f3e19bcd8fa52a9f4765db060aee1cb3551"
+              }
+            }
+          ],
+          "verified": false,
+          "value": true,
+          "requires_resolution": false,
+          "status": "ORDINARY_REVIEW",
+          "queue": "ordinary_review",
+          "group_id": "d4c911ec726ed9225633f3b54ebd363b1d797a77947652af429089294639cd41"
+        },
+        {
+          "project_id": "PROJECT-DEMO-001",
+          "object_id": "DB-03",
+          "field": "encryption_enabled",
+          "rule_values": [
+            true
+          ],
+          "model_values": [],
+          "proposals": [
+            {
+              "method": "RULE",
+              "candidate": {
+                "project_id": "PROJECT-DEMO-001",
+                "document_id": "UPLOAD-001",
+                "filename": "database_config.xlsx",
+                "file_sha256": "3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8",
+                "object_id": "DB-03",
+                "field": "encryption_enabled",
+                "value": true,
+                "semantic_type": "CONFIG_DECLARATION",
+                "source_blocks": [
+                  {
+                    "block_id": "UPLOAD-001-B0011",
+                    "location": "Sheet:Database!A4",
+                    "content": "DB-03"
+                  },
+                  {
+                    "block_id": "UPLOAD-001-B0012",
+                    "location": "Sheet:Database!B4",
+                    "content": "True"
+                  }
+                ],
+                "verified": false,
+                "candidate_id": "c54e6c9650e66e6cfca77f8215950a80b28b2a2ade8bd5ed5680d84307b38f5b"
+              }
+            },
+            {
+              "method": "RULE",
+              "candidate": {
+                "project_id": "PROJECT-DEMO-001",
+                "document_id": "UPLOAD-001",
+                "filename": "database_config.xlsx",
+                "file_sha256": "3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8",
+                "object_id": "DB-03",
+                "field": "encryption_enabled",
+                "value": true,
+                "semantic_type": "CONFIG_DECLARATION",
+                "source_blocks": [
+                  {
+                    "block_id": "UPLOAD-001-B0001",
+                    "location": "Sheet:Database!A1",
+                    "content": "object_id"
+                  },
+                  {
+                    "block_id": "UPLOAD-001-B0002",
+                    "location": "Sheet:Database!B1",
+                    "content": "encryption_enabled"
+                  },
+                  {
+                    "block_id": "UPLOAD-001-B0011",
+                    "location": "Sheet:Database!A4",
+                    "content": "DB-03"
+                  },
+                  {
+                    "block_id": "UPLOAD-001-B0012",
+                    "location": "Sheet:Database!B4",
+                    "content": "True"
+                  }
+                ],
+                "verified": false,
+                "extraction_method": "STRUCTURED_V2",
+                "candidate_id": "faa67bdf7ab03cba978a34e527c9c2a477d025b5ba29d493eb41d0e2e69e0f18"
+              }
+            }
+          ],
+          "verified": false,
+          "value": true,
+          "requires_resolution": false,
+          "status": "ORDINARY_REVIEW",
+          "queue": "ordinary_review",
+          "group_id": "d306facacbdc0ccf2387edc36b095f503b8cdcb565727a77bb2bd025a8cc773d"
+        },
+        {
+          "project_id": "PROJECT-DEMO-001",
+          "object_id": "DB-04",
+          "field": "encryption_enabled",
+          "rule_values": [
+            false
+          ],
+          "model_values": [],
+          "proposals": [
+            {
+              "method": "RULE",
+              "candidate": {
+                "project_id": "PROJECT-DEMO-001",
+                "document_id": "UPLOAD-001",
+                "filename": "database_config.xlsx",
+                "file_sha256": "3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8",
+                "object_id": "DB-04",
+                "field": "encryption_enabled",
+                "value": false,
+                "semantic_type": "CONFIG_DECLARATION",
+                "source_blocks": [
+                  {
+                    "block_id": "UPLOAD-001-B0014",
+                    "location": "Sheet:Database!A5",
+                    "content": "DB-04"
+                  },
+                  {
+                    "block_id": "UPLOAD-001-B0015",
+                    "location": "Sheet:Database!B5",
+                    "content": "False"
+                  }
+                ],
+                "verified": false,
+                "candidate_id": "0bbb552e4bab0335593c857638a8458ed0507a0da6e155b51538d622a301a033"
+              }
+            },
+            {
+              "method": "RULE",
+              "candidate": {
+                "project_id": "PROJECT-DEMO-001",
+                "document_id": "UPLOAD-001",
+                "filename": "database_config.xlsx",
+                "file_sha256": "3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8",
+                "object_id": "DB-04",
+                "field": "encryption_enabled",
+                "value": false,
+                "semantic_type": "CONFIG_DECLARATION",
+                "source_blocks": [
+                  {
+                    "block_id": "UPLOAD-001-B0001",
+                    "location": "Sheet:Database!A1",
+                    "content": "object_id"
+                  },
+                  {
+                    "block_id": "UPLOAD-001-B0002",
+                    "location": "Sheet:Database!B1",
+                    "content": "encryption_enabled"
+                  },
+                  {
+                    "block_id": "UPLOAD-001-B0014",
+                    "location": "Sheet:Database!A5",
+                    "content": "DB-04"
+                  },
+                  {
+                    "block_id": "UPLOAD-001-B0015",
+                    "location": "Sheet:Database!B5",
+                    "content": "False"
+                  }
+                ],
+                "verified": false,
+                "extraction_method": "STRUCTURED_V2",
+                "candidate_id": "54ff0aeea3175bfa6ed61238c9b5dc550854c85010a2a1f608412342da260cc8"
+              }
+            }
+          ],
+          "verified": false,
+          "value": false,
+          "requires_resolution": false,
+          "status": "ORDINARY_REVIEW",
+          "queue": "ordinary_review",
+          "group_id": "f2ce8de3432d851df3f1ba332203f125739b5b6cb4a5ac1df95b8cd9e00c0aad"
+        }
+      ],
+      "priority_review": [],
+      "evidence_conflicts": [],
+      "model_disagreements": []
+    },
+    "excluded_observations": [
+      {
+        "method": "RULE",
+        "candidate": {
+          "project_id": "PROJECT-DEMO-001",
+          "document_id": "UPLOAD-001",
+          "filename": "database_config.xlsx",
+          "file_sha256": "3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8",
+          "object_id": "DB-02",
+          "field": "algorithm_name",
+          "value": "SM4",
+          "semantic_type": "CONFIG_DECLARATION",
+          "source_blocks": [
+            {
+              "block_id": "UPLOAD-001-B0008",
+              "location": "Sheet:Database!A3",
+              "content": "DB-02"
+            },
+            {
+              "block_id": "UPLOAD-001-B0010",
+              "location": "Sheet:Database!C3",
+              "content": "SM4"
+            }
+          ],
+          "verified": false,
+          "candidate_id": "1012f09a73dc12b06a3d278a225fec6244983e2b4c751293b87e73cb740617ae"
+        },
+        "reason": "OUTSIDE_E01_SCOPE"
+      },
+      {
+        "method": "RULE",
+        "candidate": {
+          "project_id": "PROJECT-DEMO-001",
+          "document_id": "UPLOAD-001",
+          "filename": "database_config.xlsx",
+          "file_sha256": "3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8",
+          "object_id": "DB-01",
+          "field": "algorithm_name",
+          "value": "SM4",
+          "semantic_type": "CONFIG_DECLARATION",
+          "source_blocks": [
+            {
+              "block_id": "UPLOAD-001-B0004",
+              "location": "Sheet:Database!A2",
+              "content": "DB-01"
+            },
+            {
+              "block_id": "UPLOAD-001-B0006",
+              "location": "Sheet:Database!C2",
+              "content": "SM4"
+            }
+          ],
+          "verified": false,
+          "candidate_id": "ee54dc236514ac9f457cbb9eb49f7123658b4f50ef8ca397faebf9eca2807e3c"
+        },
+        "reason": "OUTSIDE_E01_SCOPE"
+      },
+      {
+        "method": "RULE",
+        "candidate": {
+          "project_id": "PROJECT-DEMO-001",
+          "document_id": "UPLOAD-001",
+          "filename": "database_config.xlsx",
+          "file_sha256": "3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8",
+          "object_id": "DB-03",
+          "field": "algorithm_name",
+          "value": "SM4",
+          "semantic_type": "CONFIG_DECLARATION",
+          "source_blocks": [
+            {
+              "block_id": "UPLOAD-001-B0011",
+              "location": "Sheet:Database!A4",
+              "content": "DB-03"
+            },
+            {
+              "block_id": "UPLOAD-001-B0013",
+              "location": "Sheet:Database!C4",
+              "content": "SM4"
+            }
+          ],
+          "verified": false,
+          "candidate_id": "7a7d8aeb7872974a519c7cc760c19940b7a44808a2aebbc5787b38d215cc2ff5"
+        },
+        "reason": "OUTSIDE_E01_SCOPE"
+      }
+    ],
+    "mode": "synthetic_demo_only",
+    "production_enabled": false
+  },
+  "decisions": [
+    {
+      "project_id": "PROJECT-DEMO-001",
+      "snapshot_id": "2b494d1c68e87ca18408cfc2a453aa3982757eeea3dac53c02553252d6e81f4e",
+      "group_id": "ceb08ffeb45603b5b492caee7c57b3f2c5a7b32e2a4804d972c2bbaeffb3dc46",
+      "reviewer_id": "DEMO-REVIEWER",
+      "decision": "APPROVE",
+      "reason": "P12-03模拟验收：核对Database!A2/B2，DB-01存储加密状态为True，仅确认E01。",
+      "confirmed": true,
+      "candidate_id": "46758b59b862e47cfa8975815033f9b40d5f70659b290b843fe1956472ab4491"
+    },
+    {
+      "project_id": "PROJECT-DEMO-001",
+      "snapshot_id": "2b494d1c68e87ca18408cfc2a453aa3982757eeea3dac53c02553252d6e81f4e",
+      "group_id": "d4c911ec726ed9225633f3b54ebd363b1d797a77947652af429089294639cd41",
+      "reviewer_id": "DEMO-REVIEWER",
+      "decision": "APPROVE",
+      "reason": "P12-03模拟验收：核对Database!A3/B3，DB-02存储加密状态为True，仅确认E01。",
+      "confirmed": true,
+      "candidate_id": "8ebbd6329d1c7e47adaf7c5a845c925cf2d808f55751a1e20f0d6f44db362141"
+    },
+    {
+      "project_id": "PROJECT-DEMO-001",
+      "snapshot_id": "2b494d1c68e87ca18408cfc2a453aa3982757eeea3dac53c02553252d6e81f4e",
+      "group_id": "d306facacbdc0ccf2387edc36b095f503b8cdcb565727a77bb2bd025a8cc773d",
+      "reviewer_id": "DEMO-REVIEWER",
+      "decision": "APPROVE",
+      "reason": "P12-03模拟验收：核对Database!A4/B4，DB-03存储加密状态为True，仅确认E01。",
+      "confirmed": true,
+      "candidate_id": "c54e6c9650e66e6cfca77f8215950a80b28b2a2ade8bd5ed5680d84307b38f5b"
+    },
+    {
+      "project_id": "PROJECT-DEMO-001",
+      "snapshot_id": "2b494d1c68e87ca18408cfc2a453aa3982757eeea3dac53c02553252d6e81f4e",
+      "group_id": "f2ce8de3432d851df3f1ba332203f125739b5b6cb4a5ac1df95b8cd9e00c0aad",
+      "reviewer_id": "DEMO-REVIEWER",
+      "decision": "APPROVE",
+      "reason": "P12-03模拟验收：核对Database!A5/B5，DB-04存储加密状态为False，仅确认E01。",
+      "confirmed": true,
+      "candidate_id": "0bbb552e4bab0335593c857638a8458ed0507a0da6e155b51538d622a301a033"
+    }
+  ],
+  "review_records": [
+    {
+      "snapshot_id": "2b494d1c68e87ca18408cfc2a453aa3982757eeea3dac53c02553252d6e81f4e",
+      "group_id": "ceb08ffeb45603b5b492caee7c57b3f2c5a7b32e2a4804d972c2bbaeffb3dc46",
+      "project_id": "PROJECT-DEMO-001",
+      "object_id": "DB-01",
+      "field": "encryption_enabled",
+      "queue": "ordinary_review",
+      "decision": "APPROVE",
+      "reason": "P12-03模拟验收：核对Database!A2/B2，DB-01存储加密状态为True，仅确认E01。",
+      "reviewer_id": "DEMO-REVIEWER",
+      "selected_candidate_id": "46758b59b862e47cfa8975815033f9b40d5f70659b290b843fe1956472ab4491",
+      "candidate_dispositions": {
+        "46758b59b862e47cfa8975815033f9b40d5f70659b290b843fe1956472ab4491": "APPROVED",
+        "b09d67f0798393a8385c9b441bf60fc5ed144299b88a1280eddf7f09f211e10a": "NOT_SELECTED"
+      }
+    },
+    {
+      "snapshot_id": "2b494d1c68e87ca18408cfc2a453aa3982757eeea3dac53c02553252d6e81f4e",
+      "group_id": "d4c911ec726ed9225633f3b54ebd363b1d797a77947652af429089294639cd41",
+      "project_id": "PROJECT-DEMO-001",
+      "object_id": "DB-02",
+      "field": "encryption_enabled",
+      "queue": "ordinary_review",
+      "decision": "APPROVE",
+      "reason": "P12-03模拟验收：核对Database!A3/B3，DB-02存储加密状态为True，仅确认E01。",
+      "reviewer_id": "DEMO-REVIEWER",
+      "selected_candidate_id": "8ebbd6329d1c7e47adaf7c5a845c925cf2d808f55751a1e20f0d6f44db362141",
+      "candidate_dispositions": {
+        "8ebbd6329d1c7e47adaf7c5a845c925cf2d808f55751a1e20f0d6f44db362141": "APPROVED",
+        "d2a3f08f524189a1bf7d70310fec8f3e19bcd8fa52a9f4765db060aee1cb3551": "NOT_SELECTED"
+      }
+    },
+    {
+      "snapshot_id": "2b494d1c68e87ca18408cfc2a453aa3982757eeea3dac53c02553252d6e81f4e",
+      "group_id": "d306facacbdc0ccf2387edc36b095f503b8cdcb565727a77bb2bd025a8cc773d",
+      "project_id": "PROJECT-DEMO-001",
+      "object_id": "DB-03",
+      "field": "encryption_enabled",
+      "queue": "ordinary_review",
+      "decision": "APPROVE",
+      "reason": "P12-03模拟验收：核对Database!A4/B4，DB-03存储加密状态为True，仅确认E01。",
+      "reviewer_id": "DEMO-REVIEWER",
+      "selected_candidate_id": "c54e6c9650e66e6cfca77f8215950a80b28b2a2ade8bd5ed5680d84307b38f5b",
+      "candidate_dispositions": {
+        "c54e6c9650e66e6cfca77f8215950a80b28b2a2ade8bd5ed5680d84307b38f5b": "APPROVED",
+        "faa67bdf7ab03cba978a34e527c9c2a477d025b5ba29d493eb41d0e2e69e0f18": "NOT_SELECTED"
+      }
+    },
+    {
+      "snapshot_id": "2b494d1c68e87ca18408cfc2a453aa3982757eeea3dac53c02553252d6e81f4e",
+      "group_id": "f2ce8de3432d851df3f1ba332203f125739b5b6cb4a5ac1df95b8cd9e00c0aad",
+      "project_id": "PROJECT-DEMO-001",
+      "object_id": "DB-04",
+      "field": "encryption_enabled",
+      "queue": "ordinary_review",
+      "decision": "APPROVE",
+      "reason": "P12-03模拟验收：核对Database!A5/B5，DB-04存储加密状态为False，仅确认E01。",
+      "reviewer_id": "DEMO-REVIEWER",
+      "selected_candidate_id": "0bbb552e4bab0335593c857638a8458ed0507a0da6e155b51538d622a301a033",
+      "candidate_dispositions": {
+        "0bbb552e4bab0335593c857638a8458ed0507a0da6e155b51538d622a301a033": "APPROVED",
+        "54ff0aeea3175bfa6ed61238c9b5dc550854c85010a2a1f608412342da260cc8": "NOT_SELECTED"
+      }
+    }
+  ],
+  "review_events": [
+    {
+      "time_utc": "2026-12-03T02:22:53.551617+00:00",
+      "decision": {
+        "project_id": "PROJECT-DEMO-001",
+        "snapshot_id": "2b494d1c68e87ca18408cfc2a453aa3982757eeea3dac53c02553252d6e81f4e",
+        "group_id": "ceb08ffeb45603b5b492caee7c57b3f2c5a7b32e2a4804d972c2bbaeffb3dc46",
+        "reviewer_id": "DEMO-REVIEWER",
+        "decision": "APPROVE",
+        "reason": "P12-03模拟验收：核对Database!A2/B2，DB-01存储加密状态为True，仅确认E01。",
+        "confirmed": true,
+        "candidate_id": "46758b59b862e47cfa8975815033f9b40d5f70659b290b843fe1956472ab4491"
+      }
+    },
+    {
+      "time_utc": "2026-12-03T02:23:10.769533+00:00",
+      "decision": {
+        "project_id": "PROJECT-DEMO-001",
+        "snapshot_id": "2b494d1c68e87ca18408cfc2a453aa3982757eeea3dac53c02553252d6e81f4e",
+        "group_id": "d4c911ec726ed9225633f3b54ebd363b1d797a77947652af429089294639cd41",
+        "reviewer_id": "DEMO-REVIEWER",
+        "decision": "APPROVE",
+        "reason": "P12-03模拟验收：核对Database!A3/B3，DB-02存储加密状态为True，仅确认E01。",
+        "confirmed": true,
+        "candidate_id": "8ebbd6329d1c7e47adaf7c5a845c925cf2d808f55751a1e20f0d6f44db362141"
+      }
+    },
+    {
+      "time_utc": "2026-12-03T02:23:13.056453+00:00",
+      "decision": {
+        "project_id": "PROJECT-DEMO-001",
+        "snapshot_id": "2b494d1c68e87ca18408cfc2a453aa3982757eeea3dac53c02553252d6e81f4e",
+        "group_id": "d306facacbdc0ccf2387edc36b095f503b8cdcb565727a77bb2bd025a8cc773d",
+        "reviewer_id": "DEMO-REVIEWER",
+        "decision": "APPROVE",
+        "reason": "P12-03模拟验收：核对Database!A4/B4，DB-03存储加密状态为True，仅确认E01。",
+        "confirmed": true,
+        "candidate_id": "c54e6c9650e66e6cfca77f8215950a80b28b2a2ade8bd5ed5680d84307b38f5b"
+      }
+    },
+    {
+      "time_utc": "2026-12-03T02:23:15.281455+00:00",
+      "decision": {
+        "project_id": "PROJECT-DEMO-001",
+        "snapshot_id": "2b494d1c68e87ca18408cfc2a453aa3982757eeea3dac53c02553252d6e81f4e",
+        "group_id": "f2ce8de3432d851df3f1ba332203f125739b5b6cb4a5ac1df95b8cd9e00c0aad",
+        "reviewer_id": "DEMO-REVIEWER",
+        "decision": "APPROVE",
+        "reason": "P12-03模拟验收：核对Database!A5/B5，DB-04存储加密状态为False，仅确认E01。",
+        "confirmed": true,
+        "candidate_id": "0bbb552e4bab0335593c857638a8458ed0507a0da6e155b51538d622a301a033"
+      }
+    }
+  ],
+  "verified_facts": [
+    {
+      "evidence_id": "EV-46758b59b862e47cfa8975815033f9b40d5f70659b290b843fe1956472ab4491",
+      "candidate_id": "46758b59b862e47cfa8975815033f9b40d5f70659b290b843fe1956472ab4491",
+      "project_id": "PROJECT-DEMO-001",
+      "object_id": "DB-01",
+      "evidence_type": "E01",
+      "field": "encryption_enabled",
+      "value": true,
+      "verified": true,
+      "reviewer_id": "DEMO-REVIEWER",
+      "review_mode": "synthetic_demo",
+      "source_ref": "UPLOAD-001/3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8/Sheet:Database!A2;Sheet:Database!B2"
+    },
+    {
+      "evidence_id": "EV-8ebbd6329d1c7e47adaf7c5a845c925cf2d808f55751a1e20f0d6f44db362141",
+      "candidate_id": "8ebbd6329d1c7e47adaf7c5a845c925cf2d808f55751a1e20f0d6f44db362141",
+      "project_id": "PROJECT-DEMO-001",
+      "object_id": "DB-02",
+      "evidence_type": "E01",
+      "field": "encryption_enabled",
+      "value": true,
+      "verified": true,
+      "reviewer_id": "DEMO-REVIEWER",
+      "review_mode": "synthetic_demo",
+      "source_ref": "UPLOAD-001/3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8/Sheet:Database!A3;Sheet:Database!B3"
+    },
+    {
+      "evidence_id": "EV-c54e6c9650e66e6cfca77f8215950a80b28b2a2ade8bd5ed5680d84307b38f5b",
+      "candidate_id": "c54e6c9650e66e6cfca77f8215950a80b28b2a2ade8bd5ed5680d84307b38f5b",
+      "project_id": "PROJECT-DEMO-001",
+      "object_id": "DB-03",
+      "evidence_type": "E01",
+      "field": "encryption_enabled",
+      "value": true,
+      "verified": true,
+      "reviewer_id": "DEMO-REVIEWER",
+      "review_mode": "synthetic_demo",
+      "source_ref": "UPLOAD-001/3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8/Sheet:Database!A4;Sheet:Database!B4"
+    },
+    {
+      "evidence_id": "EV-0bbb552e4bab0335593c857638a8458ed0507a0da6e155b51538d622a301a033",
+      "candidate_id": "0bbb552e4bab0335593c857638a8458ed0507a0da6e155b51538d622a301a033",
+      "project_id": "PROJECT-DEMO-001",
+      "object_id": "DB-04",
+      "evidence_type": "E01",
+      "field": "encryption_enabled",
+      "value": false,
+      "verified": true,
+      "reviewer_id": "DEMO-REVIEWER",
+      "review_mode": "synthetic_demo",
+      "source_ref": "UPLOAD-001/3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8/Sheet:Database!A5;Sheet:Database!B5"
+    }
+  ],
+  "diagnostics": [
+    {
+      "document_id": "UPLOAD-001",
+      "status": "MODEL_DISABLED"
+    }
+  ],
+  "production_enabled": false
+}

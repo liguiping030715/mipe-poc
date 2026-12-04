@@ -1,0 +1,72 @@
+{
+  "experiment": "P8-05",
+  "mode": "synthetic_document_test",
+  "documents": 3,
+  "total_blocks": 35,
+  "verified_documents": 0,
+  "tests": [
+    {
+      "test": "T01 PDF text extraction",
+      "passed": true
+    },
+    {
+      "test": "T02 PDF page attribution",
+      "passed": true
+    },
+    {
+      "test": "T03 Word paragraph extraction",
+      "passed": true
+    },
+    {
+      "test": "T04 Word table extraction",
+      "passed": true
+    },
+    {
+      "test": "T05 Word table attribution",
+      "passed": true
+    },
+    {
+      "test": "T06 Excel cell extraction",
+      "passed": true
+    },
+    {
+      "test": "T07 Excel negative configuration",
+      "passed": true
+    },
+    {
+      "test": "T08 Formula isolation",
+      "passed": true
+    },
+    {
+      "test": "T09 File fingerprint verification",
+      "passed": true
+    },
+    {
+      "test": "T10 Project attribution",
+      "passed": true
+    },
+    {
+      "test": "T11 Parsed documents remain unverified",
+      "passed": true
+    },
+    {
+      "test": "T12 Unique block identifiers",
+      "passed": true
+    },
+    {
+      "test": "T13 PDF without text requires review",
+      "passed": true
+    },
+    {
+      "test": "T14 Corrupted file rejection",
+      "passed": true
+    },
+    {
+      "test": "T15 Unsupported file rejection",
+      "passed": true
+    }
+  ],
+  "passed_tests": 15,
+  "total_tests": 15,
+  "status": "PASS"
+}

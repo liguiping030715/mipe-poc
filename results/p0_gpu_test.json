@@ -1,0 +1,17 @@
+{
+  "experiment": "P0-07",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "capability": [
+    12,
+    0
+  ],
+  "bf16": true,
+  "forward": true,
+  "backward": true,
+  "loss": 2042.4661865234375,
+  "peak_memory_mib": 32.13,
+  "free_memory_mib": 6868.0,
+  "status": "PASS"
+}

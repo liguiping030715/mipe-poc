@@ -1,0 +1,35 @@
+{
+  "experiment": "P2-01",
+  "dataset_type": "synthetic_smoke_test",
+  "expert_reviewed": false,
+  "cpt_tokens": 148,
+  "source_id_isolation": "PASS",
+  "datasets": [
+    {
+      "path": "data/cpt/smoke_train.jsonl",
+      "rows": 8,
+      "sha256": "fb24b8262c282f60ca3db943b72c7e7cf7eb4509b6d68df9edeaea06539586a7"
+    },
+    {
+      "path": "data/sft/smoke_train.jsonl",
+      "rows": 8,
+      "sha256": "404762d5d551a50c6870ac36fd7d8795b730c6843ecf0d4f0a22832315287639"
+    },
+    {
+      "path": "data/dpo/smoke_train.jsonl",
+      "rows": 8,
+      "sha256": "16047c302189d6435a1f430a4cb92380c352a4c182b04d1f2641a523aef0b9ad"
+    },
+    {
+      "path": "data/eval/smoke_dev.jsonl",
+      "rows": 2,
+      "sha256": "c95f1139abc1afbd47c10a58d35c5badd0c3c4043ba47cab5e7bfeaf58392925"
+    },
+    {
+      "path": "data/eval/smoke_test.jsonl",
+      "rows": 4,
+      "sha256": "dfcddb62e78f8c1b89ee5b434c8796b70a92b844ebf8afc0c5efb295b54a78ac"
+    }
+  ],
+  "status": "PASS"
+}

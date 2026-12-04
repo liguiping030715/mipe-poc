@@ -1,0 +1,227 @@
+{
+  "experiment": "P12-01B",
+  "test_type": "real_docx_parse_synthetic_candidates",
+  "tests": [
+    {
+      "test": "T01 Legacy candidate ID preserved",
+      "passed": true
+    },
+    {
+      "test": "T02 No decision means no verified fact",
+      "passed": true
+    },
+    {
+      "test": "T03 Legacy E01 conversion",
+      "passed": true
+    },
+    {
+      "test": "T04 Source trace preserved",
+      "passed": true
+    },
+    {
+      "test": "T05 Semantically wrong but valid model candidate pending",
+      "passed": true
+    },
+    {
+      "test": "T06 Explicit rejection recorded and not materialized",
+      "passed": true
+    },
+    {
+      "test": "T07 Model-only candidate needs and accepts explicit review",
+      "passed": true
+    },
+    {
+      "test": "T08 Cross-file conflict blocks normal approval",
+      "passed": true
+    },
+    {
+      "test": "T09 Unresolved conflict has no verified fact",
+      "passed": true
+    },
+    {
+      "test": "T10 Explicit resolution retains both proposals",
+      "passed": true
+    },
+    {
+      "test": "T11 Model cannot overwrite rule",
+      "passed": true
+    },
+    {
+      "test": "T12 Rule recoverable after explicit disagreement review",
+      "passed": true
+    },
+    {
+      "test": "T13 Old approval invalid after upload generation changes",
+      "passed": true
+    },
+    {
+      "test": "T14 Old approval invalid after inventory changes",
+      "passed": true
+    },
+    {
+      "test": "T15 Old approval invalid when candidate set changes",
+      "passed": true
+    },
+    {
+      "test": "T16 Raw file modification rejected",
+      "passed": true
+    },
+    {
+      "test": "T17 Forged source content rejected",
+      "passed": true
+    },
+    {
+      "test": "T18 Missing source reference rejected",
+      "passed": true
+    },
+    {
+      "test": "T19 Exact object reference mismatch rejected",
+      "passed": true
+    },
+    {
+      "test": "T20 Inventory outsider rejected",
+      "passed": true
+    },
+    {
+      "test": "T21 Cross-project candidate rejected",
+      "passed": true
+    },
+    {
+      "test": "T22 Pre-verified model candidate rejected",
+      "passed": true
+    },
+    {
+      "test": "T23 Tampered legacy candidate ID rejected",
+      "passed": true
+    },
+    {
+      "test": "T24 Fabricated selection rejected",
+      "passed": true
+    },
+    {
+      "test": "T25 Duplicate group decision rejected",
+      "passed": true
+    },
+    {
+      "test": "T26 Explicit reason required",
+      "passed": true
+    },
+    {
+      "test": "T27 Explicit confirmation required",
+      "passed": true
+    },
+    {
+      "test": "T28 Non-E01 design remains excluded",
+      "passed": true
+    },
+    {
+      "test": "T29 Pending cannot select fact",
+      "passed": true
+    },
+    {
+      "test": "T30 Repeatable snapshot and order invariance",
+      "passed": true
+    },
+    {
+      "test": "T31 Missing extraction creates no evidence",
+      "passed": true
+    },
+    {
+      "test": "T32 Wrong reviewer rejected",
+      "passed": true
+    },
+    {
+      "test": "T33 Approval from other project rejected",
+      "passed": true
+    }
+  ],
+  "passed_tests": 33,
+  "total_tests": 33,
+  "wrong_plan_review": {
+    "snapshot_id": "455f52323c292156f4c541bed91e753a74741676465f31efd006d0ce064296ef",
+    "verified_facts": [],
+    "review_records": [
+      {
+        "snapshot_id": "455f52323c292156f4c541bed91e753a74741676465f31efd006d0ce064296ef",
+        "group_id": "38533d1d65fc838c63b1158f957bca831352feb33852749ca24c73604d83be91",
+        "project_id": "PROJECT-P12-REVIEW",
+        "object_id": "DB-02",
+        "field": "encryption_enabled",
+        "queue": "priority_review",
+        "decision": "REJECT",
+        "reason": "计划不是实施证据。",
+        "reviewer_id": "DEMO-REVIEWER",
+        "selected_candidate_id": null,
+        "candidate_dispositions": {
+          "bf6786dcf729ad45eae1d1388bacc4f3391987320f8718df636118b36102494d": "REJECTED"
+        }
+      }
+    ],
+    "review_view": {
+      "snapshot_id": "455f52323c292156f4c541bed91e753a74741676465f31efd006d0ce064296ef",
+      "project_id": "PROJECT-P12-REVIEW",
+      "batch_id": 1,
+      "allowed_objects": [
+        "DB-01",
+        "DB-02",
+        "DB-03",
+        "DB-04"
+      ],
+      "queues": {
+        "ordinary_review": [],
+        "priority_review": [
+          {
+            "project_id": "PROJECT-P12-REVIEW",
+            "object_id": "DB-02",
+            "field": "encryption_enabled",
+            "rule_values": [],
+            "model_values": [
+              true
+            ],
+            "proposals": [
+              {
+                "method": "MODEL",
+                "candidate": {
+                  "project_id": "PROJECT-P12-REVIEW",
+                  "document_id": "D4",
+                  "filename": "D4.docx",
+                  "file_sha256": "b56b76e79094c6a5c7bb01832f0b2d72b984597b5500aba6d19743b1b7310931",
+                  "object_id": "DB-02",
+                  "field": "encryption_enabled",
+                  "value": true,
+                  "semantic_type": "INSPECTION_DECLARATION",
+                  "source_blocks": [
+                    {
+                      "block_id": "D4-B0001",
+                      "location": "Paragraph:1",
+                      "content": "DB-02计划启用存储加密，目前状态尚未核实。"
+                    }
+                  ],
+                  "verified": false,
+                  "extraction_method": "M3_SEMANTIC_V1",
+                  "candidate_id": "bf6786dcf729ad45eae1d1388bacc4f3391987320f8718df636118b36102494d"
+                }
+              }
+            ],
+            "verified": false,
+            "value": true,
+            "requires_resolution": false,
+            "status": "PRIORITY_REVIEW",
+            "queue": "priority_review",
+            "group_id": "38533d1d65fc838c63b1158f957bca831352feb33852749ca24c73604d83be91"
+          }
+        ],
+        "evidence_conflicts": [],
+        "model_disagreements": []
+      },
+      "excluded_observations": [],
+      "mode": "synthetic_demo_only",
+      "production_enabled": false
+    },
+    "automatic_approval": false,
+    "production_enabled": false
+  },
+  "automatic_approval": false,
+  "production_enabled": false,
+  "status": "PASS"
+}

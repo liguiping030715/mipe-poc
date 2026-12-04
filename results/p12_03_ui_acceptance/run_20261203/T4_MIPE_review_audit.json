@@ -1,0 +1,119 @@
+{
+  "project_id": "PROJECT-DEMO-001",
+  "snapshot_id": "65eb01e76128880c1710890a46bf7118eecfa44295485c50720f6510edd59282",
+  "batch_id": 4,
+  "extraction_mode": "RULE",
+  "review_view": {
+    "snapshot_id": "65eb01e76128880c1710890a46bf7118eecfa44295485c50720f6510edd59282",
+    "project_id": "PROJECT-DEMO-001",
+    "batch_id": 4,
+    "allowed_objects": [
+      "DB-01",
+      "DB-02",
+      "DB-03",
+      "DB-04"
+    ],
+    "queues": {
+      "ordinary_review": [],
+      "priority_review": [],
+      "evidence_conflicts": [
+        {
+          "project_id": "PROJECT-DEMO-001",
+          "object_id": "DB-04",
+          "field": "encryption_enabled",
+          "rule_values": [
+            false,
+            true
+          ],
+          "model_values": [],
+          "proposals": [
+            {
+              "method": "RULE",
+              "candidate": {
+                "project_id": "PROJECT-DEMO-001",
+                "document_id": "UPLOAD-001",
+                "filename": "N10.docx",
+                "file_sha256": "fabc38ccdee74fb5a9ff63350cfe441ad6e4f631185ed0d849b0d06537bd9791",
+                "object_id": "DB-04",
+                "field": "encryption_enabled",
+                "value": true,
+                "semantic_type": "INSPECTION_DECLARATION",
+                "source_blocks": [
+                  {
+                    "block_id": "UPLOAD-001-B0001",
+                    "location": "Paragraph:1",
+                    "content": "数据库DB-04当前已开启存储加密机制。"
+                  }
+                ],
+                "verified": false,
+                "extraction_method": "TEXT_RULE_V1",
+                "candidate_id": "3cb674681bc0d06318de727d191b474ebe4d17ab2d10b1d370afb06510be97af"
+              }
+            },
+            {
+              "method": "RULE",
+              "candidate": {
+                "project_id": "PROJECT-DEMO-001",
+                "document_id": "UPLOAD-001",
+                "filename": "N10.docx",
+                "file_sha256": "fabc38ccdee74fb5a9ff63350cfe441ad6e4f631185ed0d849b0d06537bd9791",
+                "object_id": "DB-04",
+                "field": "encryption_enabled",
+                "value": false,
+                "semantic_type": "INSPECTION_DECLARATION",
+                "source_blocks": [
+                  {
+                    "block_id": "UPLOAD-001-B0002",
+                    "location": "Paragraph:2",
+                    "content": "数据库DB-04目前已关闭存储加密功能。"
+                  }
+                ],
+                "verified": false,
+                "extraction_method": "TEXT_RULE_V1",
+                "candidate_id": "693865686bb0e77ad1e3ed2338ae546aa1bc1cb2f60b177aa60035acc546288b"
+              }
+            }
+          ],
+          "verified": false,
+          "value": null,
+          "requires_resolution": true,
+          "status": "EVIDENCE_CONFLICT",
+          "queue": "evidence_conflicts",
+          "group_id": "b9ffe08e725cddba8123f86ebe9548f72811ea0e987fd5d38ee16c268f2c1898"
+        }
+      ],
+      "model_disagreements": []
+    },
+    "excluded_observations": [],
+    "mode": "synthetic_demo_only",
+    "production_enabled": false
+  },
+  "decisions": [],
+  "review_records": [
+    {
+      "snapshot_id": "65eb01e76128880c1710890a46bf7118eecfa44295485c50720f6510edd59282",
+      "group_id": "b9ffe08e725cddba8123f86ebe9548f72811ea0e987fd5d38ee16c268f2c1898",
+      "project_id": "PROJECT-DEMO-001",
+      "object_id": "DB-04",
+      "field": "encryption_enabled",
+      "queue": "evidence_conflicts",
+      "decision": "PENDING",
+      "reason": "",
+      "reviewer_id": null,
+      "selected_candidate_id": null,
+      "candidate_dispositions": {
+        "3cb674681bc0d06318de727d191b474ebe4d17ab2d10b1d370afb06510be97af": "PENDING",
+        "693865686bb0e77ad1e3ed2338ae546aa1bc1cb2f60b177aa60035acc546288b": "PENDING"
+      }
+    }
+  ],
+  "review_events": [],
+  "verified_facts": [],
+  "diagnostics": [
+    {
+      "document_id": "UPLOAD-001",
+      "status": "MODEL_DISABLED"
+    }
+  ],
+  "production_enabled": false
+}

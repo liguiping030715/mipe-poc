@@ -1,0 +1,74 @@
+{
+  "experiment": "P8-07",
+  "mode": "synthetic_capture_test",
+  "parser": "TShark",
+  "tshark_version": "TShark (Wireshark) 4.6.4.",
+  "documents": 3,
+  "total_parsed_packets": 7,
+  "verified_documents": 0,
+  "tests": [
+    {
+      "test": "T01 HTTP packet count",
+      "passed": true
+    },
+    {
+      "test": "T02 HTTP protocol recognition",
+      "passed": true
+    },
+    {
+      "test": "T03 HTTP method recognition",
+      "passed": true
+    },
+    {
+      "test": "T04 TLS protocol recognition",
+      "passed": true
+    },
+    {
+      "test": "T05 TLS ClientHello recognition",
+      "passed": true
+    },
+    {
+      "test": "T06 No false ServerHello",
+      "passed": true
+    },
+    {
+      "test": "T07 TLS ciphersuite field extraction",
+      "passed": true
+    },
+    {
+      "test": "T08 Mixed protocol recognition",
+      "passed": true
+    },
+    {
+      "test": "T09 Packet attribution",
+      "passed": true
+    },
+    {
+      "test": "T10 File fingerprint verification",
+      "passed": true
+    },
+    {
+      "test": "T11 Evidence remains unverified",
+      "passed": true
+    },
+    {
+      "test": "T12 Empty capture requires review",
+      "passed": true
+    },
+    {
+      "test": "T13 Invalid capture rejection",
+      "passed": true
+    },
+    {
+      "test": "T14 Format mismatch rejection",
+      "passed": true
+    },
+    {
+      "test": "T15 No automatic compliance verdict",
+      "passed": true
+    }
+  ],
+  "total_tests": 15,
+  "passed_tests": 15,
+  "status": "PASS"
+}

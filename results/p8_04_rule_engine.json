@@ -1,0 +1,3235 @@
+{
+  "experiment": "P8-04",
+  "mode": "synthetic_demo_only",
+  "knowledge_id": "MIPE-DEMO-001",
+  "knowledge_version": "0.1.0",
+  "total_tests": 18,
+  "passed_tests": 18,
+  "records": [
+    {
+      "test": "T01 All compliant",
+      "expected_status": "PASS",
+      "passed": true,
+      "result": {
+        "project_id": "PROJECT-DEMO-001",
+        "knowledge_id": "MIPE-DEMO-001",
+        "knowledge_version": "0.1.0",
+        "mode": "synthetic_demo_only",
+        "production_enabled": false,
+        "inventory_complete": true,
+        "status": "PASS",
+        "status_name": "符合",
+        "counts": {
+          "PASS": 4,
+          "FAIL": 0,
+          "UNKNOWN": 0,
+          "NA": 0
+        },
+        "confirmed_defects": [],
+        "pending_objects": [],
+        "objects": [
+          {
+            "object_id": "DB-01",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-01-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-02",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-02-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-03",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-03-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-04",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-04-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          }
+        ]
+      }
+    },
+    {
+      "test": "T02 All noncompliant",
+      "expected_status": "FAIL",
+      "passed": true,
+      "result": {
+        "project_id": "PROJECT-DEMO-001",
+        "knowledge_id": "MIPE-DEMO-001",
+        "knowledge_version": "0.1.0",
+        "mode": "synthetic_demo_only",
+        "production_enabled": false,
+        "inventory_complete": true,
+        "status": "FAIL",
+        "status_name": "不符合",
+        "counts": {
+          "PASS": 0,
+          "FAIL": 4,
+          "UNKNOWN": 0,
+          "NA": 0
+        },
+        "confirmed_defects": [
+          {
+            "object_id": "DB-01",
+            "field": "encryption_enabled",
+            "expected": true,
+            "actual": false,
+            "evidence_ids": [
+              "EV-DB-01-E01"
+            ]
+          },
+          {
+            "object_id": "DB-02",
+            "field": "encryption_enabled",
+            "expected": true,
+            "actual": false,
+            "evidence_ids": [
+              "EV-DB-02-E01"
+            ]
+          },
+          {
+            "object_id": "DB-03",
+            "field": "encryption_enabled",
+            "expected": true,
+            "actual": false,
+            "evidence_ids": [
+              "EV-DB-03-E01"
+            ]
+          },
+          {
+            "object_id": "DB-04",
+            "field": "encryption_enabled",
+            "expected": true,
+            "actual": false,
+            "evidence_ids": [
+              "EV-DB-04-E01"
+            ]
+          }
+        ],
+        "pending_objects": [],
+        "objects": [
+          {
+            "object_id": "DB-01",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-01-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E01"
+                ],
+                "actual": false,
+                "status": "FAIL"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [
+              {
+                "object_id": "DB-01",
+                "field": "encryption_enabled",
+                "expected": true,
+                "actual": false,
+                "evidence_ids": [
+                  "EV-DB-01-E01"
+                ]
+              }
+            ],
+            "review_required": false,
+            "status": "FAIL"
+          },
+          {
+            "object_id": "DB-02",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-02-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E01"
+                ],
+                "actual": false,
+                "status": "FAIL"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [
+              {
+                "object_id": "DB-02",
+                "field": "encryption_enabled",
+                "expected": true,
+                "actual": false,
+                "evidence_ids": [
+                  "EV-DB-02-E01"
+                ]
+              }
+            ],
+            "review_required": false,
+            "status": "FAIL"
+          },
+          {
+            "object_id": "DB-03",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-03-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E01"
+                ],
+                "actual": false,
+                "status": "FAIL"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [
+              {
+                "object_id": "DB-03",
+                "field": "encryption_enabled",
+                "expected": true,
+                "actual": false,
+                "evidence_ids": [
+                  "EV-DB-03-E01"
+                ]
+              }
+            ],
+            "review_required": false,
+            "status": "FAIL"
+          },
+          {
+            "object_id": "DB-04",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-04-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E01"
+                ],
+                "actual": false,
+                "status": "FAIL"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [
+              {
+                "object_id": "DB-04",
+                "field": "encryption_enabled",
+                "expected": true,
+                "actual": false,
+                "evidence_ids": [
+                  "EV-DB-04-E01"
+                ]
+              }
+            ],
+            "review_required": false,
+            "status": "FAIL"
+          }
+        ]
+      }
+    },
+    {
+      "test": "T03 Partial compliance",
+      "expected_status": "PARTIAL",
+      "passed": true,
+      "result": {
+        "project_id": "PROJECT-DEMO-001",
+        "knowledge_id": "MIPE-DEMO-001",
+        "knowledge_version": "0.1.0",
+        "mode": "synthetic_demo_only",
+        "production_enabled": false,
+        "inventory_complete": true,
+        "status": "PARTIAL",
+        "status_name": "部分符合",
+        "counts": {
+          "PASS": 3,
+          "FAIL": 1,
+          "UNKNOWN": 0,
+          "NA": 0
+        },
+        "confirmed_defects": [
+          {
+            "object_id": "DB-04",
+            "field": "encryption_enabled",
+            "expected": true,
+            "actual": false,
+            "evidence_ids": [
+              "EV-DB-04-E01"
+            ]
+          }
+        ],
+        "pending_objects": [],
+        "objects": [
+          {
+            "object_id": "DB-01",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-01-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-02",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-02-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-03",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-03-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-04",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-04-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E01"
+                ],
+                "actual": false,
+                "status": "FAIL"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [
+              {
+                "object_id": "DB-04",
+                "field": "encryption_enabled",
+                "expected": true,
+                "actual": false,
+                "evidence_ids": [
+                  "EV-DB-04-E01"
+                ]
+              }
+            ],
+            "review_required": false,
+            "status": "FAIL"
+          }
+        ]
+      }
+    },
+    {
+      "test": "T04 Missing evidence",
+      "expected_status": "UNKNOWN",
+      "passed": true,
+      "result": {
+        "project_id": "PROJECT-DEMO-001",
+        "knowledge_id": "MIPE-DEMO-001",
+        "knowledge_version": "0.1.0",
+        "mode": "synthetic_demo_only",
+        "production_enabled": false,
+        "inventory_complete": true,
+        "status": "UNKNOWN",
+        "status_name": "证据不足",
+        "counts": {
+          "PASS": 3,
+          "FAIL": 0,
+          "UNKNOWN": 1,
+          "NA": 0
+        },
+        "confirmed_defects": [],
+        "pending_objects": [
+          "DB-04"
+        ],
+        "objects": [
+          {
+            "object_id": "DB-01",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-01-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-02",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-02-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-03",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-03-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-04",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-04-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [],
+                "status": "UNKNOWN",
+                "reason": "Missing verified evidence"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": true,
+            "status": "UNKNOWN"
+          }
+        ]
+      }
+    },
+    {
+      "test": "T05 Preserve confirmed defect",
+      "expected_status": "UNKNOWN",
+      "passed": true,
+      "result": {
+        "project_id": "PROJECT-DEMO-001",
+        "knowledge_id": "MIPE-DEMO-001",
+        "knowledge_version": "0.1.0",
+        "mode": "synthetic_demo_only",
+        "production_enabled": false,
+        "inventory_complete": true,
+        "status": "UNKNOWN",
+        "status_name": "证据不足",
+        "counts": {
+          "PASS": 3,
+          "FAIL": 1,
+          "UNKNOWN": 0,
+          "NA": 0
+        },
+        "confirmed_defects": [
+          {
+            "object_id": "DB-04",
+            "field": "encryption_enabled",
+            "expected": true,
+            "actual": false,
+            "evidence_ids": [
+              "EV-DB-04-E01"
+            ]
+          }
+        ],
+        "pending_objects": [
+          "DB-04"
+        ],
+        "objects": [
+          {
+            "object_id": "DB-01",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-01-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-02",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-02-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-03",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-03-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-04",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-04-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E01"
+                ],
+                "actual": false,
+                "status": "FAIL"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [],
+                "status": "UNKNOWN",
+                "reason": "Missing verified evidence"
+              }
+            ],
+            "confirmed_defects": [
+              {
+                "object_id": "DB-04",
+                "field": "encryption_enabled",
+                "expected": true,
+                "actual": false,
+                "evidence_ids": [
+                  "EV-DB-04-E01"
+                ]
+              }
+            ],
+            "review_required": true,
+            "status": "FAIL"
+          }
+        ]
+      }
+    },
+    {
+      "test": "T06 Not applicable",
+      "expected_status": "NA",
+      "passed": true,
+      "result": {
+        "project_id": "PROJECT-DEMO-001",
+        "knowledge_id": "MIPE-DEMO-001",
+        "knowledge_version": "0.1.0",
+        "mode": "synthetic_demo_only",
+        "production_enabled": false,
+        "inventory_complete": true,
+        "status": "NA",
+        "status_name": "不适用",
+        "counts": {
+          "PASS": 0,
+          "FAIL": 0,
+          "UNKNOWN": 0,
+          "NA": 4
+        },
+        "confirmed_defects": [],
+        "pending_objects": [],
+        "objects": [
+          {
+            "object_id": "DB-01",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-01-SCOPE"
+              ],
+              "actual": false,
+              "status": "FAIL"
+            },
+            "conditions": [],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "NA"
+          },
+          {
+            "object_id": "DB-02",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-02-SCOPE"
+              ],
+              "actual": false,
+              "status": "FAIL"
+            },
+            "conditions": [],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "NA"
+          },
+          {
+            "object_id": "DB-03",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-03-SCOPE"
+              ],
+              "actual": false,
+              "status": "FAIL"
+            },
+            "conditions": [],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "NA"
+          },
+          {
+            "object_id": "DB-04",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-04-SCOPE"
+              ],
+              "actual": false,
+              "status": "FAIL"
+            },
+            "conditions": [],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "NA"
+          }
+        ]
+      }
+    },
+    {
+      "test": "T07 Exclude inapplicable object",
+      "expected_status": "PASS",
+      "passed": true,
+      "result": {
+        "project_id": "PROJECT-DEMO-001",
+        "knowledge_id": "MIPE-DEMO-001",
+        "knowledge_version": "0.1.0",
+        "mode": "synthetic_demo_only",
+        "production_enabled": false,
+        "inventory_complete": true,
+        "status": "PASS",
+        "status_name": "符合",
+        "counts": {
+          "PASS": 3,
+          "FAIL": 0,
+          "UNKNOWN": 0,
+          "NA": 1
+        },
+        "confirmed_defects": [],
+        "pending_objects": [],
+        "objects": [
+          {
+            "object_id": "DB-01",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-01-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-02",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-02-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-03",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-03-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-04",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-04-SCOPE"
+              ],
+              "actual": false,
+              "status": "FAIL"
+            },
+            "conditions": [],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "NA"
+          }
+        ]
+      }
+    },
+    {
+      "test": "T08 Unknown applicability",
+      "expected_status": "UNKNOWN",
+      "passed": true,
+      "result": {
+        "project_id": "PROJECT-DEMO-001",
+        "knowledge_id": "MIPE-DEMO-001",
+        "knowledge_version": "0.1.0",
+        "mode": "synthetic_demo_only",
+        "production_enabled": false,
+        "inventory_complete": true,
+        "status": "UNKNOWN",
+        "status_name": "证据不足",
+        "counts": {
+          "PASS": 3,
+          "FAIL": 0,
+          "UNKNOWN": 1,
+          "NA": 0
+        },
+        "confirmed_defects": [],
+        "pending_objects": [
+          "DB-04"
+        ],
+        "objects": [
+          {
+            "object_id": "DB-01",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-01-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-02",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-02-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-03",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-03-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-04",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [],
+              "status": "UNKNOWN",
+              "reason": "Missing verified evidence"
+            },
+            "conditions": [],
+            "confirmed_defects": [],
+            "review_required": true,
+            "status": "UNKNOWN"
+          }
+        ]
+      }
+    },
+    {
+      "test": "T09 Unverified evidence",
+      "expected_status": "UNKNOWN",
+      "passed": true,
+      "result": {
+        "project_id": "PROJECT-DEMO-001",
+        "knowledge_id": "MIPE-DEMO-001",
+        "knowledge_version": "0.1.0",
+        "mode": "synthetic_demo_only",
+        "production_enabled": false,
+        "inventory_complete": true,
+        "status": "UNKNOWN",
+        "status_name": "证据不足",
+        "counts": {
+          "PASS": 3,
+          "FAIL": 0,
+          "UNKNOWN": 1,
+          "NA": 0
+        },
+        "confirmed_defects": [],
+        "pending_objects": [
+          "DB-04"
+        ],
+        "objects": [
+          {
+            "object_id": "DB-01",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-01-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-02",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-02-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-03",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-03-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-04",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-04-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [],
+                "status": "UNKNOWN",
+                "reason": "Missing verified evidence"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": true,
+            "status": "UNKNOWN"
+          }
+        ]
+      }
+    },
+    {
+      "test": "T10 Cross-project isolation",
+      "expected_status": "UNKNOWN",
+      "passed": true,
+      "result": {
+        "project_id": "PROJECT-DEMO-001",
+        "knowledge_id": "MIPE-DEMO-001",
+        "knowledge_version": "0.1.0",
+        "mode": "synthetic_demo_only",
+        "production_enabled": false,
+        "inventory_complete": true,
+        "status": "UNKNOWN",
+        "status_name": "证据不足",
+        "counts": {
+          "PASS": 3,
+          "FAIL": 0,
+          "UNKNOWN": 1,
+          "NA": 0
+        },
+        "confirmed_defects": [],
+        "pending_objects": [
+          "DB-04"
+        ],
+        "objects": [
+          {
+            "object_id": "DB-01",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-01-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-02",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-02-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-03",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-03-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-04",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-04-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [],
+                "status": "UNKNOWN",
+                "reason": "Missing verified evidence"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": true,
+            "status": "UNKNOWN"
+          }
+        ]
+      }
+    },
+    {
+      "test": "T11 Cross-object isolation",
+      "expected_status": "UNKNOWN",
+      "passed": true,
+      "result": {
+        "project_id": "PROJECT-DEMO-001",
+        "knowledge_id": "MIPE-DEMO-001",
+        "knowledge_version": "0.1.0",
+        "mode": "synthetic_demo_only",
+        "production_enabled": false,
+        "inventory_complete": true,
+        "status": "UNKNOWN",
+        "status_name": "证据不足",
+        "counts": {
+          "PASS": 3,
+          "FAIL": 0,
+          "UNKNOWN": 1,
+          "NA": 0
+        },
+        "confirmed_defects": [],
+        "pending_objects": [
+          "DB-04"
+        ],
+        "objects": [
+          {
+            "object_id": "DB-01",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-01-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-02",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-02-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-03",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-03-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E01",
+                  "EV-DB-04-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-04",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-04-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [],
+                "status": "UNKNOWN",
+                "reason": "Missing verified evidence"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": true,
+            "status": "UNKNOWN"
+          }
+        ]
+      }
+    },
+    {
+      "test": "T12 Wrong evidence type",
+      "expected_status": "UNKNOWN",
+      "passed": true,
+      "result": {
+        "project_id": "PROJECT-DEMO-001",
+        "knowledge_id": "MIPE-DEMO-001",
+        "knowledge_version": "0.1.0",
+        "mode": "synthetic_demo_only",
+        "production_enabled": false,
+        "inventory_complete": true,
+        "status": "UNKNOWN",
+        "status_name": "证据不足",
+        "counts": {
+          "PASS": 3,
+          "FAIL": 0,
+          "UNKNOWN": 1,
+          "NA": 0
+        },
+        "confirmed_defects": [],
+        "pending_objects": [
+          "DB-04"
+        ],
+        "objects": [
+          {
+            "object_id": "DB-01",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-01-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-02",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-02-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-03",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-03-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-04",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-04-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [],
+                "status": "UNKNOWN",
+                "reason": "Missing verified evidence"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": true,
+            "status": "UNKNOWN"
+          }
+        ]
+      }
+    },
+    {
+      "test": "T13 Conflicting evidence",
+      "expected_status": "UNKNOWN",
+      "passed": true,
+      "result": {
+        "project_id": "PROJECT-DEMO-001",
+        "knowledge_id": "MIPE-DEMO-001",
+        "knowledge_version": "0.1.0",
+        "mode": "synthetic_demo_only",
+        "production_enabled": false,
+        "inventory_complete": true,
+        "status": "UNKNOWN",
+        "status_name": "证据不足",
+        "counts": {
+          "PASS": 3,
+          "FAIL": 0,
+          "UNKNOWN": 1,
+          "NA": 0
+        },
+        "confirmed_defects": [],
+        "pending_objects": [
+          "DB-04"
+        ],
+        "objects": [
+          {
+            "object_id": "DB-01",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-01-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-02",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-02-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-03",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-03-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-04",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-04-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E01",
+                  "EV-CONFLICT-001"
+                ],
+                "status": "UNKNOWN",
+                "reason": "Conflicting evidence"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": true,
+            "status": "UNKNOWN"
+          }
+        ]
+      }
+    },
+    {
+      "test": "T14 Invalid fact type",
+      "expected_status": "UNKNOWN",
+      "passed": true,
+      "result": {
+        "project_id": "PROJECT-DEMO-001",
+        "knowledge_id": "MIPE-DEMO-001",
+        "knowledge_version": "0.1.0",
+        "mode": "synthetic_demo_only",
+        "production_enabled": false,
+        "inventory_complete": true,
+        "status": "UNKNOWN",
+        "status_name": "证据不足",
+        "counts": {
+          "PASS": 3,
+          "FAIL": 0,
+          "UNKNOWN": 1,
+          "NA": 0
+        },
+        "confirmed_defects": [],
+        "pending_objects": [
+          "DB-04"
+        ],
+        "objects": [
+          {
+            "object_id": "DB-01",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-01-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-02",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-02-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-03",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-03-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-04",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-04-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E01"
+                ],
+                "status": "UNKNOWN",
+                "reason": "Invalid fact type"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": true,
+            "status": "UNKNOWN"
+          }
+        ]
+      }
+    },
+    {
+      "test": "T15 Incomplete inventory",
+      "expected_status": "REVIEW",
+      "passed": true,
+      "result": {
+        "project_id": "PROJECT-DEMO-001",
+        "knowledge_id": "MIPE-DEMO-001",
+        "knowledge_version": "0.1.0",
+        "mode": "synthetic_demo_only",
+        "production_enabled": false,
+        "inventory_complete": false,
+        "status": "REVIEW",
+        "status_name": "待人工核查",
+        "counts": {
+          "PASS": 4,
+          "FAIL": 0,
+          "UNKNOWN": 0,
+          "NA": 0
+        },
+        "confirmed_defects": [],
+        "pending_objects": [],
+        "objects": [
+          {
+            "object_id": "DB-01",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-01-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-01-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-02",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-02-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-02-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-03",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-03-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-03-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          },
+          {
+            "object_id": "DB-04",
+            "applicability": {
+              "field": "requires_confidentiality",
+              "operator": "eq",
+              "expected": true,
+              "evidence_ids": [
+                "EV-DB-04-SCOPE"
+              ],
+              "actual": true,
+              "status": "PASS"
+            },
+            "conditions": [
+              {
+                "field": "encryption_enabled",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E01"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "algorithm_usage_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E02"
+                ],
+                "actual": true,
+                "status": "PASS"
+              },
+              {
+                "field": "key_management_verified",
+                "operator": "eq",
+                "expected": true,
+                "evidence_ids": [
+                  "EV-DB-04-E03"
+                ],
+                "actual": true,
+                "status": "PASS"
+              }
+            ],
+            "confirmed_defects": [],
+            "review_required": false,
+            "status": "PASS"
+          }
+        ]
+      }
+    },
+    {
+      "test": "T16 Empty inventory",
+      "expected_status": "REVIEW",
+      "passed": true,
+      "result": {
+        "project_id": "PROJECT-DEMO-001",
+        "knowledge_id": "MIPE-DEMO-001",
+        "knowledge_version": "0.1.0",
+        "mode": "synthetic_demo_only",
+        "production_enabled": false,
+        "inventory_complete": true,
+        "status": "REVIEW",
+        "status_name": "待人工核查",
+        "counts": {
+          "PASS": 0,
+          "FAIL": 0,
+          "UNKNOWN": 0,
+          "NA": 0
+        },
+        "confirmed_defects": [],
+        "pending_objects": [],
+        "objects": []
+      }
+    },
+    {
+      "test": "T17 Placeholder rule rejection",
+      "passed": true
+    },
+    {
+      "test": "T18 Duplicate object rejection",
+      "passed": true
+    }
+  ],
+  "status": "PASS"
+}

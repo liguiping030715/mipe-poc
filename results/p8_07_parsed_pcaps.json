@@ -1,0 +1,238 @@
+[
+  {
+    "document_id": "PCAP-001",
+    "project_id": "PROJECT-DEMO-001",
+    "filename": "http_demo.pcap",
+    "file_type": "pcap",
+    "size_bytes": 289,
+    "sha256": "568e40955246bd120456d07eba87ce57e85dbc9417718f017d0b7006732e01e6",
+    "parser": "TShark",
+    "parse_status": "PARSED_WITH_WARNINGS",
+    "parse_seconds": 0.102,
+    "verified": false,
+    "warnings": [
+      "HTTP observed; business data sensitivity and assessment scope require review"
+    ],
+    "statistics": {
+      "total_packets": 2,
+      "tcp_packets": 2,
+      "udp_packets": 0,
+      "http_packets": 2,
+      "tls_packets": 0,
+      "tls_client_hello": 0,
+      "tls_server_hello": 0
+    },
+    "block_count": 2,
+    "blocks": [
+      {
+        "block_id": "PCAP-001-B000001",
+        "location": "Packet:1",
+        "kind": "network_packet",
+        "content": "Packet 1: eth:ethertype:ip:tcp:http",
+        "frame_number": 1,
+        "relative_time": "0.000000000",
+        "frame_length": 118,
+        "src": "192.0.2.10",
+        "dst": "192.0.2.20",
+        "src_port": "51000",
+        "dst_port": "80",
+        "http_method": "GET",
+        "tls_handshake_types": "",
+        "tls_record_version": "",
+        "tls_handshake_version": "",
+        "tls_ciphersuites": "",
+        "observations": [
+          "HTTP_OBSERVED"
+        ],
+        "verified": false
+      },
+      {
+        "block_id": "PCAP-001-B000002",
+        "location": "Packet:2",
+        "kind": "network_packet",
+        "content": "Packet 2: eth:ethertype:ip:tcp:http:data",
+        "frame_number": 2,
+        "relative_time": "0.000055000",
+        "frame_length": 115,
+        "src": "192.0.2.20",
+        "dst": "192.0.2.10",
+        "src_port": "80",
+        "dst_port": "51000",
+        "http_method": "",
+        "tls_handshake_types": "",
+        "tls_record_version": "",
+        "tls_handshake_version": "",
+        "tls_ciphersuites": "",
+        "observations": [
+          "HTTP_OBSERVED"
+        ],
+        "verified": false
+      }
+    ]
+  },
+  {
+    "document_id": "PCAP-002",
+    "project_id": "PROJECT-DEMO-001",
+    "filename": "tls_demo.pcap",
+    "file_type": "pcap",
+    "size_bytes": 1616,
+    "sha256": "92c904d42951c9c8ccdde370e82d40d456b347403e503c2551e7e5a6ab06859c",
+    "parser": "TShark",
+    "parse_status": "PARSED_WITH_WARNINGS",
+    "parse_seconds": 0.0869,
+    "verified": false,
+    "warnings": [
+      "TLS observed; cryptographic compliance is not established"
+    ],
+    "statistics": {
+      "total_packets": 1,
+      "tcp_packets": 1,
+      "udp_packets": 0,
+      "http_packets": 0,
+      "tls_packets": 1,
+      "tls_client_hello": 1,
+      "tls_server_hello": 0
+    },
+    "block_count": 1,
+    "blocks": [
+      {
+        "block_id": "PCAP-002-B000001",
+        "location": "Packet:1",
+        "kind": "network_packet",
+        "content": "Packet 1: eth:ethertype:ip:tcp:tls",
+        "frame_number": 1,
+        "relative_time": "0.000000000",
+        "frame_length": 1576,
+        "src": "192.0.2.10",
+        "dst": "192.0.2.20",
+        "src_port": "52000",
+        "dst_port": "443",
+        "http_method": "",
+        "tls_handshake_types": "1",
+        "tls_record_version": "0x0301",
+        "tls_handshake_version": "0x0303",
+        "tls_ciphersuites": "0x1302,0x1303,0x1301,0xc02c,0xc030,0xc02b,0xc02f,0xcca9,0xcca8,0xc024,0xc028,0xc023,0xc027,0x009f,0x009e,0x006b,0x0067",
+        "observations": [
+          "TLS_OBSERVED",
+          "TLS_CLIENT_HELLO_OBSERVED"
+        ],
+        "verified": false
+      }
+    ]
+  },
+  {
+    "document_id": "PCAP-003",
+    "project_id": "PROJECT-DEMO-001",
+    "filename": "mixed_demo.pcap",
+    "file_type": "pcap",
+    "size_bytes": 1957,
+    "sha256": "3f0a81a4dbacadaf382778d958e2197d2a5bb09c6d0c3089c3a9ee2c044e9643",
+    "parser": "TShark",
+    "parse_status": "PARSED_WITH_WARNINGS",
+    "parse_seconds": 0.0964,
+    "verified": false,
+    "warnings": [
+      "HTTP observed; business data sensitivity and assessment scope require review",
+      "TLS observed; cryptographic compliance is not established"
+    ],
+    "statistics": {
+      "total_packets": 4,
+      "tcp_packets": 3,
+      "udp_packets": 1,
+      "http_packets": 2,
+      "tls_packets": 1,
+      "tls_client_hello": 1,
+      "tls_server_hello": 0
+    },
+    "block_count": 4,
+    "blocks": [
+      {
+        "block_id": "PCAP-003-B000001",
+        "location": "Packet:1",
+        "kind": "network_packet",
+        "content": "Packet 1: eth:ethertype:ip:tcp:http",
+        "frame_number": 1,
+        "relative_time": "0.000000000",
+        "frame_length": 118,
+        "src": "192.0.2.10",
+        "dst": "192.0.2.20",
+        "src_port": "51000",
+        "dst_port": "80",
+        "http_method": "GET",
+        "tls_handshake_types": "",
+        "tls_record_version": "",
+        "tls_handshake_version": "",
+        "tls_ciphersuites": "",
+        "observations": [
+          "HTTP_OBSERVED"
+        ],
+        "verified": false
+      },
+      {
+        "block_id": "PCAP-003-B000002",
+        "location": "Packet:2",
+        "kind": "network_packet",
+        "content": "Packet 2: eth:ethertype:ip:tcp:http:data",
+        "frame_number": 2,
+        "relative_time": "0.000055000",
+        "frame_length": 115,
+        "src": "192.0.2.20",
+        "dst": "192.0.2.10",
+        "src_port": "80",
+        "dst_port": "51000",
+        "http_method": "",
+        "tls_handshake_types": "",
+        "tls_record_version": "",
+        "tls_handshake_version": "",
+        "tls_ciphersuites": "",
+        "observations": [
+          "HTTP_OBSERVED"
+        ],
+        "verified": false
+      },
+      {
+        "block_id": "PCAP-003-B000003",
+        "location": "Packet:3",
+        "kind": "network_packet",
+        "content": "Packet 3: eth:ethertype:ip:tcp:tls",
+        "frame_number": 3,
+        "relative_time": "0.000000000",
+        "frame_length": 1576,
+        "src": "192.0.2.10",
+        "dst": "192.0.2.20",
+        "src_port": "52000",
+        "dst_port": "443",
+        "http_method": "",
+        "tls_handshake_types": "1",
+        "tls_record_version": "0x0301",
+        "tls_handshake_version": "0x0303",
+        "tls_ciphersuites": "0x1302,0x1303,0x1301,0xc02c,0xc030,0xc02b,0xc02f,0xcca9,0xcca8,0xc024,0xc028,0xc023,0xc027,0x009f,0x009e,0x006b,0x0067",
+        "observations": [
+          "TLS_OBSERVED",
+          "TLS_CLIENT_HELLO_OBSERVED"
+        ],
+        "verified": false
+      },
+      {
+        "block_id": "PCAP-003-B000004",
+        "location": "Packet:4",
+        "kind": "network_packet",
+        "content": "Packet 4: eth:ethertype:ip:udp:data",
+        "frame_number": 4,
+        "relative_time": "0.000000000",
+        "frame_length": 60,
+        "src": "192.0.2.10",
+        "dst": "192.0.2.20",
+        "src_port": "53000",
+        "dst_port": "9999",
+        "http_method": "",
+        "tls_handshake_types": "",
+        "tls_record_version": "",
+        "tls_handshake_version": "",
+        "tls_ciphersuites": "",
+        "observations": [],
+        "verified": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,186 @@
+{
+  "experiment": "P5",
+  "stage": "SFT",
+  "input_model": "models/merged/M1",
+  "output_model": "models/merged/M2",
+  "adapter_path": "models/checkpoints/M2_sft_adapter",
+  "dataset": "data/sft/smoke_train.jsonl",
+  "dataset_sha256": "404762d5d551a50c6870ac36fd7d8795b730c6843ecf0d4f0a22832315287639",
+  "dataset_samples": 8,
+  "loss_mask": "assistant_only",
+  "chat_template_consistency": "PASS",
+  "loss_mask_validation": "PASS",
+  "dataset_prompt_tokens": 273,
+  "dataset_target_tokens": 81,
+  "epochs": 2,
+  "learning_rate": 0.0001,
+  "training_steps": 16,
+  "updated_lora_tensors": 112,
+  "merged_changed_tensors": 56,
+  "training_seconds": 3.979,
+  "peak_allocated_mib": 1281.46,
+  "peak_reserved_mib": 1614.0,
+  "history": [
+    {
+      "epoch": 1,
+      "step": 1,
+      "sample_id": "sft_0004",
+      "sequence_length": 38,
+      "prompt_tokens": 34,
+      "target_tokens": 4,
+      "loss": 7.717958450317383,
+      "grad_norm": 26.711746215820312
+    },
+    {
+      "epoch": 1,
+      "step": 2,
+      "sample_id": "sft_0005",
+      "sequence_length": 43,
+      "prompt_tokens": 33,
+      "target_tokens": 10,
+      "loss": 4.620809078216553,
+      "grad_norm": 18.999156951904297
+    },
+    {
+      "epoch": 1,
+      "step": 3,
+      "sample_id": "sft_0007",
+      "sequence_length": 46,
+      "prompt_tokens": 36,
+      "target_tokens": 10,
+      "loss": 3.570284605026245,
+      "grad_norm": 10.222334861755371
+    },
+    {
+      "epoch": 1,
+      "step": 4,
+      "sample_id": "sft_0008",
+      "sequence_length": 51,
+      "prompt_tokens": 36,
+      "target_tokens": 15,
+      "loss": 3.1211915016174316,
+      "grad_norm": 11.65778636932373
+    },
+    {
+      "epoch": 1,
+      "step": 5,
+      "sample_id": "sft_0003",
+      "sequence_length": 39,
+      "prompt_tokens": 32,
+      "target_tokens": 7,
+      "loss": 3.7445809841156006,
+      "grad_norm": 16.265661239624023
+    },
+    {
+      "epoch": 1,
+      "step": 6,
+      "sample_id": "sft_0006",
+      "sequence_length": 55,
+      "prompt_tokens": 37,
+      "target_tokens": 18,
+      "loss": 4.036266803741455,
+      "grad_norm": 9.530475616455078
+    },
+    {
+      "epoch": 1,
+      "step": 7,
+      "sample_id": "sft_0001",
+      "sequence_length": 42,
+      "prompt_tokens": 32,
+      "target_tokens": 10,
+      "loss": 0.5877746343612671,
+      "grad_norm": 5.771592617034912
+    },
+    {
+      "epoch": 1,
+      "step": 8,
+      "sample_id": "sft_0002",
+      "sequence_length": 40,
+      "prompt_tokens": 33,
+      "target_tokens": 7,
+      "loss": 2.393028497695923,
+      "grad_norm": 8.377098083496094
+    },
+    {
+      "epoch": 2,
+      "step": 9,
+      "sample_id": "sft_0004",
+      "sequence_length": 38,
+      "prompt_tokens": 34,
+      "target_tokens": 4,
+      "loss": 2.6207969188690186,
+      "grad_norm": 16.62568473815918
+    },
+    {
+      "epoch": 2,
+      "step": 10,
+      "sample_id": "sft_0008",
+      "sequence_length": 51,
+      "prompt_tokens": 36,
+      "target_tokens": 15,
+      "loss": 2.333491563796997,
+      "grad_norm": 5.462149143218994
+    },
+    {
+      "epoch": 2,
+      "step": 11,
+      "sample_id": "sft_0003",
+      "sequence_length": 39,
+      "prompt_tokens": 32,
+      "target_tokens": 7,
+      "loss": 2.103860378265381,
+      "grad_norm": 10.219752311706543
+    },
+    {
+      "epoch": 2,
+      "step": 12,
+      "sample_id": "sft_0001",
+      "sequence_length": 42,
+      "prompt_tokens": 32,
+      "target_tokens": 10,
+      "loss": 0.2803938090801239,
+      "grad_norm": 3.992375612258911
+    },
+    {
+      "epoch": 2,
+      "step": 13,
+      "sample_id": "sft_0005",
+      "sequence_length": 43,
+      "prompt_tokens": 33,
+      "target_tokens": 10,
+      "loss": 2.796332836151123,
+      "grad_norm": 7.338162422180176
+    },
+    {
+      "epoch": 2,
+      "step": 14,
+      "sample_id": "sft_0007",
+      "sequence_length": 46,
+      "prompt_tokens": 36,
+      "target_tokens": 10,
+      "loss": 1.508157730102539,
+      "grad_norm": 5.840461730957031
+    },
+    {
+      "epoch": 2,
+      "step": 15,
+      "sample_id": "sft_0006",
+      "sequence_length": 55,
+      "prompt_tokens": 37,
+      "target_tokens": 18,
+      "loss": 3.3565304279327393,
+      "grad_norm": 6.9909281730651855
+    },
+    {
+      "epoch": 2,
+      "step": 16,
+      "sample_id": "sft_0002",
+      "sequence_length": 40,
+      "prompt_tokens": 33,
+      "target_tokens": 7,
+      "loss": 1.3297977447509766,
+      "grad_norm": 10.48896598815918
+    }
+  ],
+  "status": "PASS"
+}

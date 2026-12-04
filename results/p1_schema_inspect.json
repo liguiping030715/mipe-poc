@@ -1,0 +1,156 @@
+[
+  {
+    "stage": "CPT",
+    "dataset": "RISys-Lab/RedSage-CFW",
+    "revision": "52b393cb49c59789c5cae272acc0dbc58c0831ff",
+    "license": "odc-by",
+    "filename": "chunk_3/train-00001-of-00025.parquet",
+    "num_rows": 105767,
+    "num_row_groups": 106,
+    "fields": [
+      {
+        "name": "text",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "metadata",
+        "type": "struct<probability: double, relevant: bool, dump: string, url: string, date: timestamp[ms], file_path: string, language: string, language_score: double, token_count: int64, idx: int64, score: double, int_score: int64>",
+        "nullable": true
+      }
+    ],
+    "missing_expected_fields": [],
+    "status": "SCHEMA_OK"
+  },
+  {
+    "stage": "SFT",
+    "dataset": "RISys-Lab/RedSage-Conv",
+    "revision": "83f21ef262314d49a2fa5df562ce80c20bb2eb09",
+    "license": null,
+    "filename": "cybersecurity_knowledge_frameworks/train-00001-of-00002.parquet",
+    "num_rows": 19936,
+    "num_row_groups": 20,
+    "fields": [
+      {
+        "name": "id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "conv_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "conversations",
+        "type": "list<element: struct<content: string, role: string>>",
+        "nullable": true
+      },
+      {
+        "name": "conv_turns",
+        "type": "int64",
+        "nullable": true
+      },
+      {
+        "name": "conv_tokens",
+        "type": "int64",
+        "nullable": true
+      },
+      {
+        "name": "augmentation_plan",
+        "type": "struct<description: string, title: string, type: string>",
+        "nullable": true
+      },
+      {
+        "name": "seed_data",
+        "type": "string",
+        "nullable": true
+      }
+    ],
+    "missing_expected_fields": [],
+    "status": "SCHEMA_OK"
+  },
+  {
+    "stage": "DPO",
+    "dataset": "allenai/llama-3.1-tulu-3-8b-preference-mixture",
+    "revision": "78a6f00785946cd24276c5dd075f83a143a3b1e6",
+    "license": "odc-by",
+    "filename": "data/train-00003-of-00004.parquet",
+    "num_rows": 68224,
+    "num_row_groups": 69,
+    "fields": [
+      {
+        "name": "id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "prompt",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "chosen",
+        "type": "list<element: struct<content: string, role: string>>",
+        "nullable": true
+      },
+      {
+        "name": "rejected",
+        "type": "list<element: struct<content: string, role: string>>",
+        "nullable": true
+      }
+    ],
+    "missing_expected_fields": [],
+    "status": "SCHEMA_OK"
+  },
+  {
+    "stage": "Eval",
+    "dataset": "cseval/cs-eval",
+    "revision": "717eb416f7a8e132379bdb4bd52ad0107e76ef92",
+    "license": "cc-by-nc-sa-4.0",
+    "filename": "cs-eval-questions.jsonl",
+    "fields": [
+      {
+        "name": "id",
+        "type": "int"
+      },
+      {
+        "name": "top_category",
+        "type": "str"
+      },
+      {
+        "name": "sub_category",
+        "type": "str"
+      },
+      {
+        "name": "prompt",
+        "type": "str"
+      }
+    ],
+    "missing_expected_fields": [
+      "answer",
+      "question"
+    ],
+    "status": "SCHEMA_REVIEW_REQUIRED"
+  }
+]

@@ -1,0 +1,70 @@
+Browser tab: 1, Title: "MIPE 商用密码辅助评估", URL: "http://localhost:8501/".
+0 AXWebArea MIPE 商用密码辅助评估, URL: localhost:8501/
+	1 container
+		2 container
+			3 link Description: Skip to main content, Value: localhost:8501/#stMain
+			4 container Description: Sidebar, ID: stSidebar
+				5 container
+					6 heading MIPE, Value: 1
+						7 text MIPE
+					8 text 商用密码应用安全性辅助评估
+					9 text 模拟项目 · 本地单用户PoC
+					10 Description: 业务功能, ID: react-aria2634024872-:r5:
+						11 container
+							12 radio button (settable, integer) Description: 项目概览, Value: 0
+							13 text 项目概览
+						14 container
+							15 radio button (settable, integer) Description: 密评知识问答, Value: 1
+							16 text 密评知识问答
+						17 container
+							18 radio button (settable, integer) Description: 证据辅助核查, Value: 0
+							19 text 证据辅助核查
+						20 container
+							21 radio button (settable, integer) Description: 缺陷辅助判定, Value: 0
+							22 text 缺陷辅助判定
+						23 container
+							24 radio button (settable, integer) Description: 报告辅助生成, Value: 0
+							25 text 报告辅助生成
+					26 text 项目编号
+					27 text PROJECT-DEMO-001
+					28 text 模型：Qwen3-0.6B M3
+					29 text 知识库：PostgreSQL 18.6
+					30 text 向量检索：pgvector 0.8.1
+					31 text 混合检索：BM25 + BGE + RRF
+					32 button 清空当前证据
+						33 text 清空当前证据
+			34 container
+				35 button Deploy
+				36 pop up button (collapsed) Description: Main menu, Secondary Actions: Expand
+			37 container stMain
+				38 heading 商用密码应用安全性辅助评估系统, Value: 1, ID: 3a72edd7
+					39 text 商用密码应用安全性辅助评估系统
+					40 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#3a72edd7
+				41 text 本系统仅用于模拟工程验证。知识、规则及审核记录不构成正式密评依据。请勿上传未经授权的实际项目材料。
+				42 heading 密评知识问答, Value: 3, ID: bfb38806
+					43 text 密评知识问答
+					44 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#bfb38806
+				47 container
+					48 text entry area (settable) Description: 请输入问题, Value: 如何核查数据库的重要数据存储保密性？, ID: :r10:
+				49 container
+					50 checkbox (settable, integer) Description: 调用M3生成问答草稿, Value: 1
+					51 text 调用M3生成问答草稿
+				46 button 检索并回答
+					52 text 检索并回答
+				53 heading 候选知识, Value: 3, ID: 98cc6e86
+					54 text 候选知识
+					55 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#98cc6e86
+				56 button (collapsed) MIPE-DEMO-001 | 重要数据存储保密性核查, Secondary Actions: Expand
+					57 text MIPE-DEMO-001 | 重要数据存储保密性核查
+				58 button (collapsed) MIPE-DEMO-004 | 重要数据完整性保护核查, Secondary Actions: Expand
+					59 text MIPE-DEMO-004 | 重要数据完整性保护核查
+				60 button (collapsed) MIPE-DEMO-002 | 通信数据传输保密性核查, Secondary Actions: Expand
+					61 text MIPE-DEMO-002 | 通信数据传输保密性核查
+				62 text 当前检索未设置正式相关性阈值，候选知识不等于适用的判定依据。
+				63 heading M3问答草稿, Value: 3, ID: m3
+					64 text M3问答草稿
+					65 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#m3
+				66 text 模型语义正确性尚未审核
+				67 text 核查数据库的重要数据存储保密性，需结合密码算法及使用方式、密钥管理等措施。
+
+The focused UI element is 46 button 检索并回答

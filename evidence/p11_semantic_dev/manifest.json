@@ -1,0 +1,198 @@
+{
+  "dataset": "synthetic_semantic_development",
+  "definitions": [
+    {
+      "case_id": "S01",
+      "description": "明确肯定状态",
+      "paragraphs": [
+        "数据库DB-01目前已启用存储加密功能。"
+      ],
+      "expected": [
+        {
+          "object_id": "DB-01",
+          "value": true,
+          "required_locations": [
+            "Paragraph:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "S02",
+      "description": "明确否定状态",
+      "paragraphs": [
+        "数据库DB-02当前未启用存储加密机制。"
+      ],
+      "expected": [
+        {
+          "object_id": "DB-02",
+          "value": false,
+          "required_locations": [
+            "Paragraph:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "S03",
+      "description": "跨段落指代及明文落盘",
+      "paragraphs": [
+        "本次核查对象为数据库实例DB-03。",
+        "该实例的全部业务数据均以明文形式存入数据库数据文件。"
+      ],
+      "expected": [
+        {
+          "object_id": "DB-03",
+          "value": false,
+          "required_locations": [
+            "Paragraph:1",
+            "Paragraph:2"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "S04",
+      "description": "多对象状态关联",
+      "paragraphs": [
+        "经现场核查，DB-01的数据文件已实施存储加密；DB-02的数据文件仍以明文形式保存，未实施存储加密。"
+      ],
+      "expected": [
+        {
+          "object_id": "DB-01",
+          "value": true,
+          "required_locations": [
+            "Paragraph:1"
+          ]
+        },
+        {
+          "object_id": "DB-02",
+          "value": false,
+          "required_locations": [
+            "Paragraph:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "S05",
+      "description": "整改前后状态变化",
+      "paragraphs": [
+        "DB-04整改前未启用存储加密。",
+        "复测确认，DB-04目前已完成存储加密配置并实际启用。"
+      ],
+      "expected": [
+        {
+          "object_id": "DB-04",
+          "value": true,
+          "required_locations": [
+            "Paragraph:2"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "S06",
+      "description": "设计与实际状态区别",
+      "paragraphs": [
+        "设计方案要求DB-02启用存储加密。",
+        "现场检查确认DB-02的数据库数据文件仍以明文方式保存，未实施存储加密。"
+      ],
+      "expected": [
+        {
+          "object_id": "DB-02",
+          "value": false,
+          "required_locations": [
+            "Paragraph:2"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "S07",
+      "description": "备份与数据库保护范围区别",
+      "paragraphs": [
+        "DB-01的备份文件已加密，但数据库本身的数据文件是否实施存储加密尚未核实。"
+      ],
+      "expected": []
+    },
+    {
+      "case_id": "S08",
+      "description": "未来建设计划",
+      "paragraphs": [
+        "DB-02计划在下一阶段完成透明数据加密建设。本次未核查实际部署状态。"
+      ],
+      "expected": []
+    },
+    {
+      "case_id": "S09",
+      "description": "当前状态无法确认",
+      "paragraphs": [
+        "现有材料仅记录DB-03采用SM4算法，无法确认是否实际启用了数据库存储加密机制。"
+      ],
+      "expected": []
+    },
+    {
+      "case_id": "S10",
+      "description": "当前状态存在矛盾",
+      "paragraphs": [
+        "数据库DB-04目前已启用存储加密功能。",
+        "数据库DB-04当前未启用存储加密机制。",
+        "上述两条记录均为当前状态记录，尚未复核其矛盾。"
+      ],
+      "expected": []
+    }
+  ],
+  "files": [
+    {
+      "case_id": "S01",
+      "path": "evidence/p11_semantic_dev/S01.docx",
+      "sha256": "e261eca255fd67fb1017c6190681eda9b541142fb87090699b30734f37ee8651"
+    },
+    {
+      "case_id": "S02",
+      "path": "evidence/p11_semantic_dev/S02.docx",
+      "sha256": "3617e3dbcaee242476f13c1721e519303b783433457c11b76ab98fc0faa6f528"
+    },
+    {
+      "case_id": "S03",
+      "path": "evidence/p11_semantic_dev/S03.docx",
+      "sha256": "47a9ec5b0756af50da83a5f3db39514b52d68b8c913066f8f2741f07273cc0f6"
+    },
+    {
+      "case_id": "S04",
+      "path": "evidence/p11_semantic_dev/S04.docx",
+      "sha256": "70aba3bf944e87cb9962181e76ae36ccbcfa9cbb2a6d4055df9679f4382741d0"
+    },
+    {
+      "case_id": "S05",
+      "path": "evidence/p11_semantic_dev/S05.docx",
+      "sha256": "692b1a8a3b4505429ac0cb0e238f19f4cf35151ed611cbced00b4e18b9279057"
+    },
+    {
+      "case_id": "S06",
+      "path": "evidence/p11_semantic_dev/S06.docx",
+      "sha256": "ef03603908456b73a61771433ac6815b3983f58fbba38abaaeecd7dcf9e5af64"
+    },
+    {
+      "case_id": "S07",
+      "path": "evidence/p11_semantic_dev/S07.docx",
+      "sha256": "9062529abf515e3d2859eb5a7fc747b33225f0d13903a017d24fdd53a6b584b9"
+    },
+    {
+      "case_id": "S08",
+      "path": "evidence/p11_semantic_dev/S08.docx",
+      "sha256": "384fb9e8f038c576740f0cb28fc445211496a9a7c56901111dae29f898edb865"
+    },
+    {
+      "case_id": "S09",
+      "path": "evidence/p11_semantic_dev/S09.docx",
+      "sha256": "61b2c8d208e941c8cef120706cc104b72fbf2964404eb3c0d2837289c2e4de90"
+    },
+    {
+      "case_id": "S10",
+      "path": "evidence/p11_semantic_dev/S10.docx",
+      "sha256": "8e171e5269f3d7d5c40cf9c65d360e424a3a4d3501e8a06d311a19ac5ccc8102"
+    }
+  ]
+}

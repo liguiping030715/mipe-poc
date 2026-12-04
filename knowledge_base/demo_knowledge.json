@@ -1,0 +1,79 @@
+
+{
+  "knowledge_id": "MIPE-DEMO-001",
+  "version": "0.1.0",
+  "assessment_item": {
+    "domain": "应用和数据安全",
+    "name": "重要数据存储保密性核查",
+    "object_type": "database"
+  },
+  "normative_basis": [
+    {
+      "source": "PoC模拟规则，非正式标准条款",
+      "clause": null,
+      "verified": false
+    }
+  ],
+  "evidence_types": [
+    {
+      "evidence_id": "E01",
+      "type": "数据库加密配置",
+      "required": true
+    },
+    {
+      "evidence_id": "E02",
+      "type": "密码算法及使用方式核查记录",
+      "required": true
+    },
+    {
+      "evidence_id": "E03",
+      "type": "密钥管理核查记录",
+      "required": true
+    }
+  ],
+  "defect_description": "测评对象未满足已配置的存储保密性核查条件。",
+  "severity": {
+    "level": null,
+    "basis": null,
+    "verified": false
+  },
+  "remediation": [
+    "核查需要实施密码保护的数据范围。",
+    "检查实际密码算法及使用方式。",
+    "针对已确认的密钥管理问题制定整改措施。",
+    "补充缺失证据并重新核查。"
+  ],
+  "applicability": {
+    "field": "requires_confidentiality",
+    "operator": "eq",
+    "value": true
+  },
+  "decision_rule": {
+    "conditions": [
+      {
+        "field": "encryption_enabled",
+        "operator": "eq",
+        "value": true
+      },
+      {
+        "field": "algorithm_usage_verified",
+        "operator": "eq",
+        "value": true
+      },
+      {
+        "field": "key_management_verified",
+        "operator": "eq",
+        "value": true
+      }
+    ],
+    "object_logic": "all",
+    "aggregation_logic": "object_status_count",
+    "partial_criteria": "pass_count_gt_0_and_fail_count_gt_0",
+    "unknown_policy": "require_review"
+  },
+  "provenance": {
+    "source_type": "synthetic_demo",
+    "review_status": "pending",
+    "production_enabled": false
+  }
+}

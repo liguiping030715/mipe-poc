@@ -1,0 +1,108 @@
+{
+  "experiment": "P8-08",
+  "mode": "synthetic_demo_only",
+  "documents": 8,
+  "loaded_sources": [
+    "p8_05_parsed_documents.json",
+    "p8_06_parsed_images.json",
+    "p8_07_parsed_pcaps.json"
+  ],
+  "skipped_sources": [],
+  "candidate_facts": 20,
+  "approved_facts": 4,
+  "scope_facts": 4,
+  "status_before_review": "UNKNOWN",
+  "status_after_review": "UNKNOWN",
+  "confirmed_defects": 1,
+  "pending_objects": [
+    "DB-01",
+    "DB-02",
+    "DB-03",
+    "DB-04"
+  ],
+  "total_tests": 20,
+  "passed_tests": 20,
+  "tests": [
+    {
+      "test": "T01 All candidates remain unverified",
+      "passed": true
+    },
+    {
+      "test": "T02 Unique candidate identifiers",
+      "passed": true
+    },
+    {
+      "test": "T03 Excel configuration extraction",
+      "passed": true
+    },
+    {
+      "test": "T04 PDF negative configuration",
+      "passed": true
+    },
+    {
+      "test": "T05 Word design semantic separation",
+      "passed": true
+    },
+    {
+      "test": "T06 PCAP observation isolation",
+      "passed": true
+    },
+    {
+      "test": "T07 No automatic algorithm compliance",
+      "passed": true
+    },
+    {
+      "test": "T08 OCR candidate extraction",
+      "passed": true
+    },
+    {
+      "test": "T09 No approval means no verified facts",
+      "passed": true
+    },
+    {
+      "test": "T10 Explicit approval conversion",
+      "passed": true
+    },
+    {
+      "test": "T11 Original candidates unchanged",
+      "passed": true
+    },
+    {
+      "test": "T12 Verified source traceability",
+      "passed": true
+    },
+    {
+      "test": "T13 Design requirement approval rejected",
+      "passed": true
+    },
+    {
+      "test": "T14 Network observation approval rejected",
+      "passed": true
+    },
+    {
+      "test": "T15 Candidate tampering rejected",
+      "passed": true
+    },
+    {
+      "test": "T16 Cross-project approval rejected",
+      "passed": true
+    },
+    {
+      "test": "T17 Unknown approval target rejected",
+      "passed": true
+    },
+    {
+      "test": "T18 Unreviewed evidence cannot confirm defects",
+      "passed": true
+    },
+    {
+      "test": "T19 Verified defect detected",
+      "passed": true
+    },
+    {
+      "test": "T20 Missing evidence prevents final compliance",
+      "passed": true
+    }
+  ],
+  "status": "PASS"
+}

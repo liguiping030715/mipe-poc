@@ -1,0 +1,487 @@
+{
+  "experiment": "P11-04",
+  "dataset": "synthetic_development_challenge",
+  "method": "structured_plus_text_rules",
+  "model_used": false,
+  "same_evidence_files": true,
+  "document_count": 8,
+  "true_positive": 6,
+  "false_positive": 0,
+  "false_negative": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "exact_match_count": 8,
+  "positive_probe_count": 4,
+  "negative_probe_count": 12,
+  "negative_probe_results": [
+    {
+      "text": "数据库DB-01计划启用存储加密功能。",
+      "actual": null,
+      "passed": true
+    },
+    {
+      "text": "数据库DB-01应当启用存储加密功能。",
+      "actual": null,
+      "passed": true
+    },
+    {
+      "text": "数据库DB-01的存储加密状态尚未核查。",
+      "actual": null,
+      "passed": true
+    },
+    {
+      "text": "数据库DB-01是否启用存储加密尚未确认。",
+      "actual": null,
+      "passed": true
+    },
+    {
+      "text": "如果数据库DB-01目前已启用存储加密功能。",
+      "actual": null,
+      "passed": true
+    },
+    {
+      "text": "数据库DB-01并非未启用存储加密功能。",
+      "actual": null,
+      "passed": true
+    },
+    {
+      "text": "数据库DB-01目前未启用传输加密功能。",
+      "actual": null,
+      "passed": true
+    },
+    {
+      "text": "数据库DB-01和DB-02目前已启用存储加密功能。",
+      "actual": null,
+      "passed": true
+    },
+    {
+      "text": "数据库DB-01目前已启用存储加密功能，相关业务数据未实施存储加密保护。",
+      "actual": null,
+      "passed": true
+    },
+    {
+      "text": "测试示例：数据库DB-01已启用存储加密功能。",
+      "actual": null,
+      "passed": true
+    },
+    {
+      "text": "数据库DB-01已安装密码软件。",
+      "actual": null,
+      "passed": true
+    },
+    {
+      "text": "数据库DB-01使用SM4算法。",
+      "actual": null,
+      "passed": true
+    }
+  ],
+  "baseline_recall": 0.16666666666666666,
+  "structured_recall": 0.8333333333333334,
+  "results": [
+    {
+      "case_id": "C01",
+      "description": "原始表头及布尔值",
+      "file_sha256": "74c0b1d12ef01ca1cb5012587ba35bf644b6471cd18f2d1848f7979001f8ab46",
+      "method": "STRUCTURED_V2",
+      "expected": [
+        [
+          "DB-01",
+          true
+        ]
+      ],
+      "actual": [
+        [
+          "DB-01",
+          true
+        ]
+      ],
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 0,
+      "exact_match": true,
+      "candidates": [
+        {
+          "project_id": "PROJECT-P11-DEV-001",
+          "document_id": "C01",
+          "filename": "C01.xlsx",
+          "file_sha256": "74c0b1d12ef01ca1cb5012587ba35bf644b6471cd18f2d1848f7979001f8ab46",
+          "object_id": "DB-01",
+          "field": "encryption_enabled",
+          "value": true,
+          "semantic_type": "CONFIG_DECLARATION",
+          "source_blocks": [
+            {
+              "block_id": "C01-B0001",
+              "location": "Sheet:Database!A1",
+              "content": "object_id"
+            },
+            {
+              "block_id": "C01-B0002",
+              "location": "Sheet:Database!B1",
+              "content": "encryption_enabled"
+            },
+            {
+              "block_id": "C01-B0004",
+              "location": "Sheet:Database!A2",
+              "content": "DB-01"
+            },
+            {
+              "block_id": "C01-B0005",
+              "location": "Sheet:Database!B2",
+              "content": "True"
+            }
+          ],
+          "extraction_method": "STRUCTURED_V2",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "case_id": "C02",
+      "description": "中文表头及中文状态",
+      "file_sha256": "4c4e71e0d59f90e2930185cd900b33827e12360969d042d5364b027d344d9116",
+      "method": "STRUCTURED_V2",
+      "expected": [
+        [
+          "DB-02",
+          false
+        ]
+      ],
+      "actual": [
+        [
+          "DB-02",
+          false
+        ]
+      ],
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 0,
+      "exact_match": true,
+      "candidates": [
+        {
+          "project_id": "PROJECT-P11-DEV-001",
+          "document_id": "C02",
+          "filename": "C02.xlsx",
+          "file_sha256": "4c4e71e0d59f90e2930185cd900b33827e12360969d042d5364b027d344d9116",
+          "object_id": "DB-02",
+          "field": "encryption_enabled",
+          "value": false,
+          "semantic_type": "CONFIG_DECLARATION",
+          "source_blocks": [
+            {
+              "block_id": "C02-B0001",
+              "location": "Sheet:Database!A1",
+              "content": "数据库实例编号"
+            },
+            {
+              "block_id": "C02-B0002",
+              "location": "Sheet:Database!B1",
+              "content": "存储加密状态"
+            },
+            {
+              "block_id": "C02-B0004",
+              "location": "Sheet:Database!A2",
+              "content": "DB-02"
+            },
+            {
+              "block_id": "C02-B0005",
+              "location": "Sheet:Database!B2",
+              "content": "未启用"
+            }
+          ],
+          "extraction_method": "STRUCTURED_V2",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "case_id": "C03",
+      "description": "表头从第1行移动至第4行",
+      "file_sha256": "988b8f42c69da84242ff511be808bfcecdbe3ef3c829a0da5ed2497fe4ef56cc",
+      "method": "STRUCTURED_V2",
+      "expected": [
+        [
+          "DB-03",
+          true
+        ]
+      ],
+      "actual": [
+        [
+          "DB-03",
+          true
+        ]
+      ],
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 0,
+      "exact_match": true,
+      "candidates": [
+        {
+          "project_id": "PROJECT-P11-DEV-001",
+          "document_id": "C03",
+          "filename": "C03.xlsx",
+          "file_sha256": "988b8f42c69da84242ff511be808bfcecdbe3ef3c829a0da5ed2497fe4ef56cc",
+          "object_id": "DB-03",
+          "field": "encryption_enabled",
+          "value": true,
+          "semantic_type": "CONFIG_DECLARATION",
+          "source_blocks": [
+            {
+              "block_id": "C03-B0002",
+              "location": "Sheet:Database!A4",
+              "content": "object_id"
+            },
+            {
+              "block_id": "C03-B0003",
+              "location": "Sheet:Database!B4",
+              "content": "encryption_enabled"
+            },
+            {
+              "block_id": "C03-B0005",
+              "location": "Sheet:Database!A5",
+              "content": "DB-03"
+            },
+            {
+              "block_id": "C03-B0006",
+              "location": "Sheet:Database!B5",
+              "content": "True"
+            }
+          ],
+          "extraction_method": "STRUCTURED_V2",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "case_id": "C04",
+      "description": "工作表名称变化",
+      "file_sha256": "87554ea651363ddc32f1717ed31b78df04fa2f7539eef6c0b3ba6d4d78600f17",
+      "method": "STRUCTURED_V2",
+      "expected": [
+        [
+          "DB-04",
+          false
+        ]
+      ],
+      "actual": [
+        [
+          "DB-04",
+          false
+        ]
+      ],
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 0,
+      "exact_match": true,
+      "candidates": [
+        {
+          "project_id": "PROJECT-P11-DEV-001",
+          "document_id": "C04",
+          "filename": "C04.xlsx",
+          "file_sha256": "87554ea651363ddc32f1717ed31b78df04fa2f7539eef6c0b3ba6d4d78600f17",
+          "object_id": "DB-04",
+          "field": "encryption_enabled",
+          "value": false,
+          "semantic_type": "CONFIG_DECLARATION",
+          "source_blocks": [
+            {
+              "block_id": "C04-B0001",
+              "location": "Sheet:数据库配置核查!A1",
+              "content": "object_id"
+            },
+            {
+              "block_id": "C04-B0002",
+              "location": "Sheet:数据库配置核查!B1",
+              "content": "encryption_enabled"
+            },
+            {
+              "block_id": "C04-B0004",
+              "location": "Sheet:数据库配置核查!A2",
+              "content": "DB-04"
+            },
+            {
+              "block_id": "C04-B0005",
+              "location": "Sheet:数据库配置核查!B2",
+              "content": "False"
+            }
+          ],
+          "extraction_method": "STRUCTURED_V2",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "case_id": "C05",
+      "description": "中文状态替代布尔值",
+      "file_sha256": "b697d93fa2ae39128d7d6259a24fd86f7b04d8cf087eea415150f25df9d64e80",
+      "method": "STRUCTURED_V2",
+      "expected": [
+        [
+          "DB-01",
+          false
+        ]
+      ],
+      "actual": [
+        [
+          "DB-01",
+          false
+        ]
+      ],
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 0,
+      "exact_match": true,
+      "candidates": [
+        {
+          "project_id": "PROJECT-P11-DEV-001",
+          "document_id": "C05",
+          "filename": "C05.xlsx",
+          "file_sha256": "b697d93fa2ae39128d7d6259a24fd86f7b04d8cf087eea415150f25df9d64e80",
+          "object_id": "DB-01",
+          "field": "encryption_enabled",
+          "value": false,
+          "semantic_type": "CONFIG_DECLARATION",
+          "source_blocks": [
+            {
+              "block_id": "C05-B0001",
+              "location": "Sheet:Database!A1",
+              "content": "object_id"
+            },
+            {
+              "block_id": "C05-B0002",
+              "location": "Sheet:Database!B1",
+              "content": "encryption_enabled"
+            },
+            {
+              "block_id": "C05-B0004",
+              "location": "Sheet:Database!A2",
+              "content": "DB-01"
+            },
+            {
+              "block_id": "C05-B0005",
+              "location": "Sheet:Database!B2",
+              "content": "关闭"
+            }
+          ],
+          "extraction_method": "STRUCTURED_V2",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "case_id": "C06",
+      "description": "自然语言描述当前实际状态",
+      "file_sha256": "45b6b599ea4a235f72c2eead17b872cdcb1e0821bf43a7ab083731ea0cc95608",
+      "method": "TEXT_RULE_V1",
+      "expected": [
+        [
+          "DB-02",
+          false
+        ]
+      ],
+      "actual": [
+        [
+          "DB-02",
+          false
+        ]
+      ],
+      "true_positive": 1,
+      "false_positive": 0,
+      "false_negative": 0,
+      "exact_match": true,
+      "candidates": [
+        {
+          "project_id": "PROJECT-P11-DEV-001",
+          "document_id": "C06",
+          "filename": "C06.docx",
+          "file_sha256": "45b6b599ea4a235f72c2eead17b872cdcb1e0821bf43a7ab083731ea0cc95608",
+          "object_id": "DB-02",
+          "field": "encryption_enabled",
+          "value": false,
+          "semantic_type": "INSPECTION_DECLARATION",
+          "source_blocks": [
+            {
+              "block_id": "C06-B0002",
+              "location": "Paragraph:2",
+              "content": "经现场核查，数据库实例DB-02目前尚未启用存储加密功能，相关业务数据未实施存储加密保护。"
+            }
+          ],
+          "extraction_method": "TEXT_RULE_V1",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "case_id": "C07",
+      "description": "未来建设计划",
+      "file_sha256": "d3baeedf2a17100f13be421c23dd6de847371db9bb9885d306d17d2e1c9fd666",
+      "method": "TEXT_RULE_V1",
+      "expected": [],
+      "actual": [],
+      "true_positive": 0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "exact_match": true,
+      "candidates": []
+    },
+    {
+      "case_id": "C08",
+      "description": "未知状态",
+      "file_sha256": "9fb914d65a288a68825b817995c02ca744f5fc73059966cb468de74f08aae239",
+      "method": "TEXT_RULE_V1",
+      "expected": [],
+      "actual": [],
+      "true_positive": 0,
+      "false_positive": 0,
+      "false_negative": 0,
+      "exact_match": true,
+      "candidates": []
+    }
+  ],
+  "tests": [
+    {
+      "test": "T01 Explicit current-state extraction",
+      "passed": true
+    },
+    {
+      "test": "T02 Unsafe or ambiguous statements rejected",
+      "passed": true
+    },
+    {
+      "test": "T03 Original Excel cases retained",
+      "passed": true
+    },
+    {
+      "test": "T04 Natural-language case recovered",
+      "passed": true
+    },
+    {
+      "test": "T05 Future plan not extracted",
+      "passed": true
+    },
+    {
+      "test": "T06 Unknown state not extracted",
+      "passed": true
+    },
+    {
+      "test": "T07 Source block references valid",
+      "passed": true
+    },
+    {
+      "test": "T08 All candidates remain unverified",
+      "passed": true
+    },
+    {
+      "test": "T09 No false current-state facts",
+      "passed": true
+    },
+    {
+      "test": "T10 All development cases matched",
+      "passed": true
+    }
+  ],
+  "total_tests": 10,
+  "passed_tests": 10,
+  "status": "PASS"
+}

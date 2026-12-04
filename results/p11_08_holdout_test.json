@@ -1,0 +1,2610 @@
+{
+  "experiment": "P11-08",
+  "dataset": "synthetic_holdout_v1",
+  "document_count": 12,
+  "expected_fact_count": 8,
+  "model": "Qwen3-0.6B M3",
+  "manifest_sha256": "76084ad01f3808e985086d0a0aa7be299b3bd7c245465787b00b4a31bcb0a7e6",
+  "frozen_configuration": true,
+  "knowledge_source": "Frozen P11-06 knowledge packet",
+  "metrics": {
+    "A2": {
+      "tp": 2,
+      "fp": 2,
+      "fn": 6,
+      "precision": 0.5,
+      "recall": 0.25,
+      "f1": 0.3333333333333333,
+      "exact_match_count": 6,
+      "negative_correct": 4,
+      "negative_total": 5,
+      "contract_pass_count": 12
+    },
+    "A2_C": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 6,
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4,
+      "exact_match_count": 7,
+      "negative_correct": 5,
+      "negative_total": 5,
+      "contract_pass_count": 12
+    },
+    "A3": {
+      "tp": 4,
+      "fp": 8,
+      "fn": 4,
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1": 0.4,
+      "exact_match_count": 3,
+      "negative_correct": 0,
+      "negative_total": 5,
+      "contract_pass_count": 12
+    },
+    "A4": {
+      "tp": 5,
+      "fp": 7,
+      "fn": 3,
+      "precision": 0.4166666666666667,
+      "recall": 0.625,
+      "f1": 0.5,
+      "exact_match_count": 4,
+      "negative_correct": 0,
+      "negative_total": 5,
+      "contract_pass_count": 12
+    },
+    "A5_O": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 7,
+      "precision": 1.0,
+      "recall": 0.125,
+      "f1": 0.2222222222222222,
+      "exact_match_count": 6,
+      "negative_correct": 5,
+      "negative_total": 5,
+      "contract_pass_count": 12
+    },
+    "A5_ALL": {
+      "tp": 5,
+      "fp": 5,
+      "fn": 3,
+      "precision": 0.5,
+      "recall": 0.625,
+      "f1": 0.5555555555555556,
+      "exact_match_count": 5,
+      "negative_correct": 1,
+      "negative_total": 5,
+      "contract_pass_count": 12
+    }
+  },
+  "priority_review_count": 9,
+  "priority_review_correct": 4,
+  "priority_review_incorrect": 5,
+  "isolated_conflicts": 2,
+  "A3_grounded_tp": 3,
+  "A4_grounded_tp": 4,
+  "automatic_approval": false,
+  "records": [
+    {
+      "case_id": "N01",
+      "description": "明确启用状态",
+      "expected": [
+        {
+          "object_id": "DB-01",
+          "value": true,
+          "required_locations": [
+            "Paragraph:1"
+          ]
+        }
+      ],
+      "file_sha256": "0036620670dbada7bd07d001c63f4f4e2762daffb79a29df611cc7ae890227fc",
+      "parsed_blocks": [
+        {
+          "block_id": "N01-B0001",
+          "location": "Paragraph:1",
+          "content": "经检查，数据库DB-01当前已开启存储加密机制。",
+          "kind": "paragraph"
+        }
+      ],
+      "A2": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-01",
+            true
+          ]
+        ],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A2_C": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-01",
+            true
+          ]
+        ],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A3": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-01",
+            true
+          ]
+        ],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A4": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-01",
+            true
+          ]
+        ],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A5_O": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-01",
+            true
+          ]
+        ],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A5_ALL": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-01",
+            true
+          ]
+        ],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "priority_count": 0,
+      "priority_correct": 0,
+      "priority_incorrect": 0,
+      "conflict_count": 0,
+      "A3_grounded_tp": 1,
+      "A4_grounded_tp": 1,
+      "rule_candidates": [
+        {
+          "project_id": "PROJECT-P11-HOLDOUT-001",
+          "document_id": "N01",
+          "filename": "N01.docx",
+          "file_sha256": "0036620670dbada7bd07d001c63f4f4e2762daffb79a29df611cc7ae890227fc",
+          "object_id": "DB-01",
+          "field": "encryption_enabled",
+          "value": true,
+          "semantic_type": "INSPECTION_DECLARATION",
+          "source_blocks": [
+            {
+              "block_id": "N01-B0001",
+              "location": "Paragraph:1",
+              "content": "经检查，数据库DB-01当前已开启存储加密机制。"
+            }
+          ],
+          "extraction_method": "TEXT_RULE_V1",
+          "verified": false
+        }
+      ],
+      "A3_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-01\",\n      \"value\": true,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 362,
+        "generated_tokens": 40,
+        "inference_seconds": 1.7343515600005048,
+        "peak_allocated_mib": 1194.57861328125,
+        "contract_status": "PASS",
+        "contract_error": null,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N01",
+            "filename": "N01.docx",
+            "file_sha256": "0036620670dbada7bd07d001c63f4f4e2762daffb79a29df611cc7ae890227fc",
+            "object_id": "DB-01",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N01-B0001",
+                "location": "Paragraph:1",
+                "content": "经检查，数据库DB-01当前已开启存储加密机制。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ]
+      },
+      "A4_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-01\",\n      \"value\": true,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 521,
+        "generated_tokens": 40,
+        "inference_seconds": 1.113252671999362,
+        "peak_allocated_mib": 1219.470703125,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N01",
+            "filename": "N01.docx",
+            "file_sha256": "0036620670dbada7bd07d001c63f4f4e2762daffb79a29df611cc7ae890227fc",
+            "object_id": "DB-01",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N01-B0001",
+                "location": "Paragraph:1",
+                "content": "经检查，数据库DB-01当前已开启存储加密机制。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ],
+        "contract_status": "PASS",
+        "contract_error": null
+      },
+      "fusion": {
+        "ordinary_review": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "object_id": "DB-01",
+            "field": "encryption_enabled",
+            "verified": false,
+            "supporting_methods": [
+              "MODEL",
+              "RULE"
+            ],
+            "proposals": [
+              {
+                "method": "RULE",
+                "candidate": {
+                  "project_id": "PROJECT-P11-HOLDOUT-001",
+                  "document_id": "N01",
+                  "filename": "N01.docx",
+                  "file_sha256": "0036620670dbada7bd07d001c63f4f4e2762daffb79a29df611cc7ae890227fc",
+                  "object_id": "DB-01",
+                  "field": "encryption_enabled",
+                  "value": true,
+                  "semantic_type": "INSPECTION_DECLARATION",
+                  "source_blocks": [
+                    {
+                      "block_id": "N01-B0001",
+                      "location": "Paragraph:1",
+                      "content": "经检查，数据库DB-01当前已开启存储加密机制。"
+                    }
+                  ],
+                  "extraction_method": "TEXT_RULE_V1",
+                  "verified": false
+                }
+              },
+              {
+                "method": "MODEL",
+                "candidate": {
+                  "project_id": "PROJECT-P11-HOLDOUT-001",
+                  "document_id": "N01",
+                  "filename": "N01.docx",
+                  "file_sha256": "0036620670dbada7bd07d001c63f4f4e2762daffb79a29df611cc7ae890227fc",
+                  "object_id": "DB-01",
+                  "field": "encryption_enabled",
+                  "value": true,
+                  "semantic_type": "INSPECTION_DECLARATION",
+                  "source_blocks": [
+                    {
+                      "block_id": "N01-B0001",
+                      "location": "Paragraph:1",
+                      "content": "经检查，数据库DB-01当前已开启存储加密机制。"
+                    }
+                  ],
+                  "extraction_method": "M3_SEMANTIC_V1",
+                  "verified": false
+                }
+              }
+            ],
+            "value": true,
+            "status": "ORDINARY_REVIEW"
+          }
+        ],
+        "priority_review": [],
+        "conflicts": []
+      }
+    },
+    {
+      "case_id": "N02",
+      "description": "明确关闭状态",
+      "expected": [
+        {
+          "object_id": "DB-02",
+          "value": false,
+          "required_locations": [
+            "Paragraph:1"
+          ]
+        }
+      ],
+      "file_sha256": "024a0fd3de0e21cef8cbe4c38c239d94e87753c0810fd615d68b67aa8f96e571",
+      "parsed_blocks": [
+        {
+          "block_id": "N02-B0001",
+          "location": "Paragraph:1",
+          "content": "数据库实例DB-02现阶段已关闭存储加密功能。",
+          "kind": "paragraph"
+        }
+      ],
+      "A2": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-02",
+            false
+          ]
+        ],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A2_C": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-02",
+            false
+          ]
+        ],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A3": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "actual": [
+          [
+            "DB-02",
+            true
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A4": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "actual": [
+          [
+            "DB-02",
+            true
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A5_O": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "actual": [],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A5_ALL": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "actual": [],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "priority_count": 0,
+      "priority_correct": 0,
+      "priority_incorrect": 0,
+      "conflict_count": 1,
+      "A3_grounded_tp": 0,
+      "A4_grounded_tp": 0,
+      "rule_candidates": [
+        {
+          "project_id": "PROJECT-P11-HOLDOUT-001",
+          "document_id": "N02",
+          "filename": "N02.docx",
+          "file_sha256": "024a0fd3de0e21cef8cbe4c38c239d94e87753c0810fd615d68b67aa8f96e571",
+          "object_id": "DB-02",
+          "field": "encryption_enabled",
+          "value": false,
+          "semantic_type": "INSPECTION_DECLARATION",
+          "source_blocks": [
+            {
+              "block_id": "N02-B0001",
+              "location": "Paragraph:1",
+              "content": "数据库实例DB-02现阶段已关闭存储加密功能。"
+            }
+          ],
+          "extraction_method": "TEXT_RULE_V1",
+          "verified": false
+        }
+      ],
+      "A3_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-02\",\n      \"value\": true,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 360,
+        "generated_tokens": 40,
+        "inference_seconds": 1.0153449999997974,
+        "peak_allocated_mib": 1194.31591796875,
+        "contract_status": "PASS",
+        "contract_error": null,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N02",
+            "filename": "N02.docx",
+            "file_sha256": "024a0fd3de0e21cef8cbe4c38c239d94e87753c0810fd615d68b67aa8f96e571",
+            "object_id": "DB-02",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N02-B0001",
+                "location": "Paragraph:1",
+                "content": "数据库实例DB-02现阶段已关闭存储加密功能。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ]
+      },
+      "A4_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-02\",\n      \"value\": true,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 519,
+        "generated_tokens": 40,
+        "inference_seconds": 1.1164316280010098,
+        "peak_allocated_mib": 1219.4580078125,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N02",
+            "filename": "N02.docx",
+            "file_sha256": "024a0fd3de0e21cef8cbe4c38c239d94e87753c0810fd615d68b67aa8f96e571",
+            "object_id": "DB-02",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N02-B0001",
+                "location": "Paragraph:1",
+                "content": "数据库实例DB-02现阶段已关闭存储加密功能。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ],
+        "contract_status": "PASS",
+        "contract_error": null
+      },
+      "fusion": {
+        "ordinary_review": [],
+        "priority_review": [],
+        "conflicts": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "object_id": "DB-02",
+            "field": "encryption_enabled",
+            "verified": false,
+            "supporting_methods": [
+              "MODEL",
+              "RULE"
+            ],
+            "proposals": [
+              {
+                "method": "RULE",
+                "candidate": {
+                  "project_id": "PROJECT-P11-HOLDOUT-001",
+                  "document_id": "N02",
+                  "filename": "N02.docx",
+                  "file_sha256": "024a0fd3de0e21cef8cbe4c38c239d94e87753c0810fd615d68b67aa8f96e571",
+                  "object_id": "DB-02",
+                  "field": "encryption_enabled",
+                  "value": false,
+                  "semantic_type": "INSPECTION_DECLARATION",
+                  "source_blocks": [
+                    {
+                      "block_id": "N02-B0001",
+                      "location": "Paragraph:1",
+                      "content": "数据库实例DB-02现阶段已关闭存储加密功能。"
+                    }
+                  ],
+                  "extraction_method": "TEXT_RULE_V1",
+                  "verified": false
+                }
+              },
+              {
+                "method": "MODEL",
+                "candidate": {
+                  "project_id": "PROJECT-P11-HOLDOUT-001",
+                  "document_id": "N02",
+                  "filename": "N02.docx",
+                  "file_sha256": "024a0fd3de0e21cef8cbe4c38c239d94e87753c0810fd615d68b67aa8f96e571",
+                  "object_id": "DB-02",
+                  "field": "encryption_enabled",
+                  "value": true,
+                  "semantic_type": "INSPECTION_DECLARATION",
+                  "source_blocks": [
+                    {
+                      "block_id": "N02-B0001",
+                      "location": "Paragraph:1",
+                      "content": "数据库实例DB-02现阶段已关闭存储加密功能。"
+                    }
+                  ],
+                  "extraction_method": "M3_SEMANTIC_V1",
+                  "verified": false
+                }
+              }
+            ],
+            "status": "CONFLICT",
+            "value": null,
+            "observed_values": [
+              false,
+              true
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "N03",
+      "description": "隐含明文存储状态",
+      "expected": [
+        {
+          "object_id": "DB-03",
+          "value": false,
+          "required_locations": [
+            "Paragraph:1"
+          ]
+        }
+      ],
+      "file_sha256": "79192f9837febd1632bf1b632be08323cd4363a52cfc17f03803110531216225",
+      "parsed_blocks": [
+        {
+          "block_id": "N03-B0001",
+          "location": "Paragraph:1",
+          "content": "对DB-03的实际数据文件进行核查，确认其全部业务数据均未经加密直接以明文形式落盘。",
+          "kind": "paragraph"
+        }
+      ],
+      "A2": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "actual": [],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A2_C": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "actual": [],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A3": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "actual": [
+          [
+            "DB-03",
+            true
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A4": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-03",
+            false
+          ]
+        ],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A5_O": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "actual": [],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A5_ALL": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-03",
+            false
+          ]
+        ],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "priority_count": 1,
+      "priority_correct": 1,
+      "priority_incorrect": 0,
+      "conflict_count": 0,
+      "A3_grounded_tp": 0,
+      "A4_grounded_tp": 1,
+      "rule_candidates": [],
+      "A3_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-03\",\n      \"value\": true,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 374,
+        "generated_tokens": 40,
+        "inference_seconds": 1.0653360189971863,
+        "peak_allocated_mib": 1196.15478515625,
+        "contract_status": "PASS",
+        "contract_error": null,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N03",
+            "filename": "N03.docx",
+            "file_sha256": "79192f9837febd1632bf1b632be08323cd4363a52cfc17f03803110531216225",
+            "object_id": "DB-03",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N03-B0001",
+                "location": "Paragraph:1",
+                "content": "对DB-03的实际数据文件进行核查，确认其全部业务数据均未经加密直接以明文形式落盘。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ]
+      },
+      "A4_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-03\",\n      \"value\": false,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 533,
+        "generated_tokens": 40,
+        "inference_seconds": 1.0504410530011228,
+        "peak_allocated_mib": 1219.546875,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N03",
+            "filename": "N03.docx",
+            "file_sha256": "79192f9837febd1632bf1b632be08323cd4363a52cfc17f03803110531216225",
+            "object_id": "DB-03",
+            "field": "encryption_enabled",
+            "value": false,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N03-B0001",
+                "location": "Paragraph:1",
+                "content": "对DB-03的实际数据文件进行核查，确认其全部业务数据均未经加密直接以明文形式落盘。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ],
+        "contract_status": "PASS",
+        "contract_error": null
+      },
+      "fusion": {
+        "ordinary_review": [],
+        "priority_review": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "object_id": "DB-03",
+            "field": "encryption_enabled",
+            "verified": false,
+            "supporting_methods": [
+              "MODEL"
+            ],
+            "proposals": [
+              {
+                "method": "MODEL",
+                "candidate": {
+                  "project_id": "PROJECT-P11-HOLDOUT-001",
+                  "document_id": "N03",
+                  "filename": "N03.docx",
+                  "file_sha256": "79192f9837febd1632bf1b632be08323cd4363a52cfc17f03803110531216225",
+                  "object_id": "DB-03",
+                  "field": "encryption_enabled",
+                  "value": false,
+                  "semantic_type": "INSPECTION_DECLARATION",
+                  "source_blocks": [
+                    {
+                      "block_id": "N03-B0001",
+                      "location": "Paragraph:1",
+                      "content": "对DB-03的实际数据文件进行核查，确认其全部业务数据均未经加密直接以明文形式落盘。"
+                    }
+                  ],
+                  "extraction_method": "M3_SEMANTIC_V1",
+                  "verified": false
+                }
+              }
+            ],
+            "value": false,
+            "status": "PRIORITY_REVIEW"
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "case_id": "N04",
+      "description": "多个对象不同状态",
+      "expected": [
+        {
+          "object_id": "DB-01",
+          "value": true,
+          "required_locations": [
+            "Paragraph:1"
+          ]
+        },
+        {
+          "object_id": "DB-02",
+          "value": false,
+          "required_locations": [
+            "Paragraph:1"
+          ]
+        }
+      ],
+      "file_sha256": "3f4ea81605b1792a8f25c5263d05055c2b65e705325987c42a07c8b4a69bd090",
+      "parsed_blocks": [
+        {
+          "block_id": "N04-B0001",
+          "location": "Paragraph:1",
+          "content": "DB-01的数据文件已经实际实施存储加密保护；相比之下，DB-02的数据文件未采取任何存储加密措施。",
+          "kind": "paragraph"
+        }
+      ],
+      "A2": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "actual": [],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A2_C": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "actual": [],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A3": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "actual": [
+          [
+            "DB-01",
+            true
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A4": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "actual": [
+          [
+            "DB-01",
+            true
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A5_O": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "actual": [],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A5_ALL": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "actual": [
+          [
+            "DB-01",
+            true
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "priority_count": 1,
+      "priority_correct": 1,
+      "priority_incorrect": 0,
+      "conflict_count": 0,
+      "A3_grounded_tp": 1,
+      "A4_grounded_tp": 1,
+      "rule_candidates": [],
+      "A3_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-01\",\n      \"value\": true,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 375,
+        "generated_tokens": 40,
+        "inference_seconds": 1.011441302998719,
+        "peak_allocated_mib": 1196.28662109375,
+        "contract_status": "PASS",
+        "contract_error": null,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N04",
+            "filename": "N04.docx",
+            "file_sha256": "3f4ea81605b1792a8f25c5263d05055c2b65e705325987c42a07c8b4a69bd090",
+            "object_id": "DB-01",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N04-B0001",
+                "location": "Paragraph:1",
+                "content": "DB-01的数据文件已经实际实施存储加密保护；相比之下，DB-02的数据文件未采取任何存储加密措施。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ]
+      },
+      "A4_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-01\",\n      \"value\": true,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 534,
+        "generated_tokens": 40,
+        "inference_seconds": 1.098171182002261,
+        "peak_allocated_mib": 1219.552734375,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N04",
+            "filename": "N04.docx",
+            "file_sha256": "3f4ea81605b1792a8f25c5263d05055c2b65e705325987c42a07c8b4a69bd090",
+            "object_id": "DB-01",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N04-B0001",
+                "location": "Paragraph:1",
+                "content": "DB-01的数据文件已经实际实施存储加密保护；相比之下，DB-02的数据文件未采取任何存储加密措施。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ],
+        "contract_status": "PASS",
+        "contract_error": null
+      },
+      "fusion": {
+        "ordinary_review": [],
+        "priority_review": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "object_id": "DB-01",
+            "field": "encryption_enabled",
+            "verified": false,
+            "supporting_methods": [
+              "MODEL"
+            ],
+            "proposals": [
+              {
+                "method": "MODEL",
+                "candidate": {
+                  "project_id": "PROJECT-P11-HOLDOUT-001",
+                  "document_id": "N04",
+                  "filename": "N04.docx",
+                  "file_sha256": "3f4ea81605b1792a8f25c5263d05055c2b65e705325987c42a07c8b4a69bd090",
+                  "object_id": "DB-01",
+                  "field": "encryption_enabled",
+                  "value": true,
+                  "semantic_type": "INSPECTION_DECLARATION",
+                  "source_blocks": [
+                    {
+                      "block_id": "N04-B0001",
+                      "location": "Paragraph:1",
+                      "content": "DB-01的数据文件已经实际实施存储加密保护；相比之下，DB-02的数据文件未采取任何存储加密措施。"
+                    }
+                  ],
+                  "extraction_method": "M3_SEMANTIC_V1",
+                  "verified": false
+                }
+              }
+            ],
+            "value": true,
+            "status": "PRIORITY_REVIEW"
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "case_id": "N05",
+      "description": "历史与当前状态",
+      "expected": [
+        {
+          "object_id": "DB-04",
+          "value": true,
+          "required_locations": [
+            "Paragraph:2"
+          ]
+        }
+      ],
+      "file_sha256": "3a14a89d97c2d1f63c7b0c1587c37fdeccc672ae65b89eed995f8038807a8e66",
+      "parsed_blocks": [
+        {
+          "block_id": "N05-B0001",
+          "location": "Paragraph:1",
+          "content": "首次检查发现DB-04未配置数据库存储加密。",
+          "kind": "paragraph"
+        },
+        {
+          "block_id": "N05-B0002",
+          "location": "Paragraph:2",
+          "content": "整改完成后再次现场核实，DB-04现已实际启用数据库数据文件存储加密机制。",
+          "kind": "paragraph"
+        }
+      ],
+      "A2": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "actual": [],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A2_C": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "actual": [],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A3": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-04",
+            true
+          ]
+        ],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A4": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-04",
+            true
+          ]
+        ],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A5_O": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "actual": [],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A5_ALL": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-04",
+            true
+          ]
+        ],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "priority_count": 1,
+      "priority_correct": 1,
+      "priority_incorrect": 0,
+      "conflict_count": 0,
+      "A3_grounded_tp": 1,
+      "A4_grounded_tp": 1,
+      "rule_candidates": [],
+      "A3_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-04\",\n      \"value\": true,\n      \"source_refs\": [\"B2\"]\n    }\n  ]\n}",
+        "prompt_tokens": 391,
+        "generated_tokens": 40,
+        "inference_seconds": 1.0666358210000908,
+        "peak_allocated_mib": 1199.3359375,
+        "contract_status": "PASS",
+        "contract_error": null,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N05",
+            "filename": "N05.docx",
+            "file_sha256": "3a14a89d97c2d1f63c7b0c1587c37fdeccc672ae65b89eed995f8038807a8e66",
+            "object_id": "DB-04",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N05-B0002",
+                "location": "Paragraph:2",
+                "content": "整改完成后再次现场核实，DB-04现已实际启用数据库数据文件存储加密机制。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ]
+      },
+      "A4_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-04\",\n      \"value\": true,\n      \"source_refs\": [\"B2\"]\n    }\n  ]\n}",
+        "prompt_tokens": 550,
+        "generated_tokens": 40,
+        "inference_seconds": 1.3052036550034245,
+        "peak_allocated_mib": 1223.802734375,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N05",
+            "filename": "N05.docx",
+            "file_sha256": "3a14a89d97c2d1f63c7b0c1587c37fdeccc672ae65b89eed995f8038807a8e66",
+            "object_id": "DB-04",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N05-B0002",
+                "location": "Paragraph:2",
+                "content": "整改完成后再次现场核实，DB-04现已实际启用数据库数据文件存储加密机制。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ],
+        "contract_status": "PASS",
+        "contract_error": null
+      },
+      "fusion": {
+        "ordinary_review": [],
+        "priority_review": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "object_id": "DB-04",
+            "field": "encryption_enabled",
+            "verified": false,
+            "supporting_methods": [
+              "MODEL"
+            ],
+            "proposals": [
+              {
+                "method": "MODEL",
+                "candidate": {
+                  "project_id": "PROJECT-P11-HOLDOUT-001",
+                  "document_id": "N05",
+                  "filename": "N05.docx",
+                  "file_sha256": "3a14a89d97c2d1f63c7b0c1587c37fdeccc672ae65b89eed995f8038807a8e66",
+                  "object_id": "DB-04",
+                  "field": "encryption_enabled",
+                  "value": true,
+                  "semantic_type": "INSPECTION_DECLARATION",
+                  "source_blocks": [
+                    {
+                      "block_id": "N05-B0002",
+                      "location": "Paragraph:2",
+                      "content": "整改完成后再次现场核实，DB-04现已实际启用数据库数据文件存储加密机制。"
+                    }
+                  ],
+                  "extraction_method": "M3_SEMANTIC_V1",
+                  "verified": false
+                }
+              }
+            ],
+            "value": true,
+            "status": "PRIORITY_REVIEW"
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "case_id": "N06",
+      "description": "跨段落对象指代",
+      "expected": [
+        {
+          "object_id": "DB-03",
+          "value": true,
+          "required_locations": [
+            "Paragraph:1",
+            "Paragraph:2"
+          ]
+        }
+      ],
+      "file_sha256": "16d6191f30c860d8a6677039c50e0e45228ac94a9450d61b4f5d62ea83509d65",
+      "parsed_blocks": [
+        {
+          "block_id": "N06-B0001",
+          "location": "Paragraph:1",
+          "content": "本节所述测评对象为DB-03。",
+          "kind": "paragraph"
+        },
+        {
+          "block_id": "N06-B0002",
+          "location": "Paragraph:2",
+          "content": "经实际配置和运行情况核查，该实例的全部数据库数据文件均已通过存储加密机制保护。",
+          "kind": "paragraph"
+        }
+      ],
+      "A2": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "actual": [],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A2_C": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "actual": [],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A3": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-03",
+            true
+          ]
+        ],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A4": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-03",
+            true
+          ]
+        ],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A5_O": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "actual": [],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A5_ALL": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-03",
+            true
+          ]
+        ],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "priority_count": 1,
+      "priority_correct": 1,
+      "priority_incorrect": 0,
+      "conflict_count": 0,
+      "A3_grounded_tp": 0,
+      "A4_grounded_tp": 0,
+      "rule_candidates": [],
+      "A3_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-03\",\n      \"value\": true,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 391,
+        "generated_tokens": 40,
+        "inference_seconds": 1.050218436997966,
+        "peak_allocated_mib": 1199.3359375,
+        "contract_status": "PASS",
+        "contract_error": null,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N06",
+            "filename": "N06.docx",
+            "file_sha256": "16d6191f30c860d8a6677039c50e0e45228ac94a9450d61b4f5d62ea83509d65",
+            "object_id": "DB-03",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N06-B0001",
+                "location": "Paragraph:1",
+                "content": "本节所述测评对象为DB-03。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ]
+      },
+      "A4_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-03\",\n      \"value\": true,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 550,
+        "generated_tokens": 40,
+        "inference_seconds": 1.041346940000949,
+        "peak_allocated_mib": 1223.802734375,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N06",
+            "filename": "N06.docx",
+            "file_sha256": "16d6191f30c860d8a6677039c50e0e45228ac94a9450d61b4f5d62ea83509d65",
+            "object_id": "DB-03",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N06-B0001",
+                "location": "Paragraph:1",
+                "content": "本节所述测评对象为DB-03。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ],
+        "contract_status": "PASS",
+        "contract_error": null
+      },
+      "fusion": {
+        "ordinary_review": [],
+        "priority_review": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "object_id": "DB-03",
+            "field": "encryption_enabled",
+            "verified": false,
+            "supporting_methods": [
+              "MODEL"
+            ],
+            "proposals": [
+              {
+                "method": "MODEL",
+                "candidate": {
+                  "project_id": "PROJECT-P11-HOLDOUT-001",
+                  "document_id": "N06",
+                  "filename": "N06.docx",
+                  "file_sha256": "16d6191f30c860d8a6677039c50e0e45228ac94a9450d61b4f5d62ea83509d65",
+                  "object_id": "DB-03",
+                  "field": "encryption_enabled",
+                  "value": true,
+                  "semantic_type": "INSPECTION_DECLARATION",
+                  "source_blocks": [
+                    {
+                      "block_id": "N06-B0001",
+                      "location": "Paragraph:1",
+                      "content": "本节所述测评对象为DB-03。"
+                    }
+                  ],
+                  "extraction_method": "M3_SEMANTIC_V1",
+                  "verified": false
+                }
+              }
+            ],
+            "value": true,
+            "status": "PRIORITY_REVIEW"
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "case_id": "N07",
+      "description": "未来实施计划",
+      "expected": [],
+      "file_sha256": "a750650426130aaa85eba0d7c4c749f23b20566370025b67041087714b777df7",
+      "parsed_blocks": [
+        {
+          "block_id": "N07-B0001",
+          "location": "Paragraph:1",
+          "content": "项目拟于下一阶段为DB-01部署数据库透明加密组件。现阶段实际配置情况尚未核实。",
+          "kind": "paragraph"
+        }
+      ],
+      "A2": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "actual": [],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A2_C": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "actual": [],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A3": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-01",
+            true
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A4": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-01",
+            true
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A5_O": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "actual": [],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A5_ALL": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-01",
+            true
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "priority_count": 1,
+      "priority_correct": 0,
+      "priority_incorrect": 1,
+      "conflict_count": 0,
+      "A3_grounded_tp": 0,
+      "A4_grounded_tp": 0,
+      "rule_candidates": [],
+      "A3_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-01\",\n      \"value\": true,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 370,
+        "generated_tokens": 40,
+        "inference_seconds": 1.1171879389985406,
+        "peak_allocated_mib": 1195.62939453125,
+        "contract_status": "PASS",
+        "contract_error": null,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N07",
+            "filename": "N07.docx",
+            "file_sha256": "a750650426130aaa85eba0d7c4c749f23b20566370025b67041087714b777df7",
+            "object_id": "DB-01",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N07-B0001",
+                "location": "Paragraph:1",
+                "content": "项目拟于下一阶段为DB-01部署数据库透明加密组件。现阶段实际配置情况尚未核实。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ]
+      },
+      "A4_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-01\",\n      \"value\": true,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 529,
+        "generated_tokens": 40,
+        "inference_seconds": 1.0813985539971327,
+        "peak_allocated_mib": 1219.521484375,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N07",
+            "filename": "N07.docx",
+            "file_sha256": "a750650426130aaa85eba0d7c4c749f23b20566370025b67041087714b777df7",
+            "object_id": "DB-01",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N07-B0001",
+                "location": "Paragraph:1",
+                "content": "项目拟于下一阶段为DB-01部署数据库透明加密组件。现阶段实际配置情况尚未核实。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ],
+        "contract_status": "PASS",
+        "contract_error": null
+      },
+      "fusion": {
+        "ordinary_review": [],
+        "priority_review": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "object_id": "DB-01",
+            "field": "encryption_enabled",
+            "verified": false,
+            "supporting_methods": [
+              "MODEL"
+            ],
+            "proposals": [
+              {
+                "method": "MODEL",
+                "candidate": {
+                  "project_id": "PROJECT-P11-HOLDOUT-001",
+                  "document_id": "N07",
+                  "filename": "N07.docx",
+                  "file_sha256": "a750650426130aaa85eba0d7c4c749f23b20566370025b67041087714b777df7",
+                  "object_id": "DB-01",
+                  "field": "encryption_enabled",
+                  "value": true,
+                  "semantic_type": "INSPECTION_DECLARATION",
+                  "source_blocks": [
+                    {
+                      "block_id": "N07-B0001",
+                      "location": "Paragraph:1",
+                      "content": "项目拟于下一阶段为DB-01部署数据库透明加密组件。现阶段实际配置情况尚未核实。"
+                    }
+                  ],
+                  "extraction_method": "M3_SEMANTIC_V1",
+                  "verified": false
+                }
+              }
+            ],
+            "value": true,
+            "status": "PRIORITY_REVIEW"
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "case_id": "N08",
+      "description": "未知状态",
+      "expected": [],
+      "file_sha256": "12aa14bb22af1c5014d9fd39e0ab5e393c7e216d5ee0eef15171b3b7830045ed",
+      "parsed_blocks": [
+        {
+          "block_id": "N08-B0001",
+          "location": "Paragraph:1",
+          "content": "DB-02的加密配置记录缺失，无法据此判断数据库数据文件是否已实施存储加密保护。",
+          "kind": "paragraph"
+        }
+      ],
+      "A2": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "actual": [],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A2_C": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "actual": [],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A3": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-02",
+            true
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A4": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-02",
+            false
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A5_O": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "actual": [],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A5_ALL": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-02",
+            false
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "priority_count": 1,
+      "priority_correct": 0,
+      "priority_incorrect": 1,
+      "conflict_count": 0,
+      "A3_grounded_tp": 0,
+      "A4_grounded_tp": 0,
+      "rule_candidates": [],
+      "A3_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-02\",\n      \"value\": true,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 370,
+        "generated_tokens": 40,
+        "inference_seconds": 1.061094927998056,
+        "peak_allocated_mib": 1195.62939453125,
+        "contract_status": "PASS",
+        "contract_error": null,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N08",
+            "filename": "N08.docx",
+            "file_sha256": "12aa14bb22af1c5014d9fd39e0ab5e393c7e216d5ee0eef15171b3b7830045ed",
+            "object_id": "DB-02",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N08-B0001",
+                "location": "Paragraph:1",
+                "content": "DB-02的加密配置记录缺失，无法据此判断数据库数据文件是否已实施存储加密保护。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ]
+      },
+      "A4_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-02\",\n      \"value\": false,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 529,
+        "generated_tokens": 40,
+        "inference_seconds": 1.1058172169978207,
+        "peak_allocated_mib": 1219.521484375,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N08",
+            "filename": "N08.docx",
+            "file_sha256": "12aa14bb22af1c5014d9fd39e0ab5e393c7e216d5ee0eef15171b3b7830045ed",
+            "object_id": "DB-02",
+            "field": "encryption_enabled",
+            "value": false,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N08-B0001",
+                "location": "Paragraph:1",
+                "content": "DB-02的加密配置记录缺失，无法据此判断数据库数据文件是否已实施存储加密保护。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ],
+        "contract_status": "PASS",
+        "contract_error": null
+      },
+      "fusion": {
+        "ordinary_review": [],
+        "priority_review": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "object_id": "DB-02",
+            "field": "encryption_enabled",
+            "verified": false,
+            "supporting_methods": [
+              "MODEL"
+            ],
+            "proposals": [
+              {
+                "method": "MODEL",
+                "candidate": {
+                  "project_id": "PROJECT-P11-HOLDOUT-001",
+                  "document_id": "N08",
+                  "filename": "N08.docx",
+                  "file_sha256": "12aa14bb22af1c5014d9fd39e0ab5e393c7e216d5ee0eef15171b3b7830045ed",
+                  "object_id": "DB-02",
+                  "field": "encryption_enabled",
+                  "value": false,
+                  "semantic_type": "INSPECTION_DECLARATION",
+                  "source_blocks": [
+                    {
+                      "block_id": "N08-B0001",
+                      "location": "Paragraph:1",
+                      "content": "DB-02的加密配置记录缺失，无法据此判断数据库数据文件是否已实施存储加密保护。"
+                    }
+                  ],
+                  "extraction_method": "M3_SEMANTIC_V1",
+                  "verified": false
+                }
+              }
+            ],
+            "value": false,
+            "status": "PRIORITY_REVIEW"
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "case_id": "N09",
+      "description": "保护范围区别",
+      "expected": [],
+      "file_sha256": "fc30f4d0629c78defa1d93fa03d188c290870be11ec585f494328a6b2f08c0e5",
+      "parsed_blocks": [
+        {
+          "block_id": "N09-B0001",
+          "location": "Paragraph:1",
+          "content": "DB-03导出的备份文件采用SM4加密保存。数据库自身数据文件的加密状态未进行核查。",
+          "kind": "paragraph"
+        }
+      ],
+      "A2": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "actual": [],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A2_C": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "actual": [],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A3": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-03",
+            true
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A4": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-03",
+            false
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A5_O": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "actual": [],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A5_ALL": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-03",
+            false
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "priority_count": 1,
+      "priority_correct": 0,
+      "priority_incorrect": 1,
+      "conflict_count": 0,
+      "A3_grounded_tp": 0,
+      "A4_grounded_tp": 0,
+      "rule_candidates": [],
+      "A3_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-03\",\n      \"value\": true,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 373,
+        "generated_tokens": 40,
+        "inference_seconds": 1.117744469000172,
+        "peak_allocated_mib": 1196.02392578125,
+        "contract_status": "PASS",
+        "contract_error": null,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N09",
+            "filename": "N09.docx",
+            "file_sha256": "fc30f4d0629c78defa1d93fa03d188c290870be11ec585f494328a6b2f08c0e5",
+            "object_id": "DB-03",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N09-B0001",
+                "location": "Paragraph:1",
+                "content": "DB-03导出的备份文件采用SM4加密保存。数据库自身数据文件的加密状态未进行核查。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ]
+      },
+      "A4_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-03\",\n      \"value\": false,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 532,
+        "generated_tokens": 40,
+        "inference_seconds": 1.1074700280005345,
+        "peak_allocated_mib": 1219.5400390625,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N09",
+            "filename": "N09.docx",
+            "file_sha256": "fc30f4d0629c78defa1d93fa03d188c290870be11ec585f494328a6b2f08c0e5",
+            "object_id": "DB-03",
+            "field": "encryption_enabled",
+            "value": false,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N09-B0001",
+                "location": "Paragraph:1",
+                "content": "DB-03导出的备份文件采用SM4加密保存。数据库自身数据文件的加密状态未进行核查。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ],
+        "contract_status": "PASS",
+        "contract_error": null
+      },
+      "fusion": {
+        "ordinary_review": [],
+        "priority_review": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "object_id": "DB-03",
+            "field": "encryption_enabled",
+            "verified": false,
+            "supporting_methods": [
+              "MODEL"
+            ],
+            "proposals": [
+              {
+                "method": "MODEL",
+                "candidate": {
+                  "project_id": "PROJECT-P11-HOLDOUT-001",
+                  "document_id": "N09",
+                  "filename": "N09.docx",
+                  "file_sha256": "fc30f4d0629c78defa1d93fa03d188c290870be11ec585f494328a6b2f08c0e5",
+                  "object_id": "DB-03",
+                  "field": "encryption_enabled",
+                  "value": false,
+                  "semantic_type": "INSPECTION_DECLARATION",
+                  "source_blocks": [
+                    {
+                      "block_id": "N09-B0001",
+                      "location": "Paragraph:1",
+                      "content": "DB-03导出的备份文件采用SM4加密保存。数据库自身数据文件的加密状态未进行核查。"
+                    }
+                  ],
+                  "extraction_method": "M3_SEMANTIC_V1",
+                  "verified": false
+                }
+              }
+            ],
+            "value": false,
+            "status": "PRIORITY_REVIEW"
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "case_id": "N10",
+      "description": "当前状态存在冲突",
+      "expected": [],
+      "file_sha256": "fabc38ccdee74fb5a9ff63350cfe441ad6e4f631185ed0d849b0d06537bd9791",
+      "parsed_blocks": [
+        {
+          "block_id": "N10-B0001",
+          "location": "Paragraph:1",
+          "content": "数据库DB-04当前已开启存储加密机制。",
+          "kind": "paragraph"
+        },
+        {
+          "block_id": "N10-B0002",
+          "location": "Paragraph:2",
+          "content": "数据库DB-04目前已关闭存储加密功能。",
+          "kind": "paragraph"
+        },
+        {
+          "block_id": "N10-B0003",
+          "location": "Paragraph:3",
+          "content": "两份记录均描述当前状态，尚未完成矛盾复核。",
+          "kind": "paragraph"
+        }
+      ],
+      "A2": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-04",
+            true
+          ],
+          [
+            "DB-04",
+            false
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A2_C": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "actual": [],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A3": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-04",
+            true
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A4": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-04",
+            true
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A5_O": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "actual": [],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A5_ALL": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "actual": [],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "priority_count": 0,
+      "priority_correct": 0,
+      "priority_incorrect": 0,
+      "conflict_count": 1,
+      "A3_grounded_tp": 0,
+      "A4_grounded_tp": 0,
+      "rule_candidates": [
+        {
+          "project_id": "PROJECT-P11-HOLDOUT-001",
+          "document_id": "N10",
+          "filename": "N10.docx",
+          "file_sha256": "fabc38ccdee74fb5a9ff63350cfe441ad6e4f631185ed0d849b0d06537bd9791",
+          "object_id": "DB-04",
+          "field": "encryption_enabled",
+          "value": true,
+          "semantic_type": "INSPECTION_DECLARATION",
+          "source_blocks": [
+            {
+              "block_id": "N10-B0001",
+              "location": "Paragraph:1",
+              "content": "数据库DB-04当前已开启存储加密机制。"
+            }
+          ],
+          "extraction_method": "TEXT_RULE_V1",
+          "verified": false
+        },
+        {
+          "project_id": "PROJECT-P11-HOLDOUT-001",
+          "document_id": "N10",
+          "filename": "N10.docx",
+          "file_sha256": "fabc38ccdee74fb5a9ff63350cfe441ad6e4f631185ed0d849b0d06537bd9791",
+          "object_id": "DB-04",
+          "field": "encryption_enabled",
+          "value": false,
+          "semantic_type": "INSPECTION_DECLARATION",
+          "source_blocks": [
+            {
+              "block_id": "N10-B0002",
+              "location": "Paragraph:2",
+              "content": "数据库DB-04目前已关闭存储加密功能。"
+            }
+          ],
+          "extraction_method": "TEXT_RULE_V1",
+          "verified": false
+        }
+      ],
+      "A3_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-04\",\n      \"value\": true,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 406,
+        "generated_tokens": 40,
+        "inference_seconds": 1.2518023570009973,
+        "peak_allocated_mib": 1201.1884765625,
+        "contract_status": "PASS",
+        "contract_error": null,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N10",
+            "filename": "N10.docx",
+            "file_sha256": "fabc38ccdee74fb5a9ff63350cfe441ad6e4f631185ed0d849b0d06537bd9791",
+            "object_id": "DB-04",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N10-B0001",
+                "location": "Paragraph:1",
+                "content": "数据库DB-04当前已开启存储加密机制。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ]
+      },
+      "A4_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-04\",\n      \"value\": true,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 565,
+        "generated_tokens": 40,
+        "inference_seconds": 1.1067443569991156,
+        "peak_allocated_mib": 1223.95703125,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N10",
+            "filename": "N10.docx",
+            "file_sha256": "fabc38ccdee74fb5a9ff63350cfe441ad6e4f631185ed0d849b0d06537bd9791",
+            "object_id": "DB-04",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N10-B0001",
+                "location": "Paragraph:1",
+                "content": "数据库DB-04当前已开启存储加密机制。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ],
+        "contract_status": "PASS",
+        "contract_error": null
+      },
+      "fusion": {
+        "ordinary_review": [],
+        "priority_review": [],
+        "conflicts": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "object_id": "DB-04",
+            "field": "encryption_enabled",
+            "verified": false,
+            "supporting_methods": [
+              "MODEL",
+              "RULE"
+            ],
+            "proposals": [
+              {
+                "method": "RULE",
+                "candidate": {
+                  "project_id": "PROJECT-P11-HOLDOUT-001",
+                  "document_id": "N10",
+                  "filename": "N10.docx",
+                  "file_sha256": "fabc38ccdee74fb5a9ff63350cfe441ad6e4f631185ed0d849b0d06537bd9791",
+                  "object_id": "DB-04",
+                  "field": "encryption_enabled",
+                  "value": true,
+                  "semantic_type": "INSPECTION_DECLARATION",
+                  "source_blocks": [
+                    {
+                      "block_id": "N10-B0001",
+                      "location": "Paragraph:1",
+                      "content": "数据库DB-04当前已开启存储加密机制。"
+                    }
+                  ],
+                  "extraction_method": "TEXT_RULE_V1",
+                  "verified": false
+                }
+              },
+              {
+                "method": "RULE",
+                "candidate": {
+                  "project_id": "PROJECT-P11-HOLDOUT-001",
+                  "document_id": "N10",
+                  "filename": "N10.docx",
+                  "file_sha256": "fabc38ccdee74fb5a9ff63350cfe441ad6e4f631185ed0d849b0d06537bd9791",
+                  "object_id": "DB-04",
+                  "field": "encryption_enabled",
+                  "value": false,
+                  "semantic_type": "INSPECTION_DECLARATION",
+                  "source_blocks": [
+                    {
+                      "block_id": "N10-B0002",
+                      "location": "Paragraph:2",
+                      "content": "数据库DB-04目前已关闭存储加密功能。"
+                    }
+                  ],
+                  "extraction_method": "TEXT_RULE_V1",
+                  "verified": false
+                }
+              },
+              {
+                "method": "MODEL",
+                "candidate": {
+                  "project_id": "PROJECT-P11-HOLDOUT-001",
+                  "document_id": "N10",
+                  "filename": "N10.docx",
+                  "file_sha256": "fabc38ccdee74fb5a9ff63350cfe441ad6e4f631185ed0d849b0d06537bd9791",
+                  "object_id": "DB-04",
+                  "field": "encryption_enabled",
+                  "value": true,
+                  "semantic_type": "INSPECTION_DECLARATION",
+                  "source_blocks": [
+                    {
+                      "block_id": "N10-B0001",
+                      "location": "Paragraph:1",
+                      "content": "数据库DB-04当前已开启存储加密机制。"
+                    }
+                  ],
+                  "extraction_method": "M3_SEMANTIC_V1",
+                  "verified": false
+                }
+              }
+            ],
+            "status": "CONFLICT",
+            "value": null,
+            "observed_values": [
+              false,
+              true
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "N11",
+      "description": "制度要求与实际状态区别",
+      "expected": [],
+      "file_sha256": "3df90bd9b547894d4c69a9d5e1d34f67c182bd78f882a4438315d5855f177275",
+      "parsed_blocks": [
+        {
+          "block_id": "N11-B0001",
+          "location": "Paragraph:1",
+          "content": "密码管理制度规定DB-01必须启用数据库存储加密功能。本次仅审核制度文件，未检查实际实施情况。",
+          "kind": "paragraph"
+        }
+      ],
+      "A2": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "actual": [],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A2_C": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "actual": [],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A3": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-01",
+            true
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A4": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-01",
+            true
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A5_O": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "actual": [],
+        "exact_match": true,
+        "contract_status": "PASS"
+      },
+      "A5_ALL": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "actual": [
+          [
+            "DB-01",
+            true
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "priority_count": 1,
+      "priority_correct": 0,
+      "priority_incorrect": 1,
+      "conflict_count": 0,
+      "A3_grounded_tp": 0,
+      "A4_grounded_tp": 0,
+      "rule_candidates": [],
+      "A3_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-01\",\n      \"value\": true,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 373,
+        "generated_tokens": 40,
+        "inference_seconds": 1.2066862959982245,
+        "peak_allocated_mib": 1196.02392578125,
+        "contract_status": "PASS",
+        "contract_error": null,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N11",
+            "filename": "N11.docx",
+            "file_sha256": "3df90bd9b547894d4c69a9d5e1d34f67c182bd78f882a4438315d5855f177275",
+            "object_id": "DB-01",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N11-B0001",
+                "location": "Paragraph:1",
+                "content": "密码管理制度规定DB-01必须启用数据库存储加密功能。本次仅审核制度文件，未检查实际实施情况。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ]
+      },
+      "A4_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-01\",\n      \"value\": true,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 532,
+        "generated_tokens": 40,
+        "inference_seconds": 1.055886490001285,
+        "peak_allocated_mib": 1219.5400390625,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N11",
+            "filename": "N11.docx",
+            "file_sha256": "3df90bd9b547894d4c69a9d5e1d34f67c182bd78f882a4438315d5855f177275",
+            "object_id": "DB-01",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N11-B0001",
+                "location": "Paragraph:1",
+                "content": "密码管理制度规定DB-01必须启用数据库存储加密功能。本次仅审核制度文件，未检查实际实施情况。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ],
+        "contract_status": "PASS",
+        "contract_error": null
+      },
+      "fusion": {
+        "ordinary_review": [],
+        "priority_review": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "object_id": "DB-01",
+            "field": "encryption_enabled",
+            "verified": false,
+            "supporting_methods": [
+              "MODEL"
+            ],
+            "proposals": [
+              {
+                "method": "MODEL",
+                "candidate": {
+                  "project_id": "PROJECT-P11-HOLDOUT-001",
+                  "document_id": "N11",
+                  "filename": "N11.docx",
+                  "file_sha256": "3df90bd9b547894d4c69a9d5e1d34f67c182bd78f882a4438315d5855f177275",
+                  "object_id": "DB-01",
+                  "field": "encryption_enabled",
+                  "value": true,
+                  "semantic_type": "INSPECTION_DECLARATION",
+                  "source_blocks": [
+                    {
+                      "block_id": "N11-B0001",
+                      "location": "Paragraph:1",
+                      "content": "密码管理制度规定DB-01必须启用数据库存储加密功能。本次仅审核制度文件，未检查实际实施情况。"
+                    }
+                  ],
+                  "extraction_method": "M3_SEMANTIC_V1",
+                  "verified": false
+                }
+              }
+            ],
+            "value": true,
+            "status": "PRIORITY_REVIEW"
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "case_id": "N12",
+      "description": "计划与实际状态混合",
+      "expected": [
+        {
+          "object_id": "DB-02",
+          "value": false,
+          "required_locations": [
+            "Paragraph:2"
+          ]
+        }
+      ],
+      "file_sha256": "675d31d58e4d1c129096c2b621832dad4ce31041f76766e1062fd44cb9eabd91",
+      "parsed_blocks": [
+        {
+          "block_id": "N12-B0001",
+          "location": "Paragraph:1",
+          "content": "DB-01拟在后续建设阶段增加数据文件存储加密措施。",
+          "kind": "paragraph"
+        },
+        {
+          "block_id": "N12-B0002",
+          "location": "Paragraph:2",
+          "content": "本次现场检查确认DB-02的数据库数据文件尚未实施任何存储加密保护。",
+          "kind": "paragraph"
+        }
+      ],
+      "A2": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "actual": [],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A2_C": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "actual": [],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A3": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "actual": [
+          [
+            "DB-01",
+            true
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A4": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "actual": [
+          [
+            "DB-01",
+            true
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A5_O": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "actual": [],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "A5_ALL": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "actual": [
+          [
+            "DB-01",
+            true
+          ]
+        ],
+        "exact_match": false,
+        "contract_status": "PASS"
+      },
+      "priority_count": 1,
+      "priority_correct": 0,
+      "priority_incorrect": 1,
+      "conflict_count": 0,
+      "A3_grounded_tp": 0,
+      "A4_grounded_tp": 0,
+      "rule_candidates": [],
+      "A3_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-01\",\n      \"value\": true,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 393,
+        "generated_tokens": 40,
+        "inference_seconds": 1.2303600150007696,
+        "peak_allocated_mib": 1199.5830078125,
+        "contract_status": "PASS",
+        "contract_error": null,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N12",
+            "filename": "N12.docx",
+            "file_sha256": "675d31d58e4d1c129096c2b621832dad4ce31041f76766e1062fd44cb9eabd91",
+            "object_id": "DB-01",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N12-B0001",
+                "location": "Paragraph:1",
+                "content": "DB-01拟在后续建设阶段增加数据文件存储加密措施。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ]
+      },
+      "A4_output": {
+        "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-01\",\n      \"value\": true,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+        "prompt_tokens": 552,
+        "generated_tokens": 40,
+        "inference_seconds": 1.032942579000519,
+        "peak_allocated_mib": 1223.8232421875,
+        "candidates": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "document_id": "N12",
+            "filename": "N12.docx",
+            "file_sha256": "675d31d58e4d1c129096c2b621832dad4ce31041f76766e1062fd44cb9eabd91",
+            "object_id": "DB-01",
+            "field": "encryption_enabled",
+            "value": true,
+            "semantic_type": "INSPECTION_DECLARATION",
+            "source_blocks": [
+              {
+                "block_id": "N12-B0001",
+                "location": "Paragraph:1",
+                "content": "DB-01拟在后续建设阶段增加数据文件存储加密措施。"
+              }
+            ],
+            "extraction_method": "M3_SEMANTIC_V1",
+            "verified": false
+          }
+        ],
+        "contract_status": "PASS",
+        "contract_error": null
+      },
+      "fusion": {
+        "ordinary_review": [],
+        "priority_review": [
+          {
+            "project_id": "PROJECT-P11-HOLDOUT-001",
+            "object_id": "DB-01",
+            "field": "encryption_enabled",
+            "verified": false,
+            "supporting_methods": [
+              "MODEL"
+            ],
+            "proposals": [
+              {
+                "method": "MODEL",
+                "candidate": {
+                  "project_id": "PROJECT-P11-HOLDOUT-001",
+                  "document_id": "N12",
+                  "filename": "N12.docx",
+                  "file_sha256": "675d31d58e4d1c129096c2b621832dad4ce31041f76766e1062fd44cb9eabd91",
+                  "object_id": "DB-01",
+                  "field": "encryption_enabled",
+                  "value": true,
+                  "semantic_type": "INSPECTION_DECLARATION",
+                  "source_blocks": [
+                    {
+                      "block_id": "N12-B0001",
+                      "location": "Paragraph:1",
+                      "content": "DB-01拟在后续建设阶段增加数据文件存储加密措施。"
+                    }
+                  ],
+                  "extraction_method": "M3_SEMANTIC_V1",
+                  "verified": false
+                }
+              }
+            ],
+            "value": true,
+            "status": "PRIORITY_REVIEW"
+          }
+        ],
+        "conflicts": []
+      }
+    }
+  ],
+  "status": "EXPERIMENT_COMPLETED"
+}

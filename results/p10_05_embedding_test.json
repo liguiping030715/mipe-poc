@@ -1,0 +1,237 @@
+{
+  "experiment": "P10-05",
+  "database_backend": "PostgreSQL+pgvector",
+  "target_table": "mipe.knowledge_embeddings",
+  "embedding_model": "BAAI/bge-small-zh-v1.5",
+  "model_sha256": "81d3cf5d98d31f7e79868f3667209279fff448b35490bffac3f4b2d5cc6f3563",
+  "encoder_sha256": "947131714671736c9d46272389a1fd68ec9b2792fe9f0e84ebbcd1410ed6aea5",
+  "knowledge_count": 6,
+  "embedding_count": 6,
+  "embedding_shape": [
+    6,
+    512
+  ],
+  "embedding_dimension": 512,
+  "embedding_dtype": "float32",
+  "embedding_elements": 3072,
+  "vector_norms": [
+    1.0,
+    1.0,
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0,
+    0.9999999403953552
+  ],
+  "inserted_count": 0,
+  "already_exists_count": 6,
+  "roundtrip_max_absolute_error": 0.0,
+  "cosine_pairs": 36,
+  "cosine_max_absolute_error": 1.0485233725709975e-07,
+  "cosine_absolute_tolerance": 1e-05,
+  "expected_cosine_distance": [
+    [
+      5.551115123125783e-16,
+      0.30428755065552426,
+      0.32356642217977116,
+      0.18574452355391635,
+      0.323388649066809,
+      0.29910312647404136
+    ],
+    [
+      0.30428755065552426,
+      0.0,
+      0.3695609797304025,
+      0.33521777804573816,
+      0.38727516441588405,
+      0.43523532974119683
+    ],
+    [
+      0.32356642217977116,
+      0.3695609797304025,
+      0.0,
+      0.3079458072210157,
+      0.20790322887891566,
+      0.4307415671859164
+    ],
+    [
+      0.18574452355391635,
+      0.33521777804573816,
+      0.3079458072210157,
+      0.0,
+      0.34991050070311824,
+      0.36638818352790126
+    ],
+    [
+      0.323388649066809,
+      0.38727516441588405,
+      0.20790322887891566,
+      0.34991050070311824,
+      -4.440892098500626e-16,
+      0.3199947642636781
+    ],
+    [
+      0.29910312647404136,
+      0.43523532974119683,
+      0.4307415671859164,
+      0.36638818352790126,
+      0.3199947642636781,
+      0.0
+    ]
+  ],
+  "database_cosine_distance": [
+    [
+      0.0,
+      0.3042876124382019,
+      0.32356647621293266,
+      0.18574449973536988,
+      0.32338863611221313,
+      0.2991030216217041
+    ],
+    [
+      0.3042876124382019,
+      0.0,
+      0.36956093816640756,
+      0.3352176944976355,
+      0.38727515935897827,
+      0.4352353811264038
+    ],
+    [
+      0.32356647621293266,
+      0.36956093816640756,
+      0.0,
+      0.3079457466569988,
+      0.20790318274209407,
+      0.43074153157298334
+    ],
+    [
+      0.18574449973536988,
+      0.3352176944976355,
+      0.3079457466569988,
+      0.0,
+      0.34991047829122746,
+      0.3663882424351046
+    ],
+    [
+      0.32338863611221313,
+      0.38727515935897827,
+      0.20790318274209407,
+      0.34991047829122746,
+      0.0,
+      0.31999480724334717
+    ],
+    [
+      0.2991030216217041,
+      0.4352353811264038,
+      0.43074153157298334,
+      0.3663882424351046,
+      0.31999480724334717,
+      0.0
+    ]
+  ],
+  "insert_records": [
+    {
+      "knowledge_id": "MIPE-DEMO-001",
+      "version": "0.1.0",
+      "status": "ALREADY_EXISTS",
+      "content_sha256": "0732a2e713076698ab6746c78e2ddd4f20839916b738c038f6392b4e3ea07507",
+      "embedding_sha256": "9c448e146ceaab29e7b7ec140c873e3173d0d1a5dbc517b2f98cac7e017656d2"
+    },
+    {
+      "knowledge_id": "MIPE-DEMO-002",
+      "version": "0.1.0",
+      "status": "ALREADY_EXISTS",
+      "content_sha256": "10944161c2070caeeeb5a64c87df208a97f050a36c7743e7b21f2de02794fd8a",
+      "embedding_sha256": "be8d7c4c4f4bfc3af8fefdd539a5a5edc4e9bb16d89557ec60c8f52d5780dc3c"
+    },
+    {
+      "knowledge_id": "MIPE-DEMO-003",
+      "version": "0.1.0",
+      "status": "ALREADY_EXISTS",
+      "content_sha256": "340337bae134ec408aeef43773c0619fa412f9972aa29eb24b3049e0e1803862",
+      "embedding_sha256": "335bd941fd53ec52d265e1d720e5d73b1eb339a5b545b05563d6642c6a0e5905"
+    },
+    {
+      "knowledge_id": "MIPE-DEMO-004",
+      "version": "0.1.0",
+      "status": "ALREADY_EXISTS",
+      "content_sha256": "1eb514c52c91a0b78c8e3f43fcf1ca9121bda95269caf2d4318a2c4b25884da7",
+      "embedding_sha256": "6211b1d2be6264ccdcff8b2c39534b1fe3c221bfa8e6ef1b69c2d3948e33ab8b"
+    },
+    {
+      "knowledge_id": "MIPE-DEMO-005",
+      "version": "0.1.0",
+      "status": "ALREADY_EXISTS",
+      "content_sha256": "1077e57667abc58fe471a199e8d52f8bdf2d0f8d5f74d9409b9873556cca65e9",
+      "embedding_sha256": "6d513d44f16009652feed0ce5d45e1b42fb3c778b1b4913e21d505ed08109b43"
+    },
+    {
+      "knowledge_id": "MIPE-DEMO-006",
+      "version": "0.1.0",
+      "status": "ALREADY_EXISTS",
+      "content_sha256": "a7ef5c0cb49504e67331cef26ee5865ceac7431a92463ca063eaae782fdc8c61",
+      "embedding_sha256": "5ec7d2daafa24108956575afab3968436851709f3b9482a5053180179cb9b65d"
+    }
+  ],
+  "persistent_reload": true,
+  "total_tests": 14,
+  "passed_tests": 14,
+  "tests": [
+    {
+      "test": "T01 PostgreSQL knowledge retrieval",
+      "passed": true
+    },
+    {
+      "test": "T02 Local BGE model loaded",
+      "passed": true
+    },
+    {
+      "test": "T03 Real embedding matrix",
+      "passed": true
+    },
+    {
+      "test": "T04 Finite nonzero embeddings",
+      "passed": true
+    },
+    {
+      "test": "T05 L2 normalization",
+      "passed": true
+    },
+    {
+      "test": "T06 Model and encoder fingerprints",
+      "passed": true
+    },
+    {
+      "test": "T07 Persistent embedding insertion",
+      "passed": true
+    },
+    {
+      "test": "T08 Exact float32 round-trip",
+      "passed": true
+    },
+    {
+      "test": "T09 Knowledge embedding linkage",
+      "passed": true
+    },
+    {
+      "test": "T10 Idempotent embedding insertion",
+      "passed": true
+    },
+    {
+      "test": "T11 Invalid knowledge foreign key rejected",
+      "passed": true
+    },
+    {
+      "test": "T12 Embedding hash tampering detected",
+      "passed": true
+    },
+    {
+      "test": "T13 Persistent reload without encoding",
+      "passed": true
+    },
+    {
+      "test": "T14 PostgreSQL cosine correctness",
+      "passed": true
+    }
+  ],
+  "status": "PASS"
+}

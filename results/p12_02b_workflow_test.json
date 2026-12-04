@@ -1,0 +1,107 @@
+{
+  "experiment": "P12-02B",
+  "status": "PASS",
+  "tests": [
+    {
+      "test": "T01 Wrong plan is pending, not verified",
+      "passed": true
+    },
+    {
+      "test": "T02 No decision means all E01 unknown",
+      "passed": true
+    },
+    {
+      "test": "T03 Reject plan leaves E01 unknown",
+      "passed": true
+    },
+    {
+      "test": "T04 Reject plan cannot change deterministic report",
+      "passed": true
+    },
+    {
+      "test": "T05 Reject audit retained",
+      "passed": true
+    },
+    {
+      "test": "T06 Ordinary approval cannot bypass disagreement",
+      "passed": true
+    },
+    {
+      "test": "T07 Explicit resolution restores rule fact",
+      "passed": true
+    },
+    {
+      "test": "T08 Confirmed negative fact creates defect",
+      "passed": true
+    },
+    {
+      "test": "T09 Missing extraction stays unknown",
+      "passed": true
+    },
+    {
+      "test": "T10 Missing E02/E03 prevents overall PASS",
+      "passed": true
+    },
+    {
+      "test": "T11 Report includes confirmed defect source",
+      "passed": true
+    },
+    {
+      "test": "T12 Wrong plan and wrong model IDs absent from report",
+      "passed": true
+    },
+    {
+      "test": "T13 Revoked approval invalidates report",
+      "passed": true
+    },
+    {
+      "test": "T14 Changed upload batch invalidates approval",
+      "passed": true
+    },
+    {
+      "test": "T15 Changed bytes block report",
+      "passed": true
+    },
+    {
+      "test": "T16 Tampered cached context rejected",
+      "passed": true
+    },
+    {
+      "test": "T17 Repeated evaluation equal",
+      "passed": true
+    },
+    {
+      "test": "T18 RAG packet does not carry decision or expected answer",
+      "passed": true
+    },
+    {
+      "test": "T19 RAG adapter reuses strict contract",
+      "passed": true
+    },
+    {
+      "test": "T20 RAG adapter rejects object absent from sources",
+      "passed": true
+    },
+    {
+      "test": "T21 RAG adapter preserves invalid raw output",
+      "passed": true
+    },
+    {
+      "test": "T22 RAG adapter rejects nonexistent references",
+      "passed": true
+    },
+    {
+      "test": "T23 App has no legacy materialization call",
+      "passed": true
+    },
+    {
+      "test": "T24 App calls gated assessment and report verification",
+      "passed": true
+    }
+  ],
+  "total_tests": 24,
+  "passed_tests": 24,
+  "model_inference": "INJECTED_ONLY",
+  "browser_tested": false,
+  "production_enabled": false
+}

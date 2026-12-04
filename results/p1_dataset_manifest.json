@@ -1,0 +1,678 @@
+[
+  {
+    "stage": "CPT",
+    "dataset": "RISys-Lab/RedSage-CFW",
+    "revision": "52b393cb49c59789c5cae272acc0dbc58c0831ff",
+    "license": "odc-by",
+    "gated": "auto",
+    "private": false,
+    "file_count": 127,
+    "total_size_mib": 33019.99,
+    "files": [
+      {
+        "name": ".gitattributes",
+        "size_bytes": 2461
+      },
+      {
+        "name": "README.md",
+        "size_bytes": 10579
+      },
+      {
+        "name": "chunk_1/train-00000-of-00026.parquet",
+        "size_bytes": 270116744
+      },
+      {
+        "name": "chunk_1/train-00001-of-00026.parquet",
+        "size_bytes": 281583984
+      },
+      {
+        "name": "chunk_1/train-00002-of-00026.parquet",
+        "size_bytes": 280079107
+      },
+      {
+        "name": "chunk_1/train-00003-of-00026.parquet",
+        "size_bytes": 277619724
+      },
+      {
+        "name": "chunk_1/train-00004-of-00026.parquet",
+        "size_bytes": 279809156
+      },
+      {
+        "name": "chunk_1/train-00005-of-00026.parquet",
+        "size_bytes": 282051856
+      },
+      {
+        "name": "chunk_1/train-00006-of-00026.parquet",
+        "size_bytes": 280129121
+      },
+      {
+        "name": "chunk_1/train-00007-of-00026.parquet",
+        "size_bytes": 281003295
+      },
+      {
+        "name": "chunk_1/train-00008-of-00026.parquet",
+        "size_bytes": 281988738
+      },
+      {
+        "name": "chunk_1/train-00009-of-00026.parquet",
+        "size_bytes": 279614384
+      },
+      {
+        "name": "chunk_1/train-00010-of-00026.parquet",
+        "size_bytes": 279908339
+      },
+      {
+        "name": "chunk_1/train-00011-of-00026.parquet",
+        "size_bytes": 280900486
+      },
+      {
+        "name": "chunk_1/train-00012-of-00026.parquet",
+        "size_bytes": 279934586
+      },
+      {
+        "name": "chunk_1/train-00013-of-00026.parquet",
+        "size_bytes": 280705351
+      },
+      {
+        "name": "chunk_1/train-00014-of-00026.parquet",
+        "size_bytes": 273054958
+      },
+      {
+        "name": "chunk_1/train-00015-of-00026.parquet",
+        "size_bytes": 275772635
+      },
+      {
+        "name": "chunk_1/train-00016-of-00026.parquet",
+        "size_bytes": 277499028
+      },
+      {
+        "name": "chunk_1/train-00017-of-00026.parquet",
+        "size_bytes": 275720433
+      },
+      {
+        "name": "chunk_1/train-00018-of-00026.parquet",
+        "size_bytes": 279453795
+      },
+      {
+        "name": "chunk_1/train-00019-of-00026.parquet",
+        "size_bytes": 275421563
+      },
+      {
+        "name": "chunk_1/train-00020-of-00026.parquet",
+        "size_bytes": 275026847
+      },
+      {
+        "name": "chunk_1/train-00021-of-00026.parquet",
+        "size_bytes": 277211425
+      },
+      {
+        "name": "chunk_1/train-00022-of-00026.parquet",
+        "size_bytes": 276276360
+      },
+      {
+        "name": "chunk_1/train-00023-of-00026.parquet",
+        "size_bytes": 274412704
+      },
+      {
+        "name": "chunk_1/train-00024-of-00026.parquet",
+        "size_bytes": 276065481
+      },
+      {
+        "name": "chunk_1/train-00025-of-00026.parquet",
+        "size_bytes": 274121399
+      },
+      {
+        "name": "chunk_2/train-00000-of-00025.parquet",
+        "size_bytes": 275415688
+      },
+      {
+        "name": "chunk_2/train-00001-of-00025.parquet",
+        "size_bytes": 275265251
+      },
+      {
+        "name": "chunk_2/train-00002-of-00025.parquet",
+        "size_bytes": 274573717
+      },
+      {
+        "name": "chunk_2/train-00003-of-00025.parquet",
+        "size_bytes": 275719288
+      },
+      {
+        "name": "chunk_2/train-00004-of-00025.parquet",
+        "size_bytes": 278809021
+      },
+      {
+        "name": "chunk_2/train-00005-of-00025.parquet",
+        "size_bytes": 277976033
+      },
+      {
+        "name": "chunk_2/train-00006-of-00025.parquet",
+        "size_bytes": 279331124
+      },
+      {
+        "name": "chunk_2/train-00007-of-00025.parquet",
+        "size_bytes": 277847216
+      },
+      {
+        "name": "chunk_2/train-00008-of-00025.parquet",
+        "size_bytes": 277908520
+      },
+      {
+        "name": "chunk_2/train-00009-of-00025.parquet",
+        "size_bytes": 275364886
+      },
+      {
+        "name": "chunk_2/train-00010-of-00025.parquet",
+        "size_bytes": 281627021
+      },
+      {
+        "name": "chunk_2/train-00011-of-00025.parquet",
+        "size_bytes": 281964099
+      },
+      {
+        "name": "chunk_2/train-00012-of-00025.parquet",
+        "size_bytes": 279808779
+      },
+      {
+        "name": "chunk_2/train-00013-of-00025.parquet",
+        "size_bytes": 280260568
+      },
+      {
+        "name": "chunk_2/train-00014-of-00025.parquet",
+        "size_bytes": 276826146
+      },
+      {
+        "name": "chunk_2/train-00015-of-00025.parquet",
+        "size_bytes": 278064926
+      },
+      {
+        "name": "chunk_2/train-00016-of-00025.parquet",
+        "size_bytes": 275525241
+      },
+      {
+        "name": "chunk_2/train-00017-of-00025.parquet",
+        "size_bytes": 279340189
+      },
+      {
+        "name": "chunk_2/train-00018-of-00025.parquet",
+        "size_bytes": 276521243
+      },
+      {
+        "name": "chunk_2/train-00019-of-00025.parquet",
+        "size_bytes": 277673678
+      },
+      {
+        "name": "chunk_2/train-00020-of-00025.parquet",
+        "size_bytes": 279054793
+      },
+      {
+        "name": "chunk_2/train-00021-of-00025.parquet",
+        "size_bytes": 278989629
+      },
+      {
+        "name": "chunk_2/train-00022-of-00025.parquet",
+        "size_bytes": 279267474
+      },
+      {
+        "name": "chunk_2/train-00023-of-00025.parquet",
+        "size_bytes": 277025458
+      },
+      {
+        "name": "chunk_2/train-00024-of-00025.parquet",
+        "size_bytes": 276779361
+      },
+      {
+        "name": "chunk_3/train-00000-of-00025.parquet",
+        "size_bytes": 271614575
+      },
+      {
+        "name": "chunk_3/train-00001-of-00025.parquet",
+        "size_bytes": 266636996
+      },
+      {
+        "name": "chunk_3/train-00002-of-00025.parquet",
+        "size_bytes": 272753582
+      },
+      {
+        "name": "chunk_3/train-00003-of-00025.parquet",
+        "size_bytes": 272556429
+      },
+      {
+        "name": "chunk_3/train-00004-of-00025.parquet",
+        "size_bytes": 270579639
+      },
+      {
+        "name": "chunk_3/train-00005-of-00025.parquet",
+        "size_bytes": 269942966
+      },
+      {
+        "name": "chunk_3/train-00006-of-00025.parquet",
+        "size_bytes": 271305465
+      },
+      {
+        "name": "chunk_3/train-00007-of-00025.parquet",
+        "size_bytes": 274297300
+      },
+      {
+        "name": "chunk_3/train-00008-of-00025.parquet",
+        "size_bytes": 270967553
+      },
+      {
+        "name": "chunk_3/train-00009-of-00025.parquet",
+        "size_bytes": 271580540
+      },
+      {
+        "name": "chunk_3/train-00010-of-00025.parquet",
+        "size_bytes": 272679302
+      },
+      {
+        "name": "chunk_3/train-00011-of-00025.parquet",
+        "size_bytes": 270991684
+      },
+      {
+        "name": "chunk_3/train-00012-of-00025.parquet",
+        "size_bytes": 271597917
+      },
+      {
+        "name": "chunk_3/train-00013-of-00025.parquet",
+        "size_bytes": 275022154
+      },
+      {
+        "name": "chunk_3/train-00014-of-00025.parquet",
+        "size_bytes": 277323782
+      },
+      {
+        "name": "chunk_3/train-00015-of-00025.parquet",
+        "size_bytes": 272054050
+      },
+      {
+        "name": "chunk_3/train-00016-of-00025.parquet",
+        "size_bytes": 275283950
+      },
+      {
+        "name": "chunk_3/train-00017-of-00025.parquet",
+        "size_bytes": 275316403
+      },
+      {
+        "name": "chunk_3/train-00018-of-00025.parquet",
+        "size_bytes": 272187396
+      },
+      {
+        "name": "chunk_3/train-00019-of-00025.parquet",
+        "size_bytes": 280029697
+      },
+      {
+        "name": "chunk_3/train-00020-of-00025.parquet",
+        "size_bytes": 274528084
+      },
+      {
+        "name": "chunk_3/train-00021-of-00025.parquet",
+        "size_bytes": 279202063
+      },
+      {
+        "name": "chunk_3/train-00022-of-00025.parquet",
+        "size_bytes": 277317053
+      },
+      {
+        "name": "chunk_3/train-00023-of-00025.parquet",
+        "size_bytes": 279367617
+      },
+      {
+        "name": "chunk_3/train-00024-of-00025.parquet",
+        "size_bytes": 273228797
+      },
+      {
+        "name": "chunk_4/train-00000-of-00025.parquet",
+        "size_bytes": 277783874
+      },
+      {
+        "name": "chunk_4/train-00001-of-00025.parquet",
+        "size_bytes": 278232368
+      },
+      {
+        "name": "chunk_4/train-00002-of-00025.parquet",
+        "size_bytes": 273300355
+      },
+      {
+        "name": "chunk_4/train-00003-of-00025.parquet",
+        "size_bytes": 271723458
+      },
+      {
+        "name": "chunk_4/train-00004-of-00025.parquet",
+        "size_bytes": 276653119
+      },
+      {
+        "name": "chunk_4/train-00005-of-00025.parquet",
+        "size_bytes": 276490970
+      },
+      {
+        "name": "chunk_4/train-00006-of-00025.parquet",
+        "size_bytes": 275082754
+      },
+      {
+        "name": "chunk_4/train-00007-of-00025.parquet",
+        "size_bytes": 277435978
+      },
+      {
+        "name": "chunk_4/train-00008-of-00025.parquet",
+        "size_bytes": 276146617
+      },
+      {
+        "name": "chunk_4/train-00009-of-00025.parquet",
+        "size_bytes": 272737054
+      },
+      {
+        "name": "chunk_4/train-00010-of-00025.parquet",
+        "size_bytes": 274659984
+      },
+      {
+        "name": "chunk_4/train-00011-of-00025.parquet",
+        "size_bytes": 272852028
+      },
+      {
+        "name": "chunk_4/train-00012-of-00025.parquet",
+        "size_bytes": 275192395
+      },
+      {
+        "name": "chunk_4/train-00013-of-00025.parquet",
+        "size_bytes": 277419305
+      },
+      {
+        "name": "chunk_4/train-00014-of-00025.parquet",
+        "size_bytes": 278374533
+      },
+      {
+        "name": "chunk_4/train-00015-of-00025.parquet",
+        "size_bytes": 273975210
+      },
+      {
+        "name": "chunk_4/train-00016-of-00025.parquet",
+        "size_bytes": 274810522
+      },
+      {
+        "name": "chunk_4/train-00017-of-00025.parquet",
+        "size_bytes": 282314768
+      },
+      {
+        "name": "chunk_4/train-00018-of-00025.parquet",
+        "size_bytes": 273270339
+      },
+      {
+        "name": "chunk_4/train-00019-of-00025.parquet",
+        "size_bytes": 275607234
+      },
+      {
+        "name": "chunk_4/train-00020-of-00025.parquet",
+        "size_bytes": 277069767
+      },
+      {
+        "name": "chunk_4/train-00021-of-00025.parquet",
+        "size_bytes": 275268592
+      },
+      {
+        "name": "chunk_4/train-00022-of-00025.parquet",
+        "size_bytes": 274775084
+      },
+      {
+        "name": "chunk_4/train-00023-of-00025.parquet",
+        "size_bytes": 268985091
+      },
+      {
+        "name": "chunk_4/train-00024-of-00025.parquet",
+        "size_bytes": 268578654
+      },
+      {
+        "name": "chunk_5/train-00000-of-00024.parquet",
+        "size_bytes": 274614540
+      },
+      {
+        "name": "chunk_5/train-00001-of-00024.parquet",
+        "size_bytes": 275082727
+      },
+      {
+        "name": "chunk_5/train-00002-of-00024.parquet",
+        "size_bytes": 276335196
+      },
+      {
+        "name": "chunk_5/train-00003-of-00024.parquet",
+        "size_bytes": 277587311
+      },
+      {
+        "name": "chunk_5/train-00004-of-00024.parquet",
+        "size_bytes": 275471895
+      },
+      {
+        "name": "chunk_5/train-00005-of-00024.parquet",
+        "size_bytes": 283586926
+      },
+      {
+        "name": "chunk_5/train-00006-of-00024.parquet",
+        "size_bytes": 282324743
+      },
+      {
+        "name": "chunk_5/train-00007-of-00024.parquet",
+        "size_bytes": 275413790
+      },
+      {
+        "name": "chunk_5/train-00008-of-00024.parquet",
+        "size_bytes": 282680778
+      },
+      {
+        "name": "chunk_5/train-00009-of-00024.parquet",
+        "size_bytes": 273486729
+      },
+      {
+        "name": "chunk_5/train-00010-of-00024.parquet",
+        "size_bytes": 279379201
+      },
+      {
+        "name": "chunk_5/train-00011-of-00024.parquet",
+        "size_bytes": 281296094
+      },
+      {
+        "name": "chunk_5/train-00012-of-00024.parquet",
+        "size_bytes": 281502199
+      },
+      {
+        "name": "chunk_5/train-00013-of-00024.parquet",
+        "size_bytes": 276706711
+      },
+      {
+        "name": "chunk_5/train-00014-of-00024.parquet",
+        "size_bytes": 280868320
+      },
+      {
+        "name": "chunk_5/train-00015-of-00024.parquet",
+        "size_bytes": 282517483
+      },
+      {
+        "name": "chunk_5/train-00016-of-00024.parquet",
+        "size_bytes": 283672580
+      },
+      {
+        "name": "chunk_5/train-00017-of-00024.parquet",
+        "size_bytes": 284206419
+      },
+      {
+        "name": "chunk_5/train-00018-of-00024.parquet",
+        "size_bytes": 282039313
+      },
+      {
+        "name": "chunk_5/train-00019-of-00024.parquet",
+        "size_bytes": 286376144
+      },
+      {
+        "name": "chunk_5/train-00020-of-00024.parquet",
+        "size_bytes": 285302851
+      },
+      {
+        "name": "chunk_5/train-00021-of-00024.parquet",
+        "size_bytes": 284042716
+      },
+      {
+        "name": "chunk_5/train-00022-of-00024.parquet",
+        "size_bytes": 284112034
+      },
+      {
+        "name": "chunk_5/train-00023-of-00024.parquet",
+        "size_bytes": 285818717
+      }
+    ],
+    "status": "METADATA_OK"
+  },
+  {
+    "stage": "SFT",
+    "dataset": "RISys-Lab/RedSage-Conv",
+    "revision": "83f21ef262314d49a2fa5df562ce80c20bb2eb09",
+    "license": null,
+    "gated": "auto",
+    "private": false,
+    "file_count": 13,
+    "total_size_mib": 952.42,
+    "files": [
+      {
+        "name": ".gitattributes",
+        "size_bytes": 2504
+      },
+      {
+        "name": "README.md",
+        "size_bytes": 10781
+      },
+      {
+        "name": "cybersecurity_knowledge_frameworks/train-00000-of-00002.parquet",
+        "size_bytes": 76321982
+      },
+      {
+        "name": "cybersecurity_knowledge_frameworks/train-00001-of-00002.parquet",
+        "size_bytes": 63217464
+      },
+      {
+        "name": "cybersecurity_knowledge_generals/train-00000-of-00002.parquet",
+        "size_bytes": 115990367
+      },
+      {
+        "name": "cybersecurity_knowledge_generals/train-00001-of-00002.parquet",
+        "size_bytes": 114509602
+      },
+      {
+        "name": "cybersecurity_skills/train-00000-of-00002.parquet",
+        "size_bytes": 142670282
+      },
+      {
+        "name": "cybersecurity_skills/train-00001-of-00002.parquet",
+        "size_bytes": 66322388
+      },
+      {
+        "name": "cybersecurity_tools_cli/train-00000-of-00004.parquet",
+        "size_bytes": 85389732
+      },
+      {
+        "name": "cybersecurity_tools_cli/train-00001-of-00004.parquet",
+        "size_bytes": 85291565
+      },
+      {
+        "name": "cybersecurity_tools_cli/train-00002-of-00004.parquet",
+        "size_bytes": 96113323
+      },
+      {
+        "name": "cybersecurity_tools_cli/train-00003-of-00004.parquet",
+        "size_bytes": 110622245
+      },
+      {
+        "name": "cybersecurity_tools_kali/train-00000-of-00001.parquet",
+        "size_bytes": 42217330
+      }
+    ],
+    "status": "METADATA_OK"
+  },
+  {
+    "stage": "DPO",
+    "dataset": "allenai/llama-3.1-tulu-3-8b-preference-mixture",
+    "revision": "78a6f00785946cd24276c5dd075f83a143a3b1e6",
+    "license": "odc-by",
+    "gated": false,
+    "private": false,
+    "file_count": 11,
+    "total_size_mib": 897.37,
+    "files": [
+      {
+        "name": ".gitattributes",
+        "size_bytes": 2461
+      },
+      {
+        "name": "README.md",
+        "size_bytes": 8113
+      },
+      {
+        "name": "ai2_impact_lr_license.md",
+        "size_bytes": 15403
+      },
+      {
+        "name": "data/train-00000-of-00004.parquet",
+        "size_bytes": 245603294
+      },
+      {
+        "name": "data/train-00001-of-00004.parquet",
+        "size_bytes": 265437681
+      },
+      {
+        "name": "data/train-00002-of-00004.parquet",
+        "size_bytes": 226144919
+      },
+      {
+        "name": "data/train-00003-of-00004.parquet",
+        "size_bytes": 203723065
+      },
+      {
+        "name": "llama2_license.txt",
+        "size_bytes": 7019
+      },
+      {
+        "name": "llama_3_1_license.txt",
+        "size_bytes": 7627
+      },
+      {
+        "name": "llama_3_license.txt",
+        "size_bytes": 7801
+      },
+      {
+        "name": "qwen_license.txt",
+        "size_bytes": 6962
+      }
+    ],
+    "status": "METADATA_OK"
+  },
+  {
+    "stage": "Eval",
+    "dataset": "cseval/cs-eval",
+    "revision": "717eb416f7a8e132379bdb4bd52ad0107e76ef92",
+    "license": "cc-by-nc-sa-4.0",
+    "gated": false,
+    "private": false,
+    "file_count": 5,
+    "total_size_mib": 3.86,
+    "files": [
+      {
+        "name": ".gitattributes",
+        "size_bytes": 2307
+      },
+      {
+        "name": "README.md",
+        "size_bytes": 1285
+      },
+      {
+        "name": "cs-eval-questions.json",
+        "size_bytes": 1798638
+      },
+      {
+        "name": "cs-eval-questions.jsonl",
+        "size_bytes": 1794266
+      },
+      {
+        "name": "cs-eval-questions.zip",
+        "size_bytes": 449246
+      }
+    ],
+    "status": "METADATA_OK"
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "experiment": "P8-02",
+  "database_backend": "SQLite",
+  "database_path": "knowledge_base/mipe_knowledge.db",
+  "database_mode": "synthetic_demo_only",
+  "knowledge_count": 1,
+  "knowledge_id": "MIPE-DEMO-001",
+  "version": "0.1.0",
+  "content_sha256": "0732a2e713076698ab6746c78e2ddd4f20839916b738c038f6392b4e3ea07507",
+  "tests": [
+    {
+      "test": "Knowledge ingestion",
+      "passed": true
+    },
+    {
+      "test": "Duplicate ingestion",
+      "passed": true
+    },
+    {
+      "test": "Lossless knowledge retrieval",
+      "passed": true
+    },
+    {
+      "test": "Domain query",
+      "passed": true
+    },
+    {
+      "test": "Object type query",
+      "passed": true
+    },
+    {
+      "test": "Database persistence",
+      "passed": true
+    },
+    {
+      "test": "Version conflict rejection",
+      "passed": true
+    },
+    {
+      "test": "Original knowledge preserved",
+      "passed": true
+    },
+    {
+      "test": "New version insertion",
+      "passed": true
+    },
+    {
+      "test": "Historical version preserved",
+      "passed": true
+    },
+    {
+      "test": "Invalid schema rejection",
+      "passed": true
+    },
+    {
+      "test": "Production isolation",
+      "passed": true
+    },
+    {
+      "test": "Content tampering detection",
+      "passed": true
+    }
+  ],
+  "total_tests": 13,
+  "passed_tests": 13,
+  "status": "PASS"
+}

@@ -1,0 +1,106 @@
+{
+  "checks": [
+    {
+      "test": "T1-overview",
+      "passed": true,
+      "observed": "知识单元6，PostgreSQL页面正常加载"
+    },
+    {
+      "test": "T1",
+      "passed": true,
+      "observed": "6知识单元；检索首位MIPE-DEMO-001；真实M3回答且标记语义正确性尚未审核"
+    },
+    {
+      "test": "T2",
+      "passed": true,
+      "observed": "8份文件解析成功，24原始候选，12项非E01观察单独隔离；4普通审核组；0已核验事实；已检查原文、单元格/页码/OCR位置及文件指纹"
+    },
+    {
+      "test": "T3",
+      "passed": true,
+      "observed": "真实M3+RAG将N07计划抽取True，人工REJECT保留原因；0已核验事实；DB-01存储加密UNKNOWN；0缺陷；报告未认定已启用或未启用"
+    },
+    {
+      "test": "T4",
+      "passed": true,
+      "observed": "N10两相反候选及来源完整保留，规则冲突1组；动作仅待核查/拒绝/解决分歧，无普通确认；未解决、0核验事实"
+    },
+    {
+      "test": "T5",
+      "passed": true,
+      "observed": "4条E01审批，整体UNKNOWN，0符合/1不符合/3证据不足/0NA；DB-04缺陷及A5/B5溯源保留，4对象待核查；辅助M3草稿契约失败仍不影响确定性报告"
+    },
+    {
+      "test": "T6",
+      "passed": true,
+      "observed": "DB-04改为REJECT后核验事实降至3；旧报告及模型草稿下载被阻止；重新确认完整适用范围后0缺陷、4UNKNOWN，DB-04 E01未知而非相反状态"
+    }
+  ],
+  "downloads": [
+    {
+      "test": "T2",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T2_MIPE_review_audit.json",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_review_audit.json"
+    },
+    {
+      "test": "T3_before",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T3_before_MIPE_review_audit.json",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_review_audit (1).json"
+    },
+    {
+      "test": "T3_rejected",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T3_rejected_MIPE_review_audit.json",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_review_audit (2).json"
+    },
+    {
+      "test": "T3",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T3_MIPE_demo_assessment.md",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_demo_assessment (2).md"
+    },
+    {
+      "test": "T3",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T3_MIPE_demo_assessment.json",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_demo_assessment (2).json"
+    },
+    {
+      "test": "T4",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T4_MIPE_review_audit.json",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_review_audit (3).json"
+    },
+    {
+      "test": "T5_approved",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T5_approved_MIPE_review_audit.json",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_review_audit (4).json"
+    },
+    {
+      "test": "T5",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T5_MIPE_demo_assessment.md",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_demo_assessment (3).md"
+    },
+    {
+      "test": "T5",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T5_MIPE_demo_assessment.json",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_demo_assessment (3).json"
+    },
+    {
+      "test": "T5",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T5_MIPE_model_draft.json",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_model_draft (2).json"
+    },
+    {
+      "test": "T6_revoked",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T6_revoked_MIPE_review_audit.json",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_review_audit (5).json"
+    },
+    {
+      "test": "T6",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T6_MIPE_demo_assessment.md",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_demo_assessment (4).md"
+    },
+    {
+      "test": "T6",
+      "path": "D:/MIPE-PoC/results/p12_03_ui_acceptance/run_20261203/T6_MIPE_demo_assessment.json",
+      "download": "C:\\Users\\liguiping\\Downloads\\MIPE_demo_assessment (4).json"
+    }
+  ]
+}

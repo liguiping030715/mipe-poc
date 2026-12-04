@@ -1,0 +1,88 @@
+{
+  "mode": "synthetic_demo_only",
+  "question": "当前项目的数据库重要数据存储保密性核查结果是什么？请说明已发现的问题及需要补充的证据。",
+  "project_id": "PROJECT-DEMO-001",
+  "knowledge_id": "MIPE-DEMO-001",
+  "knowledge_version": "0.1.0",
+  "assessment_item": {
+    "domain": "应用和数据安全",
+    "name": "重要数据存储保密性核查",
+    "object_type": "database"
+  },
+  "normative_basis": [
+    {
+      "clause": null,
+      "source": "PoC模拟规则，非正式标准条款",
+      "verified": false
+    }
+  ],
+  "severity": {
+    "basis": null,
+    "level": null,
+    "verified": false
+  },
+  "remediation": [
+    "核查需要实施密码保护的数据范围。",
+    "检查实际密码算法及使用方式。",
+    "针对已确认的密钥管理问题制定整改措施。",
+    "补充缺失证据并重新核查。"
+  ],
+  "status": "UNKNOWN",
+  "status_name": "证据不足",
+  "counts": {
+    "PASS": 0,
+    "FAIL": 1,
+    "UNKNOWN": 3,
+    "NA": 0
+  },
+  "defects": [
+    {
+      "ref": "D1",
+      "object_id": "DB-04",
+      "field": "encryption_enabled",
+      "field_name": "存储加密配置",
+      "expected": true,
+      "actual": false,
+      "sources": [
+        {
+          "evidence_id": "EV-093f89ad9294e07f399e0fd1958d8ad34baa5a783b6d9ae5250278af23f05ee2",
+          "source_ref": "DOC-003/3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8/Sheet:Database!A5;Sheet:Database!B5"
+        }
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "ref": "P1",
+      "object_id": "DB-01",
+      "missing": [
+        "算法及使用方式",
+        "密钥管理"
+      ]
+    },
+    {
+      "ref": "P2",
+      "object_id": "DB-02",
+      "missing": [
+        "算法及使用方式",
+        "密钥管理"
+      ]
+    },
+    {
+      "ref": "P3",
+      "object_id": "DB-03",
+      "missing": [
+        "算法及使用方式",
+        "密钥管理"
+      ]
+    },
+    {
+      "ref": "P4",
+      "object_id": "DB-04",
+      "missing": [
+        "算法及使用方式",
+        "密钥管理"
+      ]
+    }
+  ]
+}

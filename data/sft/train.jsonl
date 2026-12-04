@@ -1,0 +1,14 @@
+{
+  "id": "sft_0001",
+  "messages": [
+    {
+      "role": "user",
+      "content": "SM4属于什么类型的密码算法？"
+    },
+    {
+      "role": "assistant",
+      "content": "SM4属于分组密码算法。"
+    }
+  ],
+  "source_id": "knowledge_001"
+}

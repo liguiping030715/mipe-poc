@@ -1,0 +1,127 @@
+Browser tab: 1, Title: "MIPE 商用密码辅助评估", URL: "http://localhost:8501/".
+0 AXWebArea MIPE 商用密码辅助评估, URL: localhost:8501/
+	1 container
+		2 container
+			3 link Description: Skip to main content, Value: localhost:8501/#stMain
+			4 container Description: Sidebar, ID: stSidebar
+				5 container
+					6 heading MIPE, Value: 1
+						7 text MIPE
+					8 text 商用密码应用安全性辅助评估
+					9 text 模拟项目 · 本地单用户PoC
+					10 Description: 业务功能, ID: react-aria2634024872-:r5:
+						11 container
+							12 radio button (settable, integer) Description: 项目概览, Value: 0
+							13 text 项目概览
+						14 container
+							15 radio button (settable, integer) Description: 密评知识问答, Value: 0
+							16 text 密评知识问答
+						17 container
+							18 radio button (settable, integer) Description: 证据辅助核查, Value: 1
+							19 text 证据辅助核查
+						20 container
+							21 radio button (settable, integer) Description: 缺陷辅助判定, Value: 0
+							22 text 缺陷辅助判定
+						23 container
+							24 radio button (settable, integer) Description: 报告辅助生成, Value: 0
+							25 text 报告辅助生成
+					26 text 项目编号
+					27 text PROJECT-DEMO-001
+					28 text 模型：Qwen3-0.6B M3
+					29 text 知识库：PostgreSQL 18.6
+					30 text 向量检索：pgvector 0.8.1
+					31 text 混合检索：BM25 + BGE + RRF
+					32 button 清空当前证据
+						33 text 清空当前证据
+			34 container
+				35 button Deploy
+				36 pop up button (collapsed) Description: Main menu, Secondary Actions: Expand
+			37 container stMain
+				38 heading 商用密码应用安全性辅助评估系统, Value: 1, ID: 3a72edd7
+					39 text 商用密码应用安全性辅助评估系统
+					40 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#3a72edd7
+				41 text 本系统仅用于模拟工程验证。知识、规则及审核记录不构成正式密评依据。请勿上传未经授权的实际项目材料。
+				42 heading 上传测评证据, Value: 3, ID: 285a7917
+					43 text 上传测评证据
+					44 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#285a7917
+				45 container
+					46 Description: 本次抽取方式, ID: react-aria2634024872-:r15:
+						47 container
+							48 radio button (settable, integer) Description: 仅规则（默认）, Value: 0
+							49 text 仅规则（默认）
+						50 container
+							51 radio button (settable, integer) Description: 规则 + M3, Value: 0
+							52 text 规则 + M3
+						53 container
+							54 radio button (settable, integer) Description: 规则 + M3 + RAG, Value: 1
+							55 text 规则 + M3 + RAG
+				56 container
+					57 container 选择模拟证据文件
+						58 button (opacity: 0) file upload
+						59 button Upload
+							60 text Upload
+						61 text 20MB per file
+						62 text  • PDF, DOCX, XLSX, PNG, JPG, PCAP, PCAPNG
+				63 text 点击解析将替换当前证据并使旧审批、判定及报告失效。模型抽取仅支持Word。切换抽取方式本身不会改变已加载批次。
+				64 button 解析上传文件
+					65 text 解析上传文件
+				66 text 当前批次：3 | 抽取方式：M3+RAG | 快照：bf6d4619df3547f4a802c45d27837222bfc85da2b9839ae75527fa86225640b8
+				67 container
+					68 text 证据文件
+					69 text 1
+				70 container
+					71 text 原始候选
+					72 text 1
+				73 container
+					74 text 已审批事实
+					75 text 0
+				76 heading 原始证据, Value: 3, ID: 49ec38c
+					77 text 原始证据
+					78 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#49ec38c
+				79 container
+					80 container (opacity: 0)
+						81 button (opacity: 0) Show/hide columns
+						82 button (opacity: 0) Download as CSV
+						83 button (opacity: 0) Search
+						84 button (opacity: 0) Fullscreen
+					85 container
+						86 image
+							87 table
+								88 row 文件编号 文件名称 内容块 解析状态
+									89 cell (selectable) 文件编号
+									90 cell (selectable) 文件名称
+									91 cell (selectable) 内容块
+									92 cell (selectable) 解析状态
+								93 row (selectable) UPLOAD-001 N07.docx 1 PARSED
+									94 cell (selectable) Value: UPLOAD-001, ID: glide-cell-0-0
+									95 cell (selectable) Value: N07.docx, ID: glide-cell-1-0
+									96 cell (selectable) Value: 1, ID: glide-cell-2-0
+									97 cell (selectable) Value: PARSED, ID: glide-cell-3-0
+						98 image
+				99 container
+					100 combo box (collapsed, settable) Description: 查看证据解析详情, Value: UPLOAD-001, ID: react-aria2634024872-:rbt:, Secondary Actions: Expand
+					101 pop up button (collapsed) Description: Open, ID: react-aria2634024872-:rbp:, Secondary Actions: Expand
+				102 button (collapsed) 解析内容及文件指纹, Secondary Actions: Expand
+					103 text 解析内容及文件指纹
+				104 button 下载当前原始证据
+					105 text 下载当前原始证据
+				106 button (collapsed) 抽取诊断及模型原始输出, Secondary Actions: Expand
+					107 text 抽取诊断及模型原始输出
+				108 button (collapsed) 非E01观察（禁止审批为存储加密事实）, Secondary Actions: Expand
+					109 text 非E01观察（禁止审批为存储加密事实）
+				110 heading 分级人工审核, Value: 3, ID: 335d6d5a
+					111 text 分级人工审核
+					112 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#335d6d5a
+				113 text 格式校验通过不代表事实真实。请核对实际状态、时间、对象和保护范围；模型与规则分歧不得直接通过。
+				114 text 普通审核（0组）
+				115 text 重点复核（模型独有）（1组）
+				213 button (collapsed) DB-01 | encryption_enabled | 拒绝, Secondary Actions: Expand
+					214 text DB-01 | encryption_enabled | 拒绝
+				207 text 规则候选冲突（0组）
+				208 text 模型分歧（0组）
+				209 button (collapsed) 当前已审批事实及审核记录, Secondary Actions: Expand
+					210 text 当前已审批事实及审核记录
+				211 button 下载当前批次审核及错误记录
+					212 text 下载当前批次审核及错误记录
+
+The focused UI element is 0 AXWebArea MIPE 商用密码辅助评估, URL: localhost:8501/

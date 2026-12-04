@@ -1,0 +1,462 @@
+[
+  {
+    "source_repo": "real-jiakai/chinese-squadv2",
+    "source_revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+    "source_license": "CC-BY-SA-4.0",
+    "source_split": "validation",
+    "source_id": "5725f8f5ec44d21400f3d7b1",
+    "context_sha256": "527b49f33dd2250d8214be4095cbcb6bd8dee51d1e1147c9392da2d1b11b8661",
+    "title": "弗雷斯诺，加利福尼亚",
+    "title_en": "Fresno,_California",
+    "context": "有158,349户家庭，其中68,511（43.3％）户有18岁以下的儿童居住在其中，69,284（43.8％）是同居的异性已婚夫妇，30,547（19.3％）户有女性户主而无丈夫在场，11,698（7.4％）户有男性户主而无妻子在场。有12,843（8.1％）未婚异性伴侣，以及1,388（0.9％）同性已婚夫妇或伴侣。35,064户家庭（22.1％）由个人组成，12,344（7.8％）户有65岁或以上独居者。平均家庭大小是3.07。有111,529户家庭（占所有家庭的70.4％）；平均家庭大小是3.62。",
+    "question": "有多少家庭有18岁以下的孩子居住在其中？",
+    "answers": {
+      "text": [
+        "68,511"
+      ],
+      "answer_start": [
+        14
+      ]
+    },
+    "is_impossible": false,
+    "label": "ANSWERABLE",
+    "translation_source": "chinesesquad-revised",
+    "training_enabled": false,
+    "semantic_review_status": "PENDING"
+  },
+  {
+    "source_repo": "real-jiakai/chinese-squadv2",
+    "source_revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+    "source_license": "CC-BY-SA-4.0",
+    "source_split": "validation",
+    "source_id": "572f76d1b2c2fd1400568154",
+    "context_sha256": "831c7e36d20ef4d3b5beed497f3cbd182c46656168d39de8698023aa60fcfa20",
+    "title": "莱茵河",
+    "title_en": "Rhine",
+    "context": "从这里开始，情况变得更加复杂，因为荷兰语的名字Rijn不再与主要水流重合。莱茵河三分之二的水流量流向更远的西部，经过瓦尔河，然后，经过默韦德和Nieuwe Merwede（De Biesbosch），与默兹河汇合，通过Hollands Diep和Haringvliet河口，流入北海。Beneden Merwede在Hardinxveld-Giessendam附近分支，继续作为Noord，连接Kinderdijk村附近的Lek，形成Nieuwe Maas；然后流过鹿特丹，继续经过Het Scheur和Nieuwe Waterweg，到达北海。欧德玛斯在多德雷赫特附近分支，更远的地方，重新加入了尼乌玛斯，形成了赫特舍尔。",
+    "question": "莱茵河流经梅尔韦德后与什么汇合？",
+    "answers": {
+      "text": [
+        "默兹"
+      ],
+      "answer_start": [
+        101
+      ]
+    },
+    "is_impossible": false,
+    "label": "ANSWERABLE",
+    "translation_source": "chinesesquad-revised",
+    "training_enabled": false,
+    "semantic_review_status": "PENDING"
+  },
+  {
+    "source_repo": "real-jiakai/chinese-squadv2",
+    "source_revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+    "source_license": "CC-BY-SA-4.0",
+    "source_split": "validation",
+    "source_id": "5a820ebf31013a001a33516c",
+    "context_sha256": "0595894c3b6277fea2a5738113e4b656ba163a5cca789315b30109f6c8cf908a",
+    "title": "哈佛大学",
+    "title_en": "Harvard_University",
+    "context": "哈佛商学院和大学的许多体育设施，包括哈佛体育场，都位于奥尔斯顿的358英亩（145公顷）的校园内，对面是剑桥校园。约翰·W·怀克斯桥是跨越两个校园的查尔斯河上的人行天桥。哈佛医学院，哈佛牙科医学院和哈佛大学公共卫生学院位于朗伍德医学与学术区21英亩（8.5公顷）的校园内，位于波士顿市区西南约3.3英里（5.3公里）和剑桥校园以南3.3英里（5.3公里）处",
+    "question": "查尔斯河穿过多大区域？",
+    "answers": {
+      "text": [],
+      "answer_start": []
+    },
+    "is_impossible": true,
+    "label": "UNANSWERABLE",
+    "translation_source": "chinesesquad-revised",
+    "training_enabled": false,
+    "semantic_review_status": "PENDING"
+  },
+  {
+    "source_repo": "real-jiakai/chinese-squadv2",
+    "source_revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+    "source_license": "CC-BY-SA-4.0",
+    "source_split": "validation",
+    "source_id": "5ad4a682ba00c4001a268ecc",
+    "context_sha256": "b918339b63518c18b0e8bf228fe8896e6230709f8f13d8cad34f50eb6c40f896",
+    "title": "免疫系统",
+    "title_en": "Immune_system",
+    "context": "先天免疫和适应性免疫都取决于免疫系统区分自身和非自身分子的能力。在免疫学中，自身分子是有机体的组成部分，免疫系统可以将其与外来物质区分开来。相反，非自身分子是被认为是外来分子的那些。一类非自身分子称为抗原（抗体生成器的缩写），被定义为与特定的免疫受体结合并引发免疫反应的物质。",
+    "question": "什么是免疫系统不能区别于外来物质的？",
+    "answers": {
+      "text": [],
+      "answer_start": []
+    },
+    "is_impossible": true,
+    "label": "UNANSWERABLE",
+    "translation_source": "chinesesquad-revised",
+    "training_enabled": false,
+    "semantic_review_status": "PENDING"
+  },
+  {
+    "source_repo": "real-jiakai/chinese-squadv2",
+    "source_revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+    "source_license": "CC-BY-SA-4.0",
+    "source_split": "validation",
+    "source_id": "5ad3c1ad604f3c001a3fef8f",
+    "context_sha256": "6bcc5749d1b85b53ecdcc731acce2471f1fa3dd98ec2a82cf3ecfe84bab9bcb4",
+    "title": "蒸汽机",
+    "title_en": "Steam_engine",
+    "context": "蒸汽机可以说是工业革命的推动力，并在工厂、磨坊和矿山中被广泛用于驱动机械，为泵站提供动力，以及推动铁路机车、船只、汽船和公路车辆等交通工具。它们在农业中的使用导致可耕地的增加。曾经有一段时间，还出现过以蒸汽为动力的农用拖拉机、摩托车（没有取得很大的成功），甚至还有像斯坦利蒸汽汽车一样的汽车。",
+    "question": "公路车辆的例子是什么？",
+    "answers": {
+      "text": [],
+      "answer_start": []
+    },
+    "is_impossible": true,
+    "label": "UNANSWERABLE",
+    "translation_source": "chinesesquad-revised",
+    "training_enabled": false,
+    "semantic_review_status": "PENDING"
+  },
+  {
+    "source_repo": "real-jiakai/chinese-squadv2",
+    "source_revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+    "source_license": "CC-BY-SA-4.0",
+    "source_split": "validation",
+    "source_id": "57286dfa2ca10214002da335",
+    "context_sha256": "7dc6d91b48f001d4b984f778c339ce4004dd40f2d0c2872e08d88910fd40b34c",
+    "title": "元朝",
+    "title_en": "Yuan_dynasty",
+    "context": "1279年后，忽必烈政府面临财政困难。战争和建筑项目耗尽了蒙古国库房。腐败和政治丑闻困扰着筹集和征收税收的努力。继财政问题之后，是应对不当的军事远征。由于一场不祥的台风，忽必烈在1281年对日本的第二次入侵失败了。忽必烈在对安南（Annam）、占婆（Champa）和爪哇（Java）的军事行动中指挥失误，但赢得了对缅甸的惨胜。这次远征受到疾病、恶劣气候和不适合蒙古骑兵作战的热带地形的阻碍。统治安南（戴·越）的陈朝在白藤江战役（1288）中击溃并击败了蒙古人。中国的福建地区是陈氏家族的祖籍，之后他们在陈京（陳京，Chén Jīng）的带领下迁至大越（Dai Viet），其后代建立了统治越南大越（Đại Việt）的陈朝（Trần王朝），该家族的某些成员仍能说汉语，例如在1282年，元朝使者与会说汉语的陈朝王子陈国峻（后来的陈兴道王）进行了会面。利亚姆·凯利（Liam Kelley）教授指出，在蒙古入侵宋朝后，赵忠和徐宗道等宋朝人逃到了陈朝统治下的越南，并帮助陈朝抗击蒙古入侵。陈朝起源于中国福建地区，道士许宗道也记录了蒙古人的入侵，并称他们为“北寇”。安南、缅甸 and 占婆承认了蒙古的霸权，并与元朝建立了朝贡关系。",
+    "question": "蒙古人是在哪场战役中被陈朝击败的？",
+    "answers": {
+      "text": [
+        "白藤江战役"
+      ],
+      "answer_start": [
+        208
+      ]
+    },
+    "is_impossible": false,
+    "label": "ANSWERABLE",
+    "translation_source": "llm-recovered",
+    "training_enabled": false,
+    "semantic_review_status": "PENDING"
+  },
+  {
+    "source_repo": "real-jiakai/chinese-squadv2",
+    "source_revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+    "source_license": "CC-BY-SA-4.0",
+    "source_split": "validation",
+    "source_id": "5a57d668770dc0001aeefde6",
+    "context_sha256": "5937b1be8cf573961c58595317caf02036fafa3091db1a50aada367fe175e5c6",
+    "title": "地质学",
+    "title_en": "Geology",
+    "context": "横切关系的原理与断层的形成以及它们所切穿序列的年龄有关。断层比它们所切开的岩石年轻；因此，如果发现一个断层穿透了一些地层但没有穿透上面的地层，那么被切穿的地层比断层老，而未被切穿的地层一定比断层年轻。在这些情况下找到关键床可能有助于确定故障是正常故障还是推力故障。",
+    "question": "什么原理有助于发现正常故障或推力故障之间的差异？",
+    "answers": {
+      "text": [],
+      "answer_start": []
+    },
+    "is_impossible": true,
+    "label": "UNANSWERABLE",
+    "translation_source": "chinesesquad-revised",
+    "training_enabled": false,
+    "semantic_review_status": "PENDING"
+  },
+  {
+    "source_repo": "real-jiakai/chinese-squadv2",
+    "source_revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+    "source_license": "CC-BY-SA-4.0",
+    "source_split": "validation",
+    "source_id": "570d47b8b3d812140066d62e",
+    "context_sha256": "1c95870fbad5de17ebce820814c92cde942c225b32a1cb475bf2946c5b60d09c",
+    "title": "维多利亚（澳大利亚）",
+    "title_en": "Victoria_(Australia)",
+    "context": "还有一些较小的货运运营商和许多旅游铁路在曾经是国有系统一部分的线路上运营。维多利亚的线主要使用1,600毫米（5英尺3英寸）的宽轨。但是，州际干线路线以及该州西部的许多支线已转换为1,435毫米（4英尺8 1⁄2英寸）标准轨。两条旅游铁路在760毫米（2英尺6英寸）的窄轨线上运营，这些是建在山区的五条以前政府拥有的线路的遗留物。",
+    "question": "维多利亚州西部的线路已变更到什么轨距？",
+    "answers": {
+      "text": [
+        "1,435毫米"
+      ],
+      "answer_start": [
+        90
+      ]
+    },
+    "is_impossible": false,
+    "label": "ANSWERABLE",
+    "translation_source": "chinesesquad-revised",
+    "training_enabled": false,
+    "semantic_review_status": "PENDING"
+  },
+  {
+    "source_repo": "real-jiakai/chinese-squadv2",
+    "source_revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+    "source_license": "CC-BY-SA-4.0",
+    "source_split": "validation",
+    "source_id": "5ad54a375b96ef001a10ac49",
+    "context_sha256": "748ded23597ac629bf17f3dfde22fc1e4ab81aa547acc6d4dc157884ea5f64d1",
+    "title": "计算复杂性理论",
+    "title_en": "Computational_complexity_theory",
+    "context": "为了精确定义使用给定的时间和空间来解决问题意味着什么，使用了诸如确定性图灵机之类的计算模型。确定性图灵机M在输入x上所需的时间是机器在停止并输出答案（“是”或“否”）之前进行的状态转换或步骤的总数。如果M在长度为n的每个输入上所需的时间最多为f（n），则称图灵机M在时间f（n）内运行。如果存在在时间f（n）内运行并解决该问题的图灵机，则决策问题A可以在时间f（n）内被解决。由于复杂性理论对根据问题的难度进行分类感兴趣，因此人们可以根据一些标准定义问题集。例如，在确定性图灵机上在时间f（n）内可解决的问题集就由DTIME（f（n））表示。",
+    "question": "说图灵机M如何不工作？",
+    "answers": {
+      "text": [],
+      "answer_start": []
+    },
+    "is_impossible": true,
+    "label": "UNANSWERABLE",
+    "translation_source": "chinesesquad-revised",
+    "training_enabled": false,
+    "semantic_review_status": "PENDING"
+  },
+  {
+    "source_repo": "real-jiakai/chinese-squadv2",
+    "source_revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+    "source_license": "CC-BY-SA-4.0",
+    "source_split": "validation",
+    "source_id": "572655e5f1498d1400e8dc5e",
+    "context_sha256": "e5dcd77cf07697ca01e1f40e99044ed7c168bd407c20c0dc1e593c7663877005",
+    "title": "Ctenophora",
+    "title_en": "Ctenophora",
+    "context": "最大的单一感觉特征是反口器官（在与口腔相反的一端）。它的主要组件是一个平衡囊，一种由平衡石组成的平衡传感器，一种支撑在四束纤毛上的固体颗粒，称为“平衡器”，可感知其方向。平衡囊由不动的长纤毛制成的透明圆顶保护。栉水母不会自动尝试使平衡石均匀地放置在所有平衡器上。相反，它的反应取决于动物的“情绪”，即神经系统的整体状态。例如，如果拖着触手的栉水母捕获了猎物，则通常会使一些梳齿排反向运动，使嘴朝猎物旋转。",
+    "question": "栉水母的最大感觉特征是什么？",
+    "answers": {
+      "text": [
+        "反口器官"
+      ],
+      "answer_start": [
+        10
+      ]
+    },
+    "is_impossible": false,
+    "label": "ANSWERABLE",
+    "translation_source": "chinesesquad-revised",
+    "training_enabled": false,
+    "semantic_review_status": "PENDING"
+  },
+  {
+    "source_repo": "real-jiakai/chinese-squadv2",
+    "source_revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+    "source_license": "CC-BY-SA-4.0",
+    "source_split": "validation",
+    "source_id": "57287c2bff5b5019007da26d",
+    "context_sha256": "e7e46be819b1c11d22479674abccfb8272fb6ac6ba16a921f899370298fa9d84",
+    "title": "经济不平等",
+    "title_en": "Economic_inequality",
+    "context": "财富集中是一个理论过程[根据谁？]，在某些条件下，新创造的财富集中在已经富有的个人或实体手中。根据这一理论，那些已经拥有财富的人有能力投资于创造财富的新来源或以其他方式利用财富的积累，因此是新财富的受益者。随着时间的流逝，财富凝聚会极大地加剧社会内部不平等的持续存在。托马斯·皮凯蒂（Thomas Piketty）在其《二十一世纪的资本》一书中指出，产生分歧的根本力量通常是资本收益（r）比经济增长（g）大，而更大的财富会产生更高的收益[pp。384表12.2，美国大学捐赠规模与实际年收益率的比较]",
+    "question": "根据财富集中理论，富人在积累新财富方面有什么优势？",
+    "answers": {
+      "text": [
+        "投资于创造财富的新来源"
+      ],
+      "answer_start": [
+        67
+      ]
+    },
+    "is_impossible": false,
+    "label": "ANSWERABLE",
+    "translation_source": "chinesesquad-revised",
+    "training_enabled": false,
+    "semantic_review_status": "PENDING"
+  },
+  {
+    "source_repo": "real-jiakai/chinese-squadv2",
+    "source_revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+    "source_license": "CC-BY-SA-4.0",
+    "source_split": "validation",
+    "source_id": "5ad0470477cf76001a686f81",
+    "context_sha256": "0e52eeffb994d735d376f5475ced29d9d012688655d8fe1809ebb7284a21fa1c",
+    "title": "南加利佛尼亚州",
+    "title_en": "Southern_California",
+    "context": "洛杉矶地区内是伯班克市区，圣莫尼卡市区，格伦代尔市区和长滩市区的主要商业区。洛杉矶本身拥有许多商业区，包括洛杉矶市中心商业区以及沿威尔希尔大道奇迹英里沿线的商业区，包括世纪城，韦斯特伍德和圣费尔南多谷的华纳中心。",
+    "question": "洛杉矶市中心本身有哪些主要商业区？",
+    "answers": {
+      "text": [],
+      "answer_start": []
+    },
+    "is_impossible": true,
+    "label": "UNANSWERABLE",
+    "translation_source": "chinesesquad-revised",
+    "training_enabled": false,
+    "semantic_review_status": "PENDING"
+  },
+  {
+    "source_repo": "real-jiakai/chinese-squadv2",
+    "source_revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+    "source_license": "CC-BY-SA-4.0",
+    "source_split": "validation",
+    "source_id": "57097051ed30961900e84134",
+    "context_sha256": "05b23cef02b81e07950d208c922085e9904ffdd553b690baa48b44e962c8c373",
+    "title": "天空_（英国）",
+    "title_en": "Sky_(United_Kingdom)",
+    "context": "BSkyB的数字服务于1998年10月1日以Sky Digital的名义正式启动，尽管在此之前进行了小规模的测试。当时，使用Sky Digital品牌在新服务和Sky的模拟服务之间做出了重要区分。BSkyB的主要卖点是图像和声音质量的提高，频道数量的增加以及以Open ....为品牌的交互式服务。现在称为Sky Active，BSkyB与ONdigital（后来的ITV Digital）地面服务和有线服务竞争。在30天内，售出了超过100,000个数字盒，这有助于支持BSkyB从1999年5月开始免费赠送数字盒和小型碟片的决定。",
+    "question": "BSkyB将他们的交互式服务命名为何？",
+    "answers": {
+      "text": [
+        "Sky Active"
+      ],
+      "answer_start": [
+        153
+      ]
+    },
+    "is_impossible": false,
+    "label": "ANSWERABLE",
+    "translation_source": "llm-recovered",
+    "training_enabled": false,
+    "semantic_review_status": "PENDING"
+  },
+  {
+    "source_repo": "real-jiakai/chinese-squadv2",
+    "source_revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+    "source_license": "CC-BY-SA-4.0",
+    "source_split": "validation",
+    "source_id": "5ad2895bd7d075001a429985",
+    "context_sha256": "ee3da1d096677e9c662bafa17fb4eff31efe98f06b70229be70a0bf05c6ba326",
+    "title": "力",
+    "title_en": "Force",
+    "context": "作用在封闭系统上的保守力有一个相关的机械功，它只允许能量在动能或势能形式之间转换。这意味着，对于一个封闭系统，当一个保守力作用于系统时，净机械能是守恒的。因此，力与空间中两个不同位置之间的势能差直接相关，并且可以被视为势能场的伪影，就像水流的方向和数量可以被视为一个区域海拔等值线图的伪影一样。",
+    "question": "一股水流不能被认为是什么的伪影？",
+    "answers": {
+      "text": [],
+      "answer_start": []
+    },
+    "is_impossible": true,
+    "label": "UNANSWERABLE",
+    "translation_source": "chinesesquad-revised",
+    "training_enabled": false,
+    "semantic_review_status": "PENDING"
+  },
+  {
+    "source_repo": "real-jiakai/chinese-squadv2",
+    "source_revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+    "source_license": "CC-BY-SA-4.0",
+    "source_split": "validation",
+    "source_id": "572f65e9b2c2fd14005680cf",
+    "context_sha256": "6c535878c8a5876912a067fa18a36b624a24c4b967ef8a7bc3136524b3c76db1",
+    "title": "莱茵河",
+    "title_en": "Rhine",
+    "context": "莱茵河是德国最长的河流。在这里，莱茵河遇到了更多的主要支流，如内卡河、美因河以及后来的摩泽尔河，其平均流量超过300立方米/秒（11000立方英尺/秒）。法国东北部经由摩泽尔河流入莱茵河；较小的河流流经孚日山脉和汝拉山高地。卢森堡的大部分地区和比利时的一小部分地区也通过摩泽尔河流入莱茵河。在接近荷兰边界时，莱茵河的年平均流量为2290立方米/秒（81000立方英尺/秒），平均宽度为400米（1300英尺）。",
+    "question": "莱茵河的平均宽度是多少？",
+    "answers": {
+      "text": [
+        "400米（1300英尺）。"
+      ],
+      "answer_start": [
+        192
+      ]
+    },
+    "is_impossible": false,
+    "label": "ANSWERABLE",
+    "translation_source": "chinesesquad-revised",
+    "training_enabled": false,
+    "semantic_review_status": "PENDING"
+  },
+  {
+    "source_repo": "real-jiakai/chinese-squadv2",
+    "source_revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+    "source_license": "CC-BY-SA-4.0",
+    "source_split": "validation",
+    "source_id": "5ad41b12604f3c001a4004fc",
+    "context_sha256": "e5b2c4cf49fdeafd1715ca8b60dc090dba27c378d08c2fda83ceda05ebf07a23",
+    "title": "蒸汽机",
+    "title_en": "Steam_engine",
+    "context": "复合引擎（如上所述）的逻辑延伸是将膨胀分为更多阶段以提高效率。结果就是多重膨胀引擎。这种发动机使用三个或四个膨胀级，分别称为三重和四重膨胀发动机。这些发动机使用一系列直径逐渐增大的气缸。这些气缸设计用于在每个膨胀阶段将功分成相等的份额。与双膨胀发动机一样，如果空间有限，则可以在低压级使用两个较小的气缸。多个膨胀发动机通常具有成一直线排列的气缸，但是使用了各种其他形式。在19世纪后期，Yarrow-Schlick-Tweedy平衡“系统”被用于某些船用三级膨胀发动机。Y-S-T发动机将低压膨胀级划分为两个气缸，每个气缸一端。这样可以更好地平衡曲轴，从而使发动机运行更平稳，响应更快，并且振动更少。这使得四缸三重膨胀发动机在大型客轮（例如奥林匹克级别）中很受欢迎，但最终被几乎无振动的涡轮发动机所取代。[需要引用]",
+    "question": "使用四个膨胀缸的发动机称为什么？",
+    "answers": {
+      "text": [],
+      "answer_start": []
+    },
+    "is_impossible": true,
+    "label": "UNANSWERABLE",
+    "translation_source": "chinesesquad-revised",
+    "training_enabled": false,
+    "semantic_review_status": "PENDING"
+  },
+  {
+    "source_repo": "real-jiakai/chinese-squadv2",
+    "source_revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+    "source_license": "CC-BY-SA-4.0",
+    "source_split": "validation",
+    "source_id": "5a7b32e621c2de001afe9db5",
+    "context_sha256": "cfd072480fed9fd468322dffa7c413a8054e3f76cd2a134d562256d4421e6703",
+    "title": "弗雷斯诺，加利福尼亚",
+    "title_en": "Fresno,_California",
+    "context": "该社区包括以20世纪初企业家和百万富翁M. Theo Kearney的名字命名的Kearney Boulevard，它从西南弗雷斯诺的弗雷斯诺街向西延伸约20英里（32公里），至加利福尼亚州的克尔曼（Kerman）。科尔尼林荫大道（Kearney Boulevard）在大部分路段是一条狭窄的双车道乡村公路，两旁都是高大的棕榈树。弗雷斯诺街和索恩大街之间的科尔尼大道大约半英里长，曾经是弗雷斯诺精英非裔美国家庭的首选住所。弗雷斯诺市议会（Fresno City Council）将位于詹森（Jensen）以南、埃尔姆（Elm）以西的西区南端的另一个区域命名为布鲁克海文（Brookhaven），以重振该社区的形象。这个孤立的分区多年来被称为“Dogg Pound”，指的是当地帮派，到2008年底，仍以高暴力犯罪率而闻名。",
+    "question": "是谁命名了索恩大街？",
+    "answers": {
+      "text": [],
+      "answer_start": []
+    },
+    "is_impossible": true,
+    "label": "UNANSWERABLE",
+    "translation_source": "chinesesquad-revised",
+    "training_enabled": false,
+    "semantic_review_status": "PENDING"
+  },
+  {
+    "source_repo": "real-jiakai/chinese-squadv2",
+    "source_revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+    "source_license": "CC-BY-SA-4.0",
+    "source_split": "validation",
+    "source_id": "571ce9bddd7acb1400e4c1a1",
+    "context_sha256": "4233f7aafdde208e989e8c827e79a2b584bcd4f4d516dde9173bf847d37d5e61",
+    "title": "氧",
+    "title_en": "Oxygen",
+    "context": "浓缩的O2将使燃烧迅速而剧烈地进行。用于储存和传输气态和液态氧的钢管和储存容器将充当燃料；因此，O2系统的设计和制造需要特殊的培训，以确保将点火源降至最低。在发射台测试中杀死阿波罗1号机组人员的大火迅速蔓延，是因为太空舱内加压了纯O2，但气压略高于大气压，而不是任务中将使用的正常气压的1/3。[k]",
+    "question": "由于浓缩氧气固有的危险，保存它有什么担忧？",
+    "answers": {
+      "text": [
+        "储存容器"
+      ],
+      "answer_start": [
+        35
+      ]
+    },
+    "is_impossible": false,
+    "label": "ANSWERABLE",
+    "translation_source": "llm-recovered",
+    "training_enabled": false,
+    "semantic_review_status": "PENDING"
+  },
+  {
+    "source_repo": "real-jiakai/chinese-squadv2",
+    "source_revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+    "source_license": "CC-BY-SA-4.0",
+    "source_split": "validation",
+    "source_id": "5729fc3d1d046914007796a0",
+    "context_sha256": "f3c7fbfaa387cf8c9f5d1bfc1065a1119ea079efae98d9feb819f2699e1bab97",
+    "title": "免疫系统",
+    "title_en": "Immune_system",
+    "context": "免疫系统对肿瘤的主要反应是使用杀伤性T细胞（有时在辅助性T细胞的协助下）破坏异常细胞。肿瘤抗原以与病毒抗原相似的方式呈递在MHC I类分子上。这允许杀伤性T细胞将肿瘤细胞识别为异常。NK细胞也以类似的方式杀死肿瘤细胞，特别是如果肿瘤细胞表面上的MHC I类分子少于正常细胞；这是肿瘤的常见现象。有时会产生针对肿瘤细胞的抗体，使其被补体系统破坏。",
+    "question": "免疫系统还产生什么分子以使补体系统破坏肿瘤？",
+    "answers": {
+      "text": [
+        "抗体"
+      ],
+      "answer_start": [
+        159
+      ]
+    },
+    "is_impossible": false,
+    "label": "ANSWERABLE",
+    "translation_source": "chinesesquad-revised",
+    "training_enabled": false,
+    "semantic_review_status": "PENDING"
+  },
+  {
+    "source_repo": "real-jiakai/chinese-squadv2",
+    "source_revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+    "source_license": "CC-BY-SA-4.0",
+    "source_split": "validation",
+    "source_id": "5ad292f0d7d075001a429ad6",
+    "context_sha256": "082bd3e32acf550fb43e27bb02c9d636358f69748f556e2fc502a11fc4b18cc0",
+    "title": "莱茵河",
+    "title_en": "Rhine",
+    "context": "莱茵-默兹三角洲是一个潮汐三角洲，不仅由河流的沉积作用形成，还由潮流形成。这意味着高潮形成了一个严重的风险，因为强大的潮流可能会把大片的陆地撕裂成海洋。在三角洲工程建造之前，潮汐对尼梅根的影响是显而易见的，甚至在三角洲工程的监管行动之后，潮汐仍在内陆活动。例如，在瓦尔河上，可以在布拉克尔和扎特布梅尔之间检测到最向陆地的潮汐影响。",
+    "question": "弱潮流能做什么？",
+    "answers": {
+      "text": [],
+      "answer_start": []
+    },
+    "is_impossible": true,
+    "label": "UNANSWERABLE",
+    "translation_source": "chinesesquad-revised",
+    "training_enabled": false,
+    "semantic_review_status": "PENDING"
+  }
+]

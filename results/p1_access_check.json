@@ -1,0 +1,50 @@
+[
+  {
+    "stage": "CPT",
+    "dataset": "RISys-Lab/RedSage-CFW",
+    "revision": "52b393cb49c59789c5cae272acc0dbc58c0831ff",
+    "license": "odc-by",
+    "gated": "auto",
+    "filename": "chunk_3/train-00001-of-00025.parquet",
+    "file_size_mib": 254.28,
+    "http_status": 206,
+    "bytes_read": 64,
+    "status": "ACCESS_OK"
+  },
+  {
+    "stage": "SFT",
+    "dataset": "RISys-Lab/RedSage-Conv",
+    "revision": "83f21ef262314d49a2fa5df562ce80c20bb2eb09",
+    "license": null,
+    "gated": "auto",
+    "filename": "cybersecurity_tools_kali/train-00000-of-00001.parquet",
+    "file_size_mib": 40.26,
+    "http_status": 206,
+    "bytes_read": 64,
+    "status": "ACCESS_OK"
+  },
+  {
+    "stage": "DPO",
+    "dataset": "allenai/llama-3.1-tulu-3-8b-preference-mixture",
+    "revision": "78a6f00785946cd24276c5dd075f83a143a3b1e6",
+    "license": "odc-by",
+    "gated": false,
+    "filename": "data/train-00003-of-00004.parquet",
+    "file_size_mib": 194.29,
+    "http_status": 206,
+    "bytes_read": 64,
+    "status": "ACCESS_OK"
+  },
+  {
+    "stage": "Eval",
+    "dataset": "cseval/cs-eval",
+    "revision": "717eb416f7a8e132379bdb4bd52ad0107e76ef92",
+    "license": "cc-by-nc-sa-4.0",
+    "gated": false,
+    "filename": "cs-eval-questions.jsonl",
+    "file_size_mib": 1.71,
+    "http_status": 206,
+    "bytes_read": 64,
+    "status": "ACCESS_OK"
+  }
+]

@@ -1,0 +1,235 @@
+Browser tab: 1, Title: "MIPE 商用密码辅助评估", URL: "http://localhost:8501/".
+0 AXWebArea MIPE 商用密码辅助评估, URL: localhost:8501/
+	1 container
+		2 text 0 options available.
+		3 container
+			4 link Description: Skip to main content, Value: localhost:8501/#stMain
+			5 container Description: Sidebar, ID: stSidebar
+				6 container
+					7 heading MIPE, Value: 1
+						8 text MIPE
+					9 text 商用密码应用安全性辅助评估
+					10 text 模拟项目 · 本地单用户PoC
+					11 Description: 业务功能, ID: react-aria2634024872-:r5:
+						12 container
+							13 radio button (settable, integer) Description: 项目概览, Value: 0
+							14 text 项目概览
+						15 container
+							16 radio button (settable, integer) Description: 密评知识问答, Value: 0
+							17 text 密评知识问答
+						18 container
+							19 radio button (settable, integer) Description: 证据辅助核查, Value: 0
+							20 text 证据辅助核查
+						21 container
+							22 radio button (settable, integer) Description: 缺陷辅助判定, Value: 1
+							23 text 缺陷辅助判定
+						24 container
+							25 radio button (settable, integer) Description: 报告辅助生成, Value: 0
+							26 text 报告辅助生成
+					27 text 项目编号
+					28 text PROJECT-DEMO-001
+					29 text 模型：Qwen3-0.6B M3
+					30 text 知识库：PostgreSQL 18.6
+					31 text 向量检索：pgvector 0.8.1
+					32 text 混合检索：BM25 + BGE + RRF
+					33 button 清空当前证据
+						34 text 清空当前证据
+			35 container
+				36 button Deploy
+				37 pop up button (collapsed) Description: Main menu, Secondary Actions: Expand
+			38 container stMain
+				39 heading 商用密码应用安全性辅助评估系统, Value: 1, ID: 3a72edd7
+					40 text 商用密码应用安全性辅助评估系统
+					41 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#3a72edd7
+				42 text 本系统仅用于模拟工程验证。知识、规则及审核记录不构成正式密评依据。请勿上传未经授权的实际项目材料。
+				43 heading 数据库存储保密性辅助判定, Value: 3, ID: 25a32510
+					44 text 数据库存储保密性辅助判定
+					45 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#25a32510
+				46 text 当前仅支持 MIPE-DEMO-001 / 0.1.0
+				47 container
+					48 container Selected values
+						49 container DB-01
+							50 text DB-01
+							51 button Remove DB-01
+						52 container DB-02
+							53 text DB-02
+							54 button Remove DB-02
+						55 container DB-03
+							56 text DB-03
+							57 button Remove DB-03
+						58 container DB-04
+							59 text DB-04
+							60 button Remove DB-04
+					61 combo box (collapsed, settable) Description: 已核查为适用的数据库对象, ID: react-aria2634024872-:r14o:, Secondary Actions: Expand
+					62 button Description: Clear all, ID: react-aria2634024872-:r15o:
+					63 pop up button (collapsed) Description: Open, ID: react-aria2634024872-:r14k:, Secondary Actions: Expand
+				64 container
+					65 checkbox (settable, integer) Description: 确认四个模拟数据库对象的清单完整, Value: 1
+					66 text 确认四个模拟数据库对象的清单完整
+				67 button 执行确定性规则判定
+					68 text 执行确定性规则判定
+				69 text 确定性规则判定完成
+				70 container
+					71 text 辅助判定结果
+					72 text 证据不足
+				73 container
+					74 text 已确认问题
+					75 text 1
+				76 container
+					77 text 待核查对象
+					78 text 4
+				79 heading 对象级判定, Value: 3, ID: 86a4ec5f
+					80 text 对象级判定
+					81 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#86a4ec5f
+				82 container
+					83 container (opacity: 0)
+						84 button (opacity: 0) Show/hide columns
+						85 button (opacity: 0) Download as CSV
+						86 button (opacity: 0) Search
+						87 button (opacity: 0) Fullscreen
+					88 image
+				89 heading 已确认问题, Value: 3, ID: 1b278d99
+					90 text 已确认问题
+					91 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#1b278d99
+				92 container
+					93 text [
+					94 container
+						95 text 0 :
+					96 text {
+					97 container
+						98 text " object_id "
+					99 text :
+					100 container
+						101 text " DB-04 "
+					102 container
+						103 text " field "
+					104 text :
+					105 container
+						106 text " encryption_enabled "
+					107 container
+						108 text " expected "
+					109 text :
+					110 text true
+					111 container
+						112 text " actual "
+					113 text :
+					114 text false
+					115 container
+						116 text " evidence_ids " :
+					117 text [
+					118 container
+						119 text 0 :
+					120 container
+						121 text " EV-0bbb552e4bab0335593c857638a8458ed0507a0da6e155b51538d622a301a033 "
+					122 text ] } ]
+				123 heading 待核查事项, Value: 3, ID: 41311bf1
+					124 text 待核查事项
+					125 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#41311bf1
+				126 container
+					127 text [
+					128 container
+						129 text 0 :
+					130 text {
+					131 container
+						132 text " ref "
+					133 text :
+					134 container
+						135 text " P1 "
+					136 container
+						137 text " object_id "
+					138 text :
+					139 container
+						140 text " DB-01 "
+					141 container
+						142 text " missing " :
+					143 text [
+					144 container
+						145 text 0 :
+					146 container
+						147 text " 算法及使用方式 "
+					148 container
+						149 text 1 :
+					150 container
+						151 text " 密钥管理 "
+					152 text ] }
+					153 container
+						154 text 1 :
+					155 text {
+					156 container
+						157 text " ref "
+					158 text :
+					159 container
+						160 text " P2 "
+					161 container
+						162 text " object_id "
+					163 text :
+					164 container
+						165 text " DB-02 "
+					166 container
+						167 text " missing " :
+					168 text [
+					169 container
+						170 text 0 :
+					171 container
+						172 text " 算法及使用方式 "
+					173 container
+						174 text 1 :
+					175 container
+						176 text " 密钥管理 "
+					177 text ] }
+					178 container
+						179 text 2 :
+					180 text {
+					181 container
+						182 text " ref "
+					183 text :
+					184 container
+						185 text " P3 "
+					186 container
+						187 text " object_id "
+					188 text :
+					189 container
+						190 text " DB-03 "
+					191 container
+						192 text " missing " :
+					193 text [
+					194 container
+						195 text 0 :
+					196 container
+						197 text " 算法及使用方式 "
+					198 container
+						199 text 1 :
+					200 container
+						201 text " 密钥管理 "
+					202 text ] }
+					203 container
+						204 text 3 :
+					205 text {
+					206 container
+						207 text " ref "
+					208 text :
+					209 container
+						210 text " P4 "
+					211 container
+						212 text " object_id "
+					213 text :
+					214 container
+						215 text " DB-04 "
+					216 container
+						217 text " missing " :
+					218 text [
+					219 container
+						220 text 0 :
+					221 container
+						222 text " 算法及使用方式 "
+					223 container
+						224 text 1 :
+					225 container
+						226 text " 密钥管理 "
+					227 text ] } ]
+				228 button (collapsed) 完整规则执行记录, Secondary Actions: Expand
+					229 text 完整规则执行记录
+				230 button 调用M3生成辅助分析
+					231 text 调用M3生成辅助分析
+
+The focused UI element is 67 button 执行确定性规则判定

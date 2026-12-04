@@ -1,0 +1,8 @@
+{"id": "cpt_0001", "text": "SM2属于公钥密码算法，可用于数字签名、公钥加密和密钥交换。", "source_id": "knowledge_001"}
+{"id": "cpt_0002", "text": "SM3属于密码杂凑算法，其输出长度为256比特。", "source_id": "knowledge_002"}
+{"id": "cpt_0003", "text": "SM4属于分组密码算法，其分组长度和密钥长度均为128比特。", "source_id": "knowledge_003"}
+{"id": "cpt_0004", "text": "对称密码算法使用共享秘密密钥完成相应的密码运算。", "source_id": "knowledge_004"}
+{"id": "cpt_0005", "text": "证据不足时，应进一步核查相关事实，不应直接认定测评对象符合要求。", "source_id": "knowledge_005"}
+{"id": "cpt_0006", "text": "密码应用评估不能仅依据算法名称，还应结合实际使用方式、密钥管理和适用要求。", "source_id": "knowledge_006"}
+{"id": "cpt_0007", "text": "历史测评报告只能作为参考，当前项目的判定需要结合当前有效证据。", "source_id": "knowledge_007"}
+{"id": "cpt_0008", "text": "整改建议应针对已识别的问题，并结合系统实际情况，不应虚构未发现的缺陷。", "source_id": "knowledge_008"}

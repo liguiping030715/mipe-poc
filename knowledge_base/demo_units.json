@@ -1,0 +1,405 @@
+[
+  {
+    "knowledge_id": "MIPE-DEMO-001",
+    "version": "0.1.0",
+    "assessment_item": {
+      "domain": "应用和数据安全",
+      "name": "重要数据存储保密性核查",
+      "object_type": "database"
+    },
+    "normative_basis": [
+      {
+        "source": "PoC模拟规则，非正式标准条款",
+        "clause": null,
+        "verified": false
+      }
+    ],
+    "evidence_types": [
+      {
+        "evidence_id": "E01",
+        "type": "数据库加密配置",
+        "required": true
+      },
+      {
+        "evidence_id": "E02",
+        "type": "密码算法及使用方式核查记录",
+        "required": true
+      },
+      {
+        "evidence_id": "E03",
+        "type": "密钥管理核查记录",
+        "required": true
+      }
+    ],
+    "defect_description": "测评对象未满足已配置的存储保密性核查条件。",
+    "severity": {
+      "level": null,
+      "basis": null,
+      "verified": false
+    },
+    "remediation": [
+      "核查需要实施密码保护的数据范围。",
+      "检查实际密码算法及使用方式。",
+      "针对已确认的密钥管理问题制定整改措施。",
+      "补充缺失证据并重新核查。"
+    ],
+    "applicability": {
+      "field": "requires_confidentiality",
+      "operator": "eq",
+      "value": true
+    },
+    "decision_rule": {
+      "conditions": [
+        {
+          "field": "encryption_enabled",
+          "operator": "eq",
+          "value": true
+        },
+        {
+          "field": "algorithm_usage_verified",
+          "operator": "eq",
+          "value": true
+        },
+        {
+          "field": "key_management_verified",
+          "operator": "eq",
+          "value": true
+        }
+      ],
+      "object_logic": "all",
+      "aggregation_logic": "object_status_count",
+      "partial_criteria": "pass_count_gt_0_and_fail_count_gt_0",
+      "unknown_policy": "require_review"
+    },
+    "provenance": {
+      "source_type": "synthetic_demo",
+      "review_status": "pending",
+      "production_enabled": false
+    }
+  },
+  {
+    "knowledge_id": "MIPE-DEMO-002",
+    "version": "0.1.0",
+    "assessment_item": {
+      "domain": "网络和通信安全",
+      "name": "通信数据传输保密性核查",
+      "object_type": "network"
+    },
+    "normative_basis": [
+      {
+        "source": "PoC模拟规则，非正式标准条款",
+        "clause": null,
+        "verified": false
+      }
+    ],
+    "evidence_types": [
+      {
+        "evidence_id": "E01",
+        "type": "通信协议配置",
+        "required": true
+      },
+      {
+        "evidence_id": "E02",
+        "type": "网络抓包记录",
+        "required": true
+      },
+      {
+        "evidence_id": "E03",
+        "type": "密码套件核查记录",
+        "required": true
+      }
+    ],
+    "defect_description": "检查通信链路是否存在敏感数据明文传输。",
+    "severity": {
+      "level": null,
+      "basis": null,
+      "verified": false
+    },
+    "remediation": [
+      "核查传输加密机制及密码协议配置。"
+    ],
+    "applicability": {
+      "field": "demo_applicable",
+      "operator": "eq",
+      "value": true
+    },
+    "decision_rule": {
+      "conditions": [
+        {
+          "field": "demo_condition_verified",
+          "operator": "eq",
+          "value": true
+        }
+      ],
+      "object_logic": "all",
+      "aggregation_logic": "object_status_count",
+      "partial_criteria": "pass_count_gt_0_and_fail_count_gt_0",
+      "unknown_policy": "require_review"
+    },
+    "provenance": {
+      "source_type": "synthetic_demo",
+      "review_status": "pending",
+      "production_enabled": false
+    }
+  },
+  {
+    "knowledge_id": "MIPE-DEMO-003",
+    "version": "0.1.0",
+    "assessment_item": {
+      "domain": "设备和计算安全",
+      "name": "设备用户身份鉴别核查",
+      "object_type": "server"
+    },
+    "normative_basis": [
+      {
+        "source": "PoC模拟规则，非正式标准条款",
+        "clause": null,
+        "verified": false
+      }
+    ],
+    "evidence_types": [
+      {
+        "evidence_id": "E01",
+        "type": "登录认证配置",
+        "required": true
+      },
+      {
+        "evidence_id": "E02",
+        "type": "数字证书记录",
+        "required": true
+      },
+      {
+        "evidence_id": "E03",
+        "type": "身份鉴别测试记录",
+        "required": true
+      }
+    ],
+    "defect_description": "核查设备登录过程中用户身份验证机制。",
+    "severity": {
+      "level": null,
+      "basis": null,
+      "verified": false
+    },
+    "remediation": [
+      "完善设备用户身份鉴别机制。"
+    ],
+    "applicability": {
+      "field": "demo_applicable",
+      "operator": "eq",
+      "value": true
+    },
+    "decision_rule": {
+      "conditions": [
+        {
+          "field": "demo_condition_verified",
+          "operator": "eq",
+          "value": true
+        }
+      ],
+      "object_logic": "all",
+      "aggregation_logic": "object_status_count",
+      "partial_criteria": "pass_count_gt_0_and_fail_count_gt_0",
+      "unknown_policy": "require_review"
+    },
+    "provenance": {
+      "source_type": "synthetic_demo",
+      "review_status": "pending",
+      "production_enabled": false
+    }
+  },
+  {
+    "knowledge_id": "MIPE-DEMO-004",
+    "version": "0.1.0",
+    "assessment_item": {
+      "domain": "应用和数据安全",
+      "name": "重要数据完整性保护核查",
+      "object_type": "application"
+    },
+    "normative_basis": [
+      {
+        "source": "PoC模拟规则，非正式标准条款",
+        "clause": null,
+        "verified": false
+      }
+    ],
+    "evidence_types": [
+      {
+        "evidence_id": "E01",
+        "type": "数字签名配置",
+        "required": true
+      },
+      {
+        "evidence_id": "E02",
+        "type": "完整性校验记录",
+        "required": true
+      },
+      {
+        "evidence_id": "E03",
+        "type": "数据篡改测试记录",
+        "required": true
+      }
+    ],
+    "defect_description": "核查重要业务数据是否具有密码完整性保护机制。",
+    "severity": {
+      "level": null,
+      "basis": null,
+      "verified": false
+    },
+    "remediation": [
+      "检查数字签名或其他适用的密码完整性保护机制。"
+    ],
+    "applicability": {
+      "field": "demo_applicable",
+      "operator": "eq",
+      "value": true
+    },
+    "decision_rule": {
+      "conditions": [
+        {
+          "field": "demo_condition_verified",
+          "operator": "eq",
+          "value": true
+        }
+      ],
+      "object_logic": "all",
+      "aggregation_logic": "object_status_count",
+      "partial_criteria": "pass_count_gt_0_and_fail_count_gt_0",
+      "unknown_policy": "require_review"
+    },
+    "provenance": {
+      "source_type": "synthetic_demo",
+      "review_status": "pending",
+      "production_enabled": false
+    }
+  },
+  {
+    "knowledge_id": "MIPE-DEMO-005",
+    "version": "0.1.0",
+    "assessment_item": {
+      "domain": "物理和环境安全",
+      "name": "门禁系统身份鉴别核查",
+      "object_type": "access_control"
+    },
+    "normative_basis": [
+      {
+        "source": "PoC模拟规则，非正式标准条款",
+        "clause": null,
+        "verified": false
+      }
+    ],
+    "evidence_types": [
+      {
+        "evidence_id": "E01",
+        "type": "门禁设备配置",
+        "required": true
+      },
+      {
+        "evidence_id": "E02",
+        "type": "人员认证记录",
+        "required": true
+      },
+      {
+        "evidence_id": "E03",
+        "type": "门禁测试记录",
+        "required": true
+      }
+    ],
+    "defect_description": "核查机房出入口的人员身份鉴别机制。",
+    "severity": {
+      "level": null,
+      "basis": null,
+      "verified": false
+    },
+    "remediation": [
+      "核查门禁身份鉴别中的密码技术应用。"
+    ],
+    "applicability": {
+      "field": "demo_applicable",
+      "operator": "eq",
+      "value": true
+    },
+    "decision_rule": {
+      "conditions": [
+        {
+          "field": "demo_condition_verified",
+          "operator": "eq",
+          "value": true
+        }
+      ],
+      "object_logic": "all",
+      "aggregation_logic": "object_status_count",
+      "partial_criteria": "pass_count_gt_0_and_fail_count_gt_0",
+      "unknown_policy": "require_review"
+    },
+    "provenance": {
+      "source_type": "synthetic_demo",
+      "review_status": "pending",
+      "production_enabled": false
+    }
+  },
+  {
+    "knowledge_id": "MIPE-DEMO-006",
+    "version": "0.1.0",
+    "assessment_item": {
+      "domain": "管理制度",
+      "name": "密码密钥管理制度核查",
+      "object_type": "management"
+    },
+    "normative_basis": [
+      {
+        "source": "PoC模拟规则，非正式标准条款",
+        "clause": null,
+        "verified": false
+      }
+    ],
+    "evidence_types": [
+      {
+        "evidence_id": "E01",
+        "type": "密钥管理制度",
+        "required": true
+      },
+      {
+        "evidence_id": "E02",
+        "type": "密钥生命周期记录",
+        "required": true
+      },
+      {
+        "evidence_id": "E03",
+        "type": "制度审批记录",
+        "required": true
+      }
+    ],
+    "defect_description": "核查密钥生成、存储、分发、更新及销毁相关制度。",
+    "severity": {
+      "level": null,
+      "basis": null,
+      "verified": false
+    },
+    "remediation": [
+      "完善密钥全生命周期管理制度。"
+    ],
+    "applicability": {
+      "field": "demo_applicable",
+      "operator": "eq",
+      "value": true
+    },
+    "decision_rule": {
+      "conditions": [
+        {
+          "field": "demo_condition_verified",
+          "operator": "eq",
+          "value": true
+        }
+      ],
+      "object_logic": "all",
+      "aggregation_logic": "object_status_count",
+      "partial_criteria": "pass_count_gt_0_and_fail_count_gt_0",
+      "unknown_policy": "require_review"
+    },
+    "provenance": {
+      "source_type": "synthetic_demo",
+      "review_status": "pending",
+      "production_enabled": false
+    }
+  }
+]

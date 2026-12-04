@@ -1,0 +1,116 @@
+{
+  "experiment": "P10-01-02",
+  "database_backend": "PostgreSQL",
+  "postgresql_version": "18.6 (Ubuntu 18.6-0ubuntu0.26.04.1)",
+  "pgvector_extension_version": "0.8.1",
+  "psycopg_version": "3.3.9",
+  "pgvector_python_version": "0.5.1",
+  "database": "mipe_knowledge",
+  "application_user": "mipe_app",
+  "host": "127.0.0.1",
+  "port": 5432,
+  "vector_dimension": 512,
+  "storage_type": "JSONB+vector(512)",
+  "distance_metric": "cosine",
+  "test_data_type": "synthetic_vectors",
+  "vector_count": 3,
+  "roundtrip_results": [
+    {
+      "knowledge_id": "TEST-001",
+      "returned_type": "<class 'pgvector.vector.Vector'>",
+      "dimension": 512,
+      "restored_shape": [
+        512
+      ],
+      "dtype": "float32",
+      "maximum_absolute_error": 0.0,
+      "exact_equal": true
+    },
+    {
+      "knowledge_id": "TEST-002",
+      "returned_type": "<class 'pgvector.vector.Vector'>",
+      "dimension": 512,
+      "restored_shape": [
+        512
+      ],
+      "dtype": "float32",
+      "maximum_absolute_error": 0.0,
+      "exact_equal": true
+    },
+    {
+      "knowledge_id": "TEST-003",
+      "returned_type": "<class 'pgvector.vector.Vector'>",
+      "dimension": 512,
+      "restored_shape": [
+        512
+      ],
+      "dtype": "float32",
+      "maximum_absolute_error": 0.0,
+      "exact_equal": true
+    }
+  ],
+  "maximum_absolute_error": 0.0,
+  "retrieval_results": [
+    {
+      "knowledge_id": "TEST-001",
+      "distance": 0.0
+    },
+    {
+      "knowledge_id": "TEST-002",
+      "distance": 1.0
+    },
+    {
+      "knowledge_id": "TEST-003",
+      "distance": 2.0
+    }
+  ],
+  "tests": [
+    {
+      "test": "T01 PostgreSQL connection",
+      "passed": true
+    },
+    {
+      "test": "T02 Restricted application account",
+      "passed": true
+    },
+    {
+      "test": "T03 pgvector extension",
+      "passed": true
+    },
+    {
+      "test": "T04 JSONB and vector table creation",
+      "passed": true
+    },
+    {
+      "test": "T05 Vector insertion",
+      "passed": true
+    },
+    {
+      "test": "T06 JSONB retrieval",
+      "passed": true
+    },
+    {
+      "test": "T07 Vector dimension",
+      "passed": true
+    },
+    {
+      "test": "T08 Vector round-trip",
+      "passed": true
+    },
+    {
+      "test": "T09 Exact vector ranking",
+      "passed": true
+    },
+    {
+      "test": "T10 Cosine distance correctness",
+      "passed": true
+    },
+    {
+      "test": "T11 Temporary table cleanup",
+      "passed": true
+    }
+  ],
+  "total_tests": 11,
+  "passed_tests": 11,
+  "status": "PASS"
+}

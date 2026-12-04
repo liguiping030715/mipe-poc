@@ -1,0 +1,194 @@
+{
+  "tested_at": "2026-12-02T20:55:13.972988+08:00",
+  "scope": "P9 browser acceptance plus independent verification of actual downloads",
+  "application_source_modified": false,
+  "ui_total": 14,
+  "ui_pass": 13,
+  "ui_review_required": 1,
+  "engineering_flow": "PASS",
+  "model_output_contract": "REVIEW_REQUIRED",
+  "model_semantic_correctness": "UNVERIFIED",
+  "ui_checks": [
+    {
+      "id": "01",
+      "check": "Streamlit启动",
+      "result": "PASS",
+      "observed": "http://localhost:8501 页面正常打开；测试使用独立浏览器会话。"
+    },
+    {
+      "id": "02",
+      "check": "概览知识单元",
+      "result": "PASS",
+      "observed": "显示6条知识单元。"
+    },
+    {
+      "id": "03",
+      "check": "相关知识检索",
+      "result": "PASS",
+      "observed": "数据库存储保密性问题首个候选为MIPE-DEMO-001，后续为004、002。"
+    },
+    {
+      "id": "04",
+      "check": "真实M3知识问答",
+      "result": "PASS",
+      "observed": "调用M3生成回答，页面提示语义正确性尚未审核。"
+    },
+    {
+      "id": "05",
+      "check": "八份证据上传",
+      "result": "PASS",
+      "observed": "PDF、DOCX、XLSX、两张PNG和三份PCAP均完成解析。"
+    },
+    {
+      "id": "06",
+      "check": "候选事实提取",
+      "result": "PASS",
+      "observed": "8份文件产生20条候选事实，初始已审批事实为0。"
+    },
+    {
+      "id": "07",
+      "check": "未审批事实隔离",
+      "result": "PASS",
+      "observed": "确认四个对象适用且清单完整后执行规则：0项确认缺陷，四对象缺少存储配置证据。"
+    },
+    {
+      "id": "08",
+      "check": "四条模拟审批",
+      "result": "PASS",
+      "observed": "选择Excel中DB-01/02/03=True、DB-04=False，勾选模拟核查确认；保存4条审批事实。"
+    },
+    {
+      "id": "09",
+      "check": "DB-04缺陷识别",
+      "result": "PASS",
+      "observed": "DB-04为FAIL，已确认encryption_enabled=False缺陷，包含单元格溯源。"
+    },
+    {
+      "id": "10",
+      "check": "整体状态和待核查",
+      "result": "PASS",
+      "observed": "整体UNKNOWN；DB-01/02/03为UNKNOWN；1项缺陷、4项待核查。"
+    },
+    {
+      "id": "11",
+      "check": "真实M3推理及契约",
+      "result": "REVIEW_REQUIRED",
+      "observed": "推理成功；输出ref对象数组，严格校验拒绝：Invalid reference type。"
+    },
+    {
+      "id": "12",
+      "check": "模型失败隔离",
+      "result": "PASS",
+      "observed": "模型契约失败后规则结果和导出结果保留UNKNOWN、1缺陷、4待核查。"
+    },
+    {
+      "id": "13",
+      "check": "报告及记录下载",
+      "result": "PASS",
+      "observed": "三个下载按钮均触发真实下载；导出文件通过本脚本核对。"
+    },
+    {
+      "id": "14",
+      "check": "重上传失效处理",
+      "result": "PASS",
+      "observed": "新批次仅上传Excel：1文件7候选、0审批；报告页显示请先完成缺陷辅助判定，无旧报告或模型下载按钮。"
+    }
+  ],
+  "export_and_validator_checks": [
+    {
+      "check": "Exported rule status UNKNOWN",
+      "passed": true
+    },
+    {
+      "check": "Exported object statuses",
+      "passed": true
+    },
+    {
+      "check": "One DB-04 defect",
+      "passed": true
+    },
+    {
+      "check": "Four pending objects",
+      "passed": true
+    },
+    {
+      "check": "Simulation boundary",
+      "passed": true
+    },
+    {
+      "check": "M3 actual inference metrics",
+      "passed": true
+    },
+    {
+      "check": "Contract failure exported",
+      "passed": true
+    },
+    {
+      "check": "Semantic review unverified",
+      "passed": true
+    },
+    {
+      "check": "Deterministic report contains traceable defect",
+      "passed": true
+    },
+    {
+      "check": "Model prose excluded from report",
+      "passed": true
+    },
+    {
+      "check": "Actual M3 response rejected again",
+      "passed": true
+    },
+    {
+      "check": "Validator does not mutate context",
+      "passed": true
+    },
+    {
+      "check": "Valid string-reference control accepted",
+      "passed": true
+    },
+    {
+      "check": "Changed rule status rejected",
+      "passed": true
+    },
+    {
+      "check": "Missing defect rejected",
+      "passed": true
+    },
+    {
+      "check": "Invented reference rejected",
+      "passed": true
+    },
+    {
+      "check": "Duplicate reference rejected",
+      "passed": true
+    }
+  ],
+  "inference_metrics": {
+    "prompt_tokens": 417,
+    "generated_tokens": 240,
+    "inference_seconds": 6.5382,
+    "peak_allocated_mib": 1230.83
+  },
+  "artifacts": {
+    "MIPE_demo_assessment.md": {
+      "bytes": 1673,
+      "sha256": "a56cbc9795cab5780c5c19edc920807206fc7f61d896c90ac608b10a01bf7247"
+    },
+    "MIPE_demo_assessment.json": {
+      "bytes": 5619,
+      "sha256": "c74c726cfb462bd5bf5292e6b67ffd689c529154240dc5b8506cbfcff6c2bf19"
+    },
+    "MIPE_model_draft.json": {
+      "bytes": 1167,
+      "sha256": "d7f5144d5982947c9a53215a50b85f4f8eb5af237e687cdeeb880fa10208e4ab"
+    }
+  },
+  "limitations": [
+    "单次模拟项目验收，不代表专业能力准确率或正式密评验收。",
+    "知识问答语义未作专家审核。",
+    "未重新运行P8-09脚本；本次通过P9页面调用实际M3并独立复核其导出。",
+    "Excel和PCAP在页面显示PARSED_WITH_WARNINGS；已提取候选，但未将警告解读为正式合规证据。"
+  ],
+  "final_test_session": "替换批次保留1份Excel、7候选、0审批；旧判定、报告和模型草稿已失效。其他用户浏览器会话未操作。"
+}

@@ -1,0 +1,256 @@
+[
+  {
+    "document_id": "DOC-001",
+    "project_id": "PROJECT-DEMO-001",
+    "filename": "inspection_report.pdf",
+    "file_type": "pdf",
+    "size_bytes": 1946,
+    "sha256": "5740c0d4020c37e9b99af2129a8f67d8ab6854f9277f5f8d70b95990fa0de2a1",
+    "parse_status": "PARSED",
+    "verified": false,
+    "warnings": [],
+    "block_count": 2,
+    "blocks": [
+      {
+        "block_id": "DOC-001-B0001",
+        "location": "Page:1",
+        "content": "Synthetic inspection report\nObject: DB-01\nEncryption configuration: enabled\nAlgorithm: SM4",
+        "kind": "page_text"
+      },
+      {
+        "block_id": "DOC-001-B0002",
+        "location": "Page:2",
+        "content": "Object: DB-04\nEncryption configuration: disabled",
+        "kind": "page_text"
+      }
+    ]
+  },
+  {
+    "document_id": "DOC-002",
+    "project_id": "PROJECT-DEMO-001",
+    "filename": "crypto_application_plan.docx",
+    "file_type": "docx",
+    "size_bytes": 36986,
+    "sha256": "da50266ec94603f4ee2361098dff40d03ab9a9c5734efacd83e893033d516508",
+    "parse_status": "PARSED",
+    "verified": false,
+    "warnings": [],
+    "block_count": 18,
+    "blocks": [
+      {
+        "block_id": "DOC-002-B0001",
+        "location": "Paragraph:1",
+        "content": "模拟密码应用方案",
+        "kind": "paragraph"
+      },
+      {
+        "block_id": "DOC-002-B0002",
+        "location": "Paragraph:2",
+        "content": "本文件仅用于PoC工程测试，非实际项目材料。",
+        "kind": "paragraph"
+      },
+      {
+        "block_id": "DOC-002-B0003",
+        "location": "Paragraph:3",
+        "content": "数据库DB-01计划采用SM4实施数据存储加密。",
+        "kind": "paragraph"
+      },
+      {
+        "block_id": "DOC-002-B0004",
+        "location": "Table:1/Row:1/Cell:1",
+        "content": "测评对象",
+        "kind": "table_cell"
+      },
+      {
+        "block_id": "DOC-002-B0005",
+        "location": "Table:1/Row:1/Cell:2",
+        "content": "计划算法",
+        "kind": "table_cell"
+      },
+      {
+        "block_id": "DOC-002-B0006",
+        "location": "Table:1/Row:1/Cell:3",
+        "content": "用途",
+        "kind": "table_cell"
+      },
+      {
+        "block_id": "DOC-002-B0007",
+        "location": "Table:1/Row:2/Cell:1",
+        "content": "DB-01",
+        "kind": "table_cell"
+      },
+      {
+        "block_id": "DOC-002-B0008",
+        "location": "Table:1/Row:2/Cell:2",
+        "content": "SM4",
+        "kind": "table_cell"
+      },
+      {
+        "block_id": "DOC-002-B0009",
+        "location": "Table:1/Row:2/Cell:3",
+        "content": "存储加密",
+        "kind": "table_cell"
+      },
+      {
+        "block_id": "DOC-002-B0010",
+        "location": "Table:1/Row:3/Cell:1",
+        "content": "DB-02",
+        "kind": "table_cell"
+      },
+      {
+        "block_id": "DOC-002-B0011",
+        "location": "Table:1/Row:3/Cell:2",
+        "content": "SM4",
+        "kind": "table_cell"
+      },
+      {
+        "block_id": "DOC-002-B0012",
+        "location": "Table:1/Row:3/Cell:3",
+        "content": "存储加密",
+        "kind": "table_cell"
+      },
+      {
+        "block_id": "DOC-002-B0013",
+        "location": "Table:1/Row:4/Cell:1",
+        "content": "DB-03",
+        "kind": "table_cell"
+      },
+      {
+        "block_id": "DOC-002-B0014",
+        "location": "Table:1/Row:4/Cell:2",
+        "content": "SM4",
+        "kind": "table_cell"
+      },
+      {
+        "block_id": "DOC-002-B0015",
+        "location": "Table:1/Row:4/Cell:3",
+        "content": "存储加密",
+        "kind": "table_cell"
+      },
+      {
+        "block_id": "DOC-002-B0016",
+        "location": "Table:1/Row:5/Cell:1",
+        "content": "DB-04",
+        "kind": "table_cell"
+      },
+      {
+        "block_id": "DOC-002-B0017",
+        "location": "Table:1/Row:5/Cell:2",
+        "content": "SM4",
+        "kind": "table_cell"
+      },
+      {
+        "block_id": "DOC-002-B0018",
+        "location": "Table:1/Row:5/Cell:3",
+        "content": "存储加密",
+        "kind": "table_cell"
+      }
+    ]
+  },
+  {
+    "document_id": "DOC-003",
+    "project_id": "PROJECT-DEMO-001",
+    "filename": "database_config.xlsx",
+    "file_type": "xlsx",
+    "size_bytes": 4961,
+    "sha256": "3a4853368393fec0a50a8b0f601808fd9863e6de557237084e946ace67922fc8",
+    "parse_status": "PARSED_WITH_WARNINGS",
+    "verified": false,
+    "warnings": [
+      "Formula not evaluated: Sheet:Database!D2"
+    ],
+    "block_count": 15,
+    "blocks": [
+      {
+        "block_id": "DOC-003-B0001",
+        "location": "Sheet:Database!A1",
+        "content": "object_id",
+        "kind": "cell"
+      },
+      {
+        "block_id": "DOC-003-B0002",
+        "location": "Sheet:Database!B1",
+        "content": "encryption_enabled",
+        "kind": "cell"
+      },
+      {
+        "block_id": "DOC-003-B0003",
+        "location": "Sheet:Database!C1",
+        "content": "algorithm",
+        "kind": "cell"
+      },
+      {
+        "block_id": "DOC-003-B0004",
+        "location": "Sheet:Database!A2",
+        "content": "DB-01",
+        "kind": "cell"
+      },
+      {
+        "block_id": "DOC-003-B0005",
+        "location": "Sheet:Database!B2",
+        "content": "True",
+        "kind": "cell"
+      },
+      {
+        "block_id": "DOC-003-B0006",
+        "location": "Sheet:Database!C2",
+        "content": "SM4",
+        "kind": "cell"
+      },
+      {
+        "block_id": "DOC-003-B0007",
+        "location": "Sheet:Database!D2",
+        "content": "=1+1",
+        "kind": "formula"
+      },
+      {
+        "block_id": "DOC-003-B0008",
+        "location": "Sheet:Database!A3",
+        "content": "DB-02",
+        "kind": "cell"
+      },
+      {
+        "block_id": "DOC-003-B0009",
+        "location": "Sheet:Database!B3",
+        "content": "True",
+        "kind": "cell"
+      },
+      {
+        "block_id": "DOC-003-B0010",
+        "location": "Sheet:Database!C3",
+        "content": "SM4",
+        "kind": "cell"
+      },
+      {
+        "block_id": "DOC-003-B0011",
+        "location": "Sheet:Database!A4",
+        "content": "DB-03",
+        "kind": "cell"
+      },
+      {
+        "block_id": "DOC-003-B0012",
+        "location": "Sheet:Database!B4",
+        "content": "True",
+        "kind": "cell"
+      },
+      {
+        "block_id": "DOC-003-B0013",
+        "location": "Sheet:Database!C4",
+        "content": "SM4",
+        "kind": "cell"
+      },
+      {
+        "block_id": "DOC-003-B0014",
+        "location": "Sheet:Database!A5",
+        "content": "DB-04",
+        "kind": "cell"
+      },
+      {
+        "block_id": "DOC-003-B0015",
+        "location": "Sheet:Database!B5",
+        "content": "False",
+        "kind": "cell"
+      }
+    ]
+  }
+]

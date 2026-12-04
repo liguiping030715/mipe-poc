@@ -1,0 +1,22 @@
+{
+  "id": "dpo_0001",
+  "prompt": [
+    {
+      "role": "user",
+      "content": "SM4属于什么类型的密码算法？"
+    }
+  ],
+  "chosen": [
+    {
+      "role": "assistant",
+      "content": "SM4属于分组密码算法。"
+    }
+  ],
+  "rejected": [
+    {
+      "role": "assistant",
+      "content": "SM4属于公钥密码算法。"
+    }
+  ],
+  "source_id": "knowledge_001"
+}

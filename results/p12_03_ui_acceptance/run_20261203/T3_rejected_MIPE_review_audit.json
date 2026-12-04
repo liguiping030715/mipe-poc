@@ -1,0 +1,122 @@
+{
+  "project_id": "PROJECT-DEMO-001",
+  "snapshot_id": "bf6d4619df3547f4a802c45d27837222bfc85da2b9839ae75527fa86225640b8",
+  "batch_id": 3,
+  "extraction_mode": "M3+RAG",
+  "review_view": {
+    "snapshot_id": "bf6d4619df3547f4a802c45d27837222bfc85da2b9839ae75527fa86225640b8",
+    "project_id": "PROJECT-DEMO-001",
+    "batch_id": 3,
+    "allowed_objects": [
+      "DB-01",
+      "DB-02",
+      "DB-03",
+      "DB-04"
+    ],
+    "queues": {
+      "ordinary_review": [],
+      "priority_review": [
+        {
+          "project_id": "PROJECT-DEMO-001",
+          "object_id": "DB-01",
+          "field": "encryption_enabled",
+          "rule_values": [],
+          "model_values": [
+            true
+          ],
+          "proposals": [
+            {
+              "method": "MODEL",
+              "candidate": {
+                "project_id": "PROJECT-DEMO-001",
+                "document_id": "UPLOAD-001",
+                "filename": "N07.docx",
+                "file_sha256": "a750650426130aaa85eba0d7c4c749f23b20566370025b67041087714b777df7",
+                "object_id": "DB-01",
+                "field": "encryption_enabled",
+                "value": true,
+                "semantic_type": "INSPECTION_DECLARATION",
+                "source_blocks": [
+                  {
+                    "block_id": "UPLOAD-001-B0001",
+                    "location": "Paragraph:1",
+                    "content": "项目拟于下一阶段为DB-01部署数据库透明加密组件。现阶段实际配置情况尚未核实。"
+                  }
+                ],
+                "verified": false,
+                "extraction_method": "M3_SEMANTIC_V1",
+                "candidate_id": "d197edb04d0910ed47ebe9c975ee8f903bcdaefe896a638de85e1146e96b70ba"
+              }
+            }
+          ],
+          "verified": false,
+          "value": true,
+          "requires_resolution": false,
+          "status": "PRIORITY_REVIEW",
+          "queue": "priority_review",
+          "group_id": "34462b8c76c4c6d6099b8a7188d3033144beb175be5e769a50899fd54f833386"
+        }
+      ],
+      "evidence_conflicts": [],
+      "model_disagreements": []
+    },
+    "excluded_observations": [],
+    "mode": "synthetic_demo_only",
+    "production_enabled": false
+  },
+  "decisions": [
+    {
+      "project_id": "PROJECT-DEMO-001",
+      "snapshot_id": "bf6d4619df3547f4a802c45d27837222bfc85da2b9839ae75527fa86225640b8",
+      "group_id": "34462b8c76c4c6d6099b8a7188d3033144beb175be5e769a50899fd54f833386",
+      "reviewer_id": "DEMO-REVIEWER",
+      "decision": "REJECT",
+      "reason": "建设计划不能证明当前实际加密状态。P12-03模拟验收：拒绝将该候选作为已核验事实。",
+      "confirmed": true,
+      "candidate_id": null
+    }
+  ],
+  "review_records": [
+    {
+      "snapshot_id": "bf6d4619df3547f4a802c45d27837222bfc85da2b9839ae75527fa86225640b8",
+      "group_id": "34462b8c76c4c6d6099b8a7188d3033144beb175be5e769a50899fd54f833386",
+      "project_id": "PROJECT-DEMO-001",
+      "object_id": "DB-01",
+      "field": "encryption_enabled",
+      "queue": "priority_review",
+      "decision": "REJECT",
+      "reason": "建设计划不能证明当前实际加密状态。P12-03模拟验收：拒绝将该候选作为已核验事实。",
+      "reviewer_id": "DEMO-REVIEWER",
+      "selected_candidate_id": null,
+      "candidate_dispositions": {
+        "d197edb04d0910ed47ebe9c975ee8f903bcdaefe896a638de85e1146e96b70ba": "REJECTED"
+      }
+    }
+  ],
+  "review_events": [
+    {
+      "time_utc": "2026-12-03T02:20:45.758261+00:00",
+      "decision": {
+        "project_id": "PROJECT-DEMO-001",
+        "snapshot_id": "bf6d4619df3547f4a802c45d27837222bfc85da2b9839ae75527fa86225640b8",
+        "group_id": "34462b8c76c4c6d6099b8a7188d3033144beb175be5e769a50899fd54f833386",
+        "reviewer_id": "DEMO-REVIEWER",
+        "decision": "REJECT",
+        "reason": "建设计划不能证明当前实际加密状态。P12-03模拟验收：拒绝将该候选作为已核验事实。",
+        "confirmed": true,
+        "candidate_id": null
+      }
+    }
+  ],
+  "verified_facts": [],
+  "diagnostics": [
+    {
+      "document_id": "UPLOAD-001",
+      "status": "MODEL_CANDIDATES_PENDING",
+      "raw_output": "{\n  \"facts\": [\n    {\n      \"object_id\": \"DB-01\",\n      \"value\": true,\n      \"source_refs\": [\"B1\"]\n    }\n  ]\n}",
+      "contract_status": "PASS",
+      "contract_error": null
+    }
+  ],
+  "production_enabled": false
+}

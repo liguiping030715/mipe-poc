@@ -1,0 +1,133 @@
+Browser tab: 1, Title: "MIPE 商用密码辅助评估", URL: "http://localhost:8501/".
+0 AXWebArea MIPE 商用密码辅助评估, URL: localhost:8501/
+	1 container
+		4 container
+			5 link Description: Skip to main content, Value: localhost:8501/#stMain
+			6 container Description: Sidebar, ID: stSidebar
+				7 container
+					8 heading MIPE, Value: 1
+						9 text MIPE
+					10 text 商用密码应用安全性辅助评估
+					11 text 模拟项目 · 本地单用户PoC
+					12 Description: 业务功能, ID: react-aria2634024872-:r5:
+						13 container
+							14 radio button (settable, integer) Description: 项目概览, Value: 0
+							15 text 项目概览
+						16 container
+							17 radio button (settable, integer) Description: 密评知识问答, Value: 0
+							18 text 密评知识问答
+						19 container
+							20 radio button (settable, integer) Description: 证据辅助核查, Value: 0
+							21 text 证据辅助核查
+						22 container
+							23 radio button (settable, integer) Description: 缺陷辅助判定, Value: 0
+							24 text 缺陷辅助判定
+						25 container
+							26 radio button (settable, integer) Description: 报告辅助生成, Value: 1
+							27 text 报告辅助生成
+					28 text 项目编号
+					29 text PROJECT-DEMO-001
+					30 text 模型：Qwen3-0.6B M3
+					31 text 知识库：PostgreSQL 18.6
+					32 text 向量检索：pgvector 0.8.1
+					33 text 混合检索：BM25 + BGE + RRF
+					34 button 清空当前证据
+						35 text 清空当前证据
+			36 container
+				37 button Deploy
+				38 pop up button (collapsed) Description: Main menu, Secondary Actions: Expand
+			39 container stMain
+				40 heading 商用密码应用安全性辅助评估系统, Value: 1, ID: 3a72edd7
+					41 text 商用密码应用安全性辅助评估系统
+					42 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#3a72edd7
+				43 text 本系统仅用于模拟工程验证。知识、规则及审核记录不构成正式密评依据。请勿上传未经授权的实际项目材料。
+				44 heading 辅助评估报告, Value: 3, ID: 2948e3c6
+					45 text 辅助评估报告
+					46 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#2948e3c6
+				48 container
+					49 heading 模拟商用密码应用安全性辅助评估, Value: 1, ID: 4c4ecb32
+						50 text 模拟商用密码应用安全性辅助评估
+						51 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#4c4ecb32
+					52 text 仅用于PoC技术验证，不得作为正式密评报告。
+					53 heading 一、测评信息, Value: 2, ID: 91de8ba4
+						54 text 一、测评信息
+						55 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#91de8ba4
+					56 content list
+						57 container
+							58 AXListMarker • 
+							59 text 项目：PROJECT-DEMO-001
+						60 container
+							61 AXListMarker • 
+							62 text 测评项：重要数据存储保密性核查
+						63 container
+							64 AXListMarker • 
+							65 text 知识编号：MIPE-DEMO-001
+						66 container
+							67 AXListMarker • 
+							68 text 知识版本：0.1.0
+						69 container
+							70 AXListMarker • 
+							71 text 正式标准条款：尚未核实
+					72 heading 二、辅助判定结果, Value: 2, ID: 91204ca4
+						73 text 二、辅助判定结果
+						74 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#91204ca4
+					75 text 证据不足
+					76 content list
+						77 container
+							78 AXListMarker • 
+							79 text 符合：0个对象
+						80 container
+							81 AXListMarker • 
+							82 text 不符合：0个对象
+						83 container
+							84 AXListMarker • 
+							85 text 证据不足：4个对象
+						86 container
+							87 AXListMarker • 
+							88 text 不适用：0个对象
+					89 heading 三、已确认问题（模拟审批）, Value: 2, ID: 1d574221
+						90 text 三、已确认问题（模拟审批）
+						91 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#1d574221
+					92 text 当前没有已确认问题。
+					93 heading 四、待核查事项, Value: 2, ID: 419baa9a
+						94 text 四、待核查事项
+						95 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#419baa9a
+					96 content list
+						97 container
+							98 AXListMarker • 
+							99 text P1 DB-01：算法及使用方式、密钥管理
+						100 container
+							101 AXListMarker • 
+							102 text P2 DB-02：算法及使用方式、密钥管理
+						103 container
+							104 AXListMarker • 
+							105 text P3 DB-03：算法及使用方式、密钥管理
+						106 container
+							107 AXListMarker • 
+							108 text P4 DB-04：存储加密配置、算法及使用方式、密钥管理
+					109 heading 五、整改及补充核查建议, Value: 2, ID: dccb5e16
+						110 text 五、整改及补充核查建议
+						111 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#dccb5e16
+					112 content list
+						113 container
+							114 AXListMarker • 
+							115 text DB-01：补充算法及使用方式、密钥管理相关核查记录。
+						116 container
+							117 AXListMarker • 
+							118 text DB-02：补充算法及使用方式、密钥管理相关核查记录。
+						119 container
+							120 AXListMarker • 
+							121 text DB-03：补充算法及使用方式、密钥管理相关核查记录。
+						122 container
+							123 AXListMarker • 
+							124 text DB-04：补充存储加密配置、算法及使用方式、密钥管理相关核查记录。
+					125 heading 六、审核说明, Value: 2, ID: 8e6a1976
+						126 text 六、审核说明
+						127 link (opacity: 0) Description: Link to heading, Value: localhost:8501/#8e6a1976
+					128 text 本报告中的判定状态和事实来自确定性规则引擎及模拟审批记录。 模型草稿须另行审核，不得直接替代正式测评结论。
+				129 button 下载辅助评估报告
+					130 text 下载辅助评估报告
+				131 button 下载结构化判定结果
+					132 text 下载结构化判定结果
+
+The focused UI element is 131 button 下载结构化判定结果

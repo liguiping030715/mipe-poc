@@ -1,0 +1,94 @@
+{
+  "document_id": "UPLOAD-001",
+  "project_id": "PROJECT-DEMO-001",
+  "filename": "new_database_config.xlsx",
+  "file_type": "xlsx",
+  "size_bytes": 4378,
+  "sha256": "6dd4be13fc904a9074c8fd92520ecace0c2fe349e889a80ded70ce1b0f38dc58",
+  "parse_status": "PARSED_WITH_WARNINGS",
+  "verified": false,
+  "warnings": [
+    "Worksheet dimensions inferred while reading: Database"
+  ],
+  "block_count": 13,
+  "blocks": [
+    {
+      "block_id": "UPLOAD-001-B0001",
+      "location": "Sheet:Database!A1",
+      "content": "object_id",
+      "kind": "cell"
+    },
+    {
+      "block_id": "UPLOAD-001-B0002",
+      "location": "Sheet:Database!B1",
+      "content": "encryption_enabled",
+      "kind": "cell"
+    },
+    {
+      "block_id": "UPLOAD-001-B0003",
+      "location": "Sheet:Database!C1",
+      "content": "algorithm",
+      "kind": "cell"
+    },
+    {
+      "block_id": "UPLOAD-001-B0004",
+      "location": "Sheet:Database!A2",
+      "content": "DB-01",
+      "kind": "cell"
+    },
+    {
+      "block_id": "UPLOAD-001-B0005",
+      "location": "Sheet:Database!B2",
+      "content": "True",
+      "kind": "cell"
+    },
+    {
+      "block_id": "UPLOAD-001-B0006",
+      "location": "Sheet:Database!C2",
+      "content": "SM4",
+      "kind": "cell"
+    },
+    {
+      "block_id": "UPLOAD-001-B0007",
+      "location": "Sheet:Database!A3",
+      "content": "DB-02",
+      "kind": "cell"
+    },
+    {
+      "block_id": "UPLOAD-001-B0008",
+      "location": "Sheet:Database!B3",
+      "content": "False",
+      "kind": "cell"
+    },
+    {
+      "block_id": "UPLOAD-001-B0009",
+      "location": "Sheet:Database!A4",
+      "content": "DB-03",
+      "kind": "cell"
+    },
+    {
+      "block_id": "UPLOAD-001-B0010",
+      "location": "Sheet:Database!B4",
+      "content": "False",
+      "kind": "cell"
+    },
+    {
+      "block_id": "UPLOAD-001-B0011",
+      "location": "Sheet:Database!A5",
+      "content": "DB-04",
+      "kind": "cell"
+    },
+    {
+      "block_id": "UPLOAD-001-B0012",
+      "location": "Sheet:Database!B5",
+      "content": "True",
+      "kind": "cell"
+    },
+    {
+      "block_id": "UPLOAD-001-B0013",
+      "location": "Sheet:Database!C5",
+      "content": "AES",
+      "kind": "cell"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "experiment": "P3",
+  "model_name": "M3",
+  "model_path": "models/merged/M3",
+  "dataset": "data/eval/smoke_test.jsonl",
+  "dataset_sha256": "dfcddb62e78f8c1b89ee5b434c8796b70a92b844ebf8afc0c5efb295b54a78ac",
+  "total_questions": 4,
+  "correct_questions": 3,
+  "valid_answers": 4,
+  "accuracy": 0.75,
+  "format_compliance": 1.0,
+  "peak_allocated_mib": 1153.14,
+  "results": [
+    {
+      "id": "eval_001",
+      "question": "数字签名是否天然提供数据保密性？",
+      "expected": "B",
+      "prediction": "B",
+      "raw_response": "B",
+      "format_valid": true,
+      "correct": true,
+      "seconds": 0.7954
+    },
+    {
+      "id": "eval_002",
+      "question": "密码学安全随机数能否使用固定常量替代？",
+      "expected": "A",
+      "prediction": "B",
+      "raw_response": "B",
+      "format_valid": true,
+      "correct": false,
+      "seconds": 0.0895
+    },
+    {
+      "id": "eval_003",
+      "question": "编码与加密是否属于完全相同的操作？",
+      "expected": "B",
+      "prediction": "B",
+      "raw_response": "B",
+      "format_valid": true,
+      "correct": true,
+      "seconds": 0.0978
+    },
+    {
+      "id": "eval_004",
+      "question": "数字证书是否可以用于建立身份与公钥之间的关联？",
+      "expected": "A",
+      "prediction": "A",
+      "raw_response": "A",
+      "format_valid": true,
+      "correct": true,
+      "seconds": 0.0722
+    }
+  ],
+  "status": "PASS"
+}

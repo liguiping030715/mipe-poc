@@ -1,0 +1,85 @@
+{
+  "experiment": "P11-09B",
+  "dataset": "real-jiakai/chinese-squadv2",
+  "revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+  "license": "CC-BY-SA-4.0",
+  "inspection_only": true,
+  "splits": [
+    {
+      "split": "train",
+      "source_file": "data/train-00000-of-00001.parquet",
+      "source_file_sha256": "c575af699c291d3dedd57b41f349836389d31f6869c47e72040f9a8f8fdae9b7",
+      "file_size_bytes": 38503943,
+      "rows_in_metadata": 130162,
+      "rows_scanned": 130162,
+      "fields": [
+        "id",
+        "title",
+        "context",
+        "question",
+        "answers",
+        "title_en",
+        "context_en",
+        "question_en",
+        "answers_en",
+        "is_impossible",
+        "translation_source"
+      ],
+      "valid_label_counts": {
+        "ANSWERABLE": 86664,
+        "UNANSWERABLE": 43498
+      },
+      "invalid_row_counts": {},
+      "duplicate_ids": 0,
+      "sample_count": 60,
+      "sample_path": "data/raw/public_audit/squad_samples/train_audit.json",
+      "sample_sha256": "c561ae952ba0b1ac8bb41095d3a5401394c8a5e3549ddbbb8494991d893ea94e"
+    },
+    {
+      "split": "validation",
+      "source_file": "data/validation-00000-of-00001.parquet",
+      "source_file_sha256": "c74c4f811ba6f4e40a69424e40d070bf4773e26f5a006a64993a61aae4984abc",
+      "file_size_bytes": 2206673,
+      "rows_in_metadata": 11856,
+      "rows_scanned": 11856,
+      "fields": [
+        "id",
+        "title",
+        "context",
+        "question",
+        "answers",
+        "title_en",
+        "context_en",
+        "question_en",
+        "answers_en",
+        "is_impossible",
+        "translation_source"
+      ],
+      "valid_label_counts": {
+        "ANSWERABLE": 5911,
+        "UNANSWERABLE": 5945
+      },
+      "invalid_row_counts": {},
+      "duplicate_ids": 0,
+      "sample_count": 20,
+      "sample_path": "data/raw/public_audit/squad_samples/validation_audit.json",
+      "sample_sha256": "15a8c28a325153afc4f07f56753922950e2347a7274dbdeeefcfa34f2778e2eb"
+    }
+  ],
+  "sample_count": 80,
+  "sample_label_counts": {
+    "UNANSWERABLE": 40,
+    "ANSWERABLE": 40
+  },
+  "invalid_rows": 0,
+  "duplicate_ids": 0,
+  "cross_split_id_overlap": 0,
+  "cross_split_context_overlap": 0,
+  "cross_split_title_overlap": 0,
+  "structural_audit": "PASS",
+  "semantic_audit": "PENDING",
+  "license_review": "REVIEW_REQUIRED",
+  "training_enabled": false,
+  "commercial_use_approved": false,
+  "status": "INSPECTION_COMPLETED"
+}

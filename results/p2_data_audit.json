@@ -1,0 +1,10 @@
+{
+  "experiment": "P2-02",
+  "file_integrity": "PASS",
+  "schema_validation": "PASS",
+  "source_id_isolation": "PASS",
+  "exact_question_overlap": "NONE",
+  "semantic_overlap_review": "NOT_PERFORMED",
+  "expert_review": "NOT_PERFORMED",
+  "status": "PASS"
+}

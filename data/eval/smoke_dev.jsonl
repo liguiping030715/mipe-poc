@@ -1,0 +1,2 @@
+{"id": "dev_001", "question": "公开密钥是否必须作为秘密信息保存？", "choices": {"A": "是", "B": "否"}, "answer": "B", "category": "密钥管理", "source_id": "dev_knowledge_001"}
+{"id": "dev_002", "question": "撤销的数字证书是否仍应被无条件信任？", "choices": {"A": "是", "B": "否"}, "answer": "B", "category": "数字证书", "source_id": "dev_knowledge_002"}

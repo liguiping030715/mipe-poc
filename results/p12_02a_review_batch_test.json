@@ -1,0 +1,74 @@
+{
+  "experiment": "P12-02A",
+  "tests": [
+    {
+      "test": "T01 Real text rule enters ordinary queue",
+      "passed": true
+    },
+    {
+      "test": "T02 Enhanced spreadsheet rule enters ordinary queue",
+      "passed": true
+    },
+    {
+      "test": "T03 Plan does not become rule fact",
+      "passed": true
+    },
+    {
+      "test": "T04 Model disabled by default",
+      "passed": true
+    },
+    {
+      "test": "T05 No approval on extraction",
+      "passed": true
+    },
+    {
+      "test": "T06 Rule and model disagreement retained",
+      "passed": true
+    },
+    {
+      "test": "T07 Wrong plan remains priority review",
+      "passed": true
+    },
+    {
+      "test": "T08 No model invocation for spreadsheet",
+      "passed": true
+    },
+    {
+      "test": "T09 No decisions means no facts",
+      "passed": true
+    },
+    {
+      "test": "T10 Bad model references quarantined",
+      "passed": true
+    },
+    {
+      "test": "T11 Rules survive invalid model candidates",
+      "passed": true
+    },
+    {
+      "test": "T12 Invalid JSON result retained without facts",
+      "passed": true
+    },
+    {
+      "test": "T13 Inference failure preserves rule path",
+      "passed": true
+    },
+    {
+      "test": "T14 Modified raw file fails closed",
+      "passed": true
+    },
+    {
+      "test": "T15 Repeatable extraction snapshot",
+      "passed": true
+    },
+    {
+      "test": "T16 New batch invalidates snapshot",
+      "passed": true
+    }
+  ],
+  "passed_tests": 16,
+  "total_tests": 16,
+  "automatic_approval": false,
+  "model_inference": "INJECTED_TEST_OUTPUTS_ONLY",
+  "status": "PASS"
+}

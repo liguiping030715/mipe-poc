@@ -1,0 +1,1308 @@
+{
+  "experiment": "P11-09A",
+  "created_at": "2026-12-03T01:35:13.840148+00:00",
+  "purpose": "public_dataset_admission_audit",
+  "huggingface_datasets": [
+    {
+      "repo_id": "zjunlp/InstructIE",
+      "task": "structured_information_extraction",
+      "expected_fields": [
+        "id",
+        "text",
+        "relation"
+      ],
+      "candidate_use": "SFT",
+      "revision": "acb7a51a789e090f8fe02f6177c2c892c7acb71b",
+      "gated": false,
+      "private": false,
+      "license_metadata": null,
+      "license_review_status": "LICENSE_UNCLEAR",
+      "repository_access": "PASS",
+      "files": [
+        {
+          "filename": ".DS_Store",
+          "size_bytes": 6148
+        },
+        {
+          "filename": ".gitattributes",
+          "size_bytes": 2834
+        },
+        {
+          "filename": "README.md",
+          "size_bytes": 4910
+        },
+        {
+          "filename": "README_ZH.md",
+          "size_bytes": 4951
+        },
+        {
+          "filename": "schema_en.json",
+          "size_bytes": 10465
+        },
+        {
+          "filename": "schema_zh.json",
+          "size_bytes": 8902
+        },
+        {
+          "filename": "test_en.json",
+          "size_bytes": 1364927
+        },
+        {
+          "filename": "test_zh.json",
+          "size_bytes": 620472
+        },
+        {
+          "filename": "train_en.json",
+          "size_bytes": 462993325
+        },
+        {
+          "filename": "train_zh.json",
+          "size_bytes": 400633488
+        },
+        {
+          "filename": "valid_en.json",
+          "size_bytes": 951685
+        },
+        {
+          "filename": "valid_zh.json",
+          "size_bytes": 624008
+        }
+      ],
+      "file_count": 12,
+      "readme_path": "data/raw/public_audit/zjunlp__InstructIE/README.md",
+      "readme_sha256": "8c596dac7b1fda058454245c1576eeecab7e13f2044b4821a59eddff24695360",
+      "training_data_downloaded": false,
+      "training_enabled": false,
+      "commercial_use_approved": false
+    },
+    {
+      "repo_id": "real-jiakai/chinese-squadv2",
+      "task": "answerability_and_reading",
+      "expected_fields": [
+        "id",
+        "context",
+        "question",
+        "answers",
+        "is_impossible"
+      ],
+      "candidate_use": "SFT_DPO",
+      "revision": "5ba5df5f19fe63b5a779a17494b51d6a92c4f54b",
+      "gated": false,
+      "private": false,
+      "license_metadata": [
+        "cc-by-sa-4.0"
+      ],
+      "license_review_status": "SHAREALIKE_REVIEW_REQUIRED",
+      "repository_access": "PASS",
+      "files": [
+        {
+          "filename": ".gitattributes",
+          "size_bytes": 2479
+        },
+        {
+          "filename": "README.md",
+          "size_bytes": 11637
+        },
+        {
+          "filename": "README_zh.md",
+          "size_bytes": 9547
+        },
+        {
+          "filename": "corrections/train.jsonl",
+          "size_bytes": 19696155
+        },
+        {
+          "filename": "corrections/unrecovered_train.jsonl",
+          "size_bytes": 21572
+        },
+        {
+          "filename": "corrections/unrecovered_validation.jsonl",
+          "size_bytes": 2330
+        },
+        {
+          "filename": "corrections/validation.jsonl",
+          "size_bytes": 2283810
+        },
+        {
+          "filename": "data/train-00000-of-00001.parquet",
+          "size_bytes": 38503943
+        },
+        {
+          "filename": "data/validation-00000-of-00001.parquet",
+          "size_bytes": 2206673
+        },
+        {
+          "filename": "dataset_info.json",
+          "size_bytes": 1780
+        }
+      ],
+      "file_count": 10,
+      "readme_path": "data/raw/public_audit/real-jiakai__chinese-squadv2/README.md",
+      "readme_sha256": "51dbce1e3874bc6125605e3d6865d4e8cd92e8432d763130ef74c08ceb424b8e",
+      "training_data_downloaded": false,
+      "training_enabled": false,
+      "commercial_use_approved": false
+    },
+    {
+      "repo_id": "zjunlp/iepile",
+      "task": "information_extraction",
+      "expected_fields": [],
+      "candidate_use": "RESTRICTED",
+      "revision": "a58f687a982153431a96fa82472ad6a402e70820",
+      "gated": false,
+      "private": false,
+      "license_metadata": "cc-by-nc-sa-4.0",
+      "license_review_status": "NONCOMMERCIAL_RESTRICTED",
+      "repository_access": "PASS",
+      "files": [
+        {
+          "filename": ".gitattributes",
+          "size_bytes": 2467
+        },
+        {
+          "filename": "IE-en/EE/.DS_Store",
+          "size_bytes": 6148
+        },
+        {
+          "filename": "IE-en/EE/CASIE/dev.json",
+          "size_bytes": 390860
+        },
+        {
+          "filename": "IE-en/EE/CASIE/schema.json",
+          "size_bytes": 1383
+        },
+        {
+          "filename": "IE-en/EE/CASIE/test.json",
+          "size_bytes": 786653
+        },
+        {
+          "filename": "IE-en/EE/CASIE/train.json",
+          "size_bytes": 1953241
+        },
+        {
+          "filename": "IE-en/EE/CrudeOilNews/dev.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/EE/CrudeOilNews/schema.json",
+          "size_bytes": 2575
+        },
+        {
+          "filename": "IE-en/EE/CrudeOilNews/test.json",
+          "size_bytes": 304943
+        },
+        {
+          "filename": "IE-en/EE/CrudeOilNews/train.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/EE/PHEE/dev.json",
+          "size_bytes": 703886
+        },
+        {
+          "filename": "IE-en/EE/PHEE/schema.json",
+          "size_bytes": 973
+        },
+        {
+          "filename": "IE-en/EE/PHEE/test.json",
+          "size_bytes": 710021
+        },
+        {
+          "filename": "IE-en/EE/PHEE/train.json",
+          "size_bytes": 2092694
+        },
+        {
+          "filename": "IE-en/EE/RAMS/artifactexistence/schema.json",
+          "size_bytes": 202
+        },
+        {
+          "filename": "IE-en/EE/RAMS/artifactexistence/test.json",
+          "size_bytes": 33695
+        },
+        {
+          "filename": "IE-en/EE/RAMS/conflict/schema.json",
+          "size_bytes": 1479
+        },
+        {
+          "filename": "IE-en/EE/RAMS/conflict/test.json",
+          "size_bytes": 75227
+        },
+        {
+          "filename": "IE-en/EE/RAMS/contact/schema.json",
+          "size_bytes": 2942
+        },
+        {
+          "filename": "IE-en/EE/RAMS/contact/test.json",
+          "size_bytes": 160959
+        },
+        {
+          "filename": "IE-en/EE/RAMS/disaster/schema.json",
+          "size_bytes": 300
+        },
+        {
+          "filename": "IE-en/EE/RAMS/disaster/test.json",
+          "size_bytes": 26223
+        },
+        {
+          "filename": "IE-en/EE/RAMS/government/schema.json",
+          "size_bytes": 1288
+        },
+        {
+          "filename": "IE-en/EE/RAMS/government/test.json",
+          "size_bytes": 59037
+        },
+        {
+          "filename": "IE-en/EE/RAMS/inspection/schema.json",
+          "size_bytes": 417
+        },
+        {
+          "filename": "IE-en/EE/RAMS/inspection/test.json",
+          "size_bytes": 31698
+        },
+        {
+          "filename": "IE-en/EE/RAMS/justice/schema.json",
+          "size_bytes": 987
+        },
+        {
+          "filename": "IE-en/EE/RAMS/justice/test.json",
+          "size_bytes": 68010
+        },
+        {
+          "filename": "IE-en/EE/RAMS/life/schema.json",
+          "size_bytes": 552
+        },
+        {
+          "filename": "IE-en/EE/RAMS/life/test.json",
+          "size_bytes": 80396
+        },
+        {
+          "filename": "IE-en/EE/RAMS/manufacture/schema.json",
+          "size_bytes": 449
+        },
+        {
+          "filename": "IE-en/EE/RAMS/manufacture/test.json",
+          "size_bytes": 23111
+        },
+        {
+          "filename": "IE-en/EE/RAMS/movement/schema.json",
+          "size_bytes": 2874
+        },
+        {
+          "filename": "IE-en/EE/RAMS/movement/test.json",
+          "size_bytes": 115703
+        },
+        {
+          "filename": "IE-en/EE/RAMS/personnel/schema.json",
+          "size_bytes": 488
+        },
+        {
+          "filename": "IE-en/EE/RAMS/personnel/test.json",
+          "size_bytes": 42477
+        },
+        {
+          "filename": "IE-en/EE/RAMS/transaction/schema.json",
+          "size_bytes": 1796
+        },
+        {
+          "filename": "IE-en/EE/RAMS/transaction/test.json",
+          "size_bytes": 131792
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/ArtifactExistence/schema.json",
+          "size_bytes": 479
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/ArtifactExistence/test.json",
+          "size_bytes": 17519
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/Cognitive/schema.json",
+          "size_bytes": 349
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/Cognitive/test.json",
+          "size_bytes": 18363
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/Conflict/schema.json",
+          "size_bytes": 340
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/Conflict/test.json",
+          "size_bytes": 163619
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/Contact/schema.json",
+          "size_bytes": 427
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/Contact/test.json",
+          "size_bytes": 114011
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/Control/schema.json",
+          "size_bytes": 91
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/Control/test.json",
+          "size_bytes": 2164
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/GenericCrime/schema.json",
+          "size_bytes": 107
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/GenericCrime/test.json",
+          "size_bytes": 4409
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/Justice/schema.json",
+          "size_bytes": 500
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/Justice/test.json",
+          "size_bytes": 48578
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/Life/schema.json",
+          "size_bytes": 159
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/Life/test.json",
+          "size_bytes": 117990
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/Medical/schema.json",
+          "size_bytes": 81
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/Medical/test.json",
+          "size_bytes": 4096
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/Movement/schema.json",
+          "size_bytes": 302
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/Movement/test.json",
+          "size_bytes": 12642
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/Personnel/schema.json",
+          "size_bytes": 105
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/Personnel/test.json",
+          "size_bytes": 2024
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/Transaction/schema.json",
+          "size_bytes": 153
+        },
+        {
+          "filename": "IE-en/EE/WikiEvents/Transaction/test.json",
+          "size_bytes": 22108
+        },
+        {
+          "filename": "IE-en/NER/.DS_Store",
+          "size_bytes": 6148
+        },
+        {
+          "filename": "IE-en/NER/AnatEM/dev.json",
+          "size_bytes": 566613
+        },
+        {
+          "filename": "IE-en/NER/AnatEM/schema.json",
+          "size_bytes": 18
+        },
+        {
+          "filename": "IE-en/NER/AnatEM/test.json",
+          "size_bytes": 1043436
+        },
+        {
+          "filename": "IE-en/NER/AnatEM/train.json",
+          "size_bytes": 1586891
+        },
+        {
+          "filename": "IE-en/NER/CoNLL2003/dev.json",
+          "size_bytes": 792320
+        },
+        {
+          "filename": "IE-en/NER/CoNLL2003/schema.json",
+          "size_bytes": 53
+        },
+        {
+          "filename": "IE-en/NER/CoNLL2003/test.json",
+          "size_bytes": 744289
+        },
+        {
+          "filename": "IE-en/NER/CoNLL2003/train.json",
+          "size_bytes": 3097504
+        },
+        {
+          "filename": "IE-en/NER/CrossNER_AI/dev.json",
+          "size_bytes": 195903
+        },
+        {
+          "filename": "IE-en/NER/CrossNER_AI/schema.json",
+          "size_bytes": 178
+        },
+        {
+          "filename": "IE-en/NER/CrossNER_AI/test.json",
+          "size_bytes": 229233
+        },
+        {
+          "filename": "IE-en/NER/CrossNER_AI/train.json",
+          "size_bytes": 67080
+        },
+        {
+          "filename": "IE-en/NER/CrossNER_literature/dev.json",
+          "size_bytes": 250614
+        },
+        {
+          "filename": "IE-en/NER/CrossNER_literature/schema.json",
+          "size_bytes": 138
+        },
+        {
+          "filename": "IE-en/NER/CrossNER_literature/test.json",
+          "size_bytes": 268817
+        },
+        {
+          "filename": "IE-en/NER/CrossNER_literature/train.json",
+          "size_bytes": 63932
+        },
+        {
+          "filename": "IE-en/NER/CrossNER_music/dev.json",
+          "size_bytes": 293219
+        },
+        {
+          "filename": "IE-en/NER/CrossNER_music/schema.json",
+          "size_bytes": 162
+        },
+        {
+          "filename": "IE-en/NER/CrossNER_music/test.json",
+          "size_bytes": 366503
+        },
+        {
+          "filename": "IE-en/NER/CrossNER_music/train.json",
+          "size_bytes": 66645
+        },
+        {
+          "filename": "IE-en/NER/CrossNER_politics/dev.json",
+          "size_bytes": 451149
+        },
+        {
+          "filename": "IE-en/NER/CrossNER_politics/schema.json",
+          "size_bytes": 118
+        },
+        {
+          "filename": "IE-en/NER/CrossNER_politics/test.json",
+          "size_bytes": 519352
+        },
+        {
+          "filename": "IE-en/NER/CrossNER_politics/train.json",
+          "size_bytes": 157453
+        },
+        {
+          "filename": "IE-en/NER/CrossNER_science/dev.json",
+          "size_bytes": 307339
+        },
+        {
+          "filename": "IE-en/NER/CrossNER_science/schema.json",
+          "size_bytes": 238
+        },
+        {
+          "filename": "IE-en/NER/CrossNER_science/test.json",
+          "size_bytes": 366869
+        },
+        {
+          "filename": "IE-en/NER/CrossNER_science/train.json",
+          "size_bytes": 131498
+        },
+        {
+          "filename": "IE-en/NER/FabNER/dev.json",
+          "size_bytes": 1187967
+        },
+        {
+          "filename": "IE-en/NER/FabNER/schema.json",
+          "size_bytes": 265
+        },
+        {
+          "filename": "IE-en/NER/FabNER/test.json",
+          "size_bytes": 1180692
+        },
+        {
+          "filename": "IE-en/NER/FabNER/train.json",
+          "size_bytes": 5549154
+        },
+        {
+          "filename": "IE-en/NER/FindVehicle/.DS_Store",
+          "size_bytes": 6148
+        },
+        {
+          "filename": "IE-en/NER/FindVehicle/schema.json",
+          "size_bytes": 303
+        },
+        {
+          "filename": "IE-en/NER/FindVehicle/test.json",
+          "size_bytes": 10952891
+        },
+        {
+          "filename": "IE-en/NER/FindVehicle/train.json",
+          "size_bytes": 11401742
+        },
+        {
+          "filename": "IE-en/NER/GENIA_NER/dev.json",
+          "size_bytes": 650272
+        },
+        {
+          "filename": "IE-en/NER/GENIA_NER/schema.json",
+          "size_bytes": 57
+        },
+        {
+          "filename": "IE-en/NER/GENIA_NER/test.json",
+          "size_bytes": 783672
+        },
+        {
+          "filename": "IE-en/NER/GENIA_NER/train.json",
+          "size_bytes": 6393970
+        },
+        {
+          "filename": "IE-en/NER/HarveyNER/dev.json",
+          "size_bytes": 256922
+        },
+        {
+          "filename": "IE-en/NER/HarveyNER/schema.json",
+          "size_bytes": 50
+        },
+        {
+          "filename": "IE-en/NER/HarveyNER/test.json",
+          "size_bytes": 253538
+        },
+        {
+          "filename": "IE-en/NER/HarveyNER/train.json",
+          "size_bytes": 710866
+        },
+        {
+          "filename": "IE-en/NER/MultiNERD/dev.json",
+          "size_bytes": 2679724
+        },
+        {
+          "filename": "IE-en/NER/MultiNERD/schema.json",
+          "size_bytes": 214
+        },
+        {
+          "filename": "IE-en/NER/MultiNERD/test.json",
+          "size_bytes": 2694501
+        },
+        {
+          "filename": "IE-en/NER/MultiNERD/train.json",
+          "size_bytes": 35285520
+        },
+        {
+          "filename": "IE-en/NER/Ontonotes/dev.json",
+          "size_bytes": 1919430
+        },
+        {
+          "filename": "IE-en/NER/Ontonotes/schema.json",
+          "size_bytes": 247
+        },
+        {
+          "filename": "IE-en/NER/Ontonotes/test.json",
+          "size_bytes": 1952711
+        },
+        {
+          "filename": "IE-en/NER/Ontonotes/train.json",
+          "size_bytes": 13958563
+        },
+        {
+          "filename": "IE-en/NER/bc2gm/dev.json",
+          "size_bytes": 705350
+        },
+        {
+          "filename": "IE-en/NER/bc2gm/schema.json",
+          "size_bytes": 15
+        },
+        {
+          "filename": "IE-en/NER/bc2gm/test.json",
+          "size_bytes": 1430450
+        },
+        {
+          "filename": "IE-en/NER/bc2gm/train.json",
+          "size_bytes": 3520742
+        },
+        {
+          "filename": "IE-en/NER/bc4chemd/dev.json",
+          "size_bytes": 8411681
+        },
+        {
+          "filename": "IE-en/NER/bc4chemd/schema.json",
+          "size_bytes": 19
+        },
+        {
+          "filename": "IE-en/NER/bc4chemd/test.json",
+          "size_bytes": 7244906
+        },
+        {
+          "filename": "IE-en/NER/bc4chemd/train.json",
+          "size_bytes": 8428968
+        },
+        {
+          "filename": "IE-en/NER/bc5cdr/dev.json",
+          "size_bytes": 1539808
+        },
+        {
+          "filename": "IE-en/NER/bc5cdr/schema.json",
+          "size_bytes": 30
+        },
+        {
+          "filename": "IE-en/NER/bc5cdr/test.json",
+          "size_bytes": 1595708
+        },
+        {
+          "filename": "IE-en/NER/bc5cdr/train.json",
+          "size_bytes": 1533754
+        },
+        {
+          "filename": "IE-en/NER/mit-movie/.DS_Store",
+          "size_bytes": 6148
+        },
+        {
+          "filename": "IE-en/NER/mit-movie/schema.json",
+          "size_bytes": 133
+        },
+        {
+          "filename": "IE-en/NER/mit-movie/test.json",
+          "size_bytes": 590047
+        },
+        {
+          "filename": "IE-en/NER/mit-movie/train.json",
+          "size_bytes": 2348822
+        },
+        {
+          "filename": "IE-en/NER/mit-restaurant/.DS_Store",
+          "size_bytes": 6148
+        },
+        {
+          "filename": "IE-en/NER/mit-restaurant/schema.json",
+          "size_bytes": 96
+        },
+        {
+          "filename": "IE-en/NER/mit-restaurant/test.json",
+          "size_bytes": 354404
+        },
+        {
+          "filename": "IE-en/NER/mit-restaurant/train.json",
+          "size_bytes": 1739800
+        },
+        {
+          "filename": "IE-en/NER/ncbi/dev.json",
+          "size_bytes": 232874
+        },
+        {
+          "filename": "IE-en/NER/ncbi/schema.json",
+          "size_bytes": 18
+        },
+        {
+          "filename": "IE-en/NER/ncbi/test.json",
+          "size_bytes": 247523
+        },
+        {
+          "filename": "IE-en/NER/ncbi/train.json",
+          "size_bytes": 1370216
+        },
+        {
+          "filename": "IE-en/RE/ADE_corpus/dev.json",
+          "size_bytes": 171851
+        },
+        {
+          "filename": "IE-en/RE/ADE_corpus/schema.json",
+          "size_bytes": 25
+        },
+        {
+          "filename": "IE-en/RE/ADE_corpus/test.json",
+          "size_bytes": 175742
+        },
+        {
+          "filename": "IE-en/RE/ADE_corpus/train.json",
+          "size_bytes": 1440071
+        },
+        {
+          "filename": "IE-en/RE/GIDS/dev.json",
+          "size_bytes": 836763
+        },
+        {
+          "filename": "IE-en/RE/GIDS/schema.json",
+          "size_bytes": 88
+        },
+        {
+          "filename": "IE-en/RE/GIDS/test.json",
+          "size_bytes": 2568283
+        },
+        {
+          "filename": "IE-en/RE/GIDS/train.json",
+          "size_bytes": 5074341
+        },
+        {
+          "filename": "IE-en/RE/NYT11/dev.json",
+          "size_bytes": 93315
+        },
+        {
+          "filename": "IE-en/RE/NYT11/schema.json",
+          "size_bytes": 252
+        },
+        {
+          "filename": "IE-en/RE/NYT11/test.json",
+          "size_bytes": 147033
+        },
+        {
+          "filename": "IE-en/RE/NYT11/train.json",
+          "size_bytes": 26703593
+        },
+        {
+          "filename": "IE-en/RE/New-York-Times-RE/dev.json",
+          "size_bytes": 2686891
+        },
+        {
+          "filename": "IE-en/RE/New-York-Times-RE/schema.json",
+          "size_bytes": 557
+        },
+        {
+          "filename": "IE-en/RE/New-York-Times-RE/test.json",
+          "size_bytes": 2716600
+        },
+        {
+          "filename": "IE-en/RE/New-York-Times-RE/train.json",
+          "size_bytes": 29239180
+        },
+        {
+          "filename": "IE-en/RE/SciERC/dev.json",
+          "size_bytes": 117228
+        },
+        {
+          "filename": "IE-en/RE/SciERC/schema.json",
+          "size_bytes": 100
+        },
+        {
+          "filename": "IE-en/RE/SciERC/test.json",
+          "size_bytes": 249023
+        },
+        {
+          "filename": "IE-en/RE/SciERC/train.json",
+          "size_bytes": 832635
+        },
+        {
+          "filename": "IE-en/RE/conll04/dev.json",
+          "size_bytes": 37022
+        },
+        {
+          "filename": "IE-en/RE/conll04/schema.json",
+          "size_bytes": 169
+        },
+        {
+          "filename": "IE-en/RE/conll04/test.json",
+          "size_bytes": 100362
+        },
+        {
+          "filename": "IE-en/RE/conll04/train.json",
+          "size_bytes": 347729
+        },
+        {
+          "filename": "IE-en/RE/fewrel_0/dev.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/RE/fewrel_0/schema.json",
+          "size_bytes": 84
+        },
+        {
+          "filename": "IE-en/RE/fewrel_0/test.json",
+          "size_bytes": 1106386
+        },
+        {
+          "filename": "IE-en/RE/fewrel_0/train.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/RE/fewrel_1/dev.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/RE/fewrel_1/schema.json",
+          "size_bytes": 128
+        },
+        {
+          "filename": "IE-en/RE/fewrel_1/test.json",
+          "size_bytes": 1133621
+        },
+        {
+          "filename": "IE-en/RE/fewrel_1/train.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/RE/fewrel_2/dev.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/RE/fewrel_2/schema.json",
+          "size_bytes": 104
+        },
+        {
+          "filename": "IE-en/RE/fewrel_2/test.json",
+          "size_bytes": 1127740
+        },
+        {
+          "filename": "IE-en/RE/fewrel_2/train.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/RE/fewrel_3/dev.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/RE/fewrel_3/schema.json",
+          "size_bytes": 95
+        },
+        {
+          "filename": "IE-en/RE/fewrel_3/test.json",
+          "size_bytes": 1108359
+        },
+        {
+          "filename": "IE-en/RE/fewrel_3/train.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/RE/fewrel_4/dev.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/RE/fewrel_4/schema.json",
+          "size_bytes": 117
+        },
+        {
+          "filename": "IE-en/RE/fewrel_4/test.json",
+          "size_bytes": 1153839
+        },
+        {
+          "filename": "IE-en/RE/fewrel_4/train.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/RE/kbp37/dev.json",
+          "size_bytes": 672553
+        },
+        {
+          "filename": "IE-en/RE/kbp37/schema.json",
+          "size_bytes": 357
+        },
+        {
+          "filename": "IE-en/RE/kbp37/test.json",
+          "size_bytes": 1323258
+        },
+        {
+          "filename": "IE-en/RE/kbp37/train.json",
+          "size_bytes": 6205994
+        },
+        {
+          "filename": "IE-en/RE/semval-RE/dev.json",
+          "size_bytes": 440481
+        },
+        {
+          "filename": "IE-en/RE/semval-RE/schema.json",
+          "size_bytes": 189
+        },
+        {
+          "filename": "IE-en/RE/semval-RE/test.json",
+          "size_bytes": 800830
+        },
+        {
+          "filename": "IE-en/RE/semval-RE/train.json",
+          "size_bytes": 1916217
+        },
+        {
+          "filename": "IE-en/RE/wiki_0/dev.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/RE/wiki_0/schema.json",
+          "size_bytes": 108
+        },
+        {
+          "filename": "IE-en/RE/wiki_0/test.json",
+          "size_bytes": 1626074
+        },
+        {
+          "filename": "IE-en/RE/wiki_0/train.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/RE/wiki_1/dev.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/RE/wiki_1/schema.json",
+          "size_bytes": 109
+        },
+        {
+          "filename": "IE-en/RE/wiki_1/test.json",
+          "size_bytes": 1406534
+        },
+        {
+          "filename": "IE-en/RE/wiki_1/train.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/RE/wiki_2/dev.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/RE/wiki_2/schema.json",
+          "size_bytes": 69
+        },
+        {
+          "filename": "IE-en/RE/wiki_2/test.json",
+          "size_bytes": 982306
+        },
+        {
+          "filename": "IE-en/RE/wiki_2/train.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/RE/wiki_3/dev.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/RE/wiki_3/schema.json",
+          "size_bytes": 69
+        },
+        {
+          "filename": "IE-en/RE/wiki_3/test.json",
+          "size_bytes": 1530072
+        },
+        {
+          "filename": "IE-en/RE/wiki_3/train.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/RE/wiki_4/dev.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-en/RE/wiki_4/schema.json",
+          "size_bytes": 93
+        },
+        {
+          "filename": "IE-en/RE/wiki_4/test.json",
+          "size_bytes": 1711561
+        },
+        {
+          "filename": "IE-en/RE/wiki_4/train.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-zh/EE/.DS_Store",
+          "size_bytes": 6148
+        },
+        {
+          "filename": "IE-zh/EE/DuEE-fin/dev.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-zh/EE/DuEE-fin/schema.json",
+          "size_bytes": 3107
+        },
+        {
+          "filename": "IE-zh/EE/DuEE-fin/test.json",
+          "size_bytes": 1019171
+        },
+        {
+          "filename": "IE-zh/EE/DuEE-fin/train.json",
+          "size_bytes": 6028022
+        },
+        {
+          "filename": "IE-zh/EE/DuEE1.0/dev.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-zh/EE/DuEE1.0/schema.json",
+          "size_bytes": 7604
+        },
+        {
+          "filename": "IE-zh/EE/DuEE1.0/test.json",
+          "size_bytes": 646884
+        },
+        {
+          "filename": "IE-zh/EE/DuEE1.0/train.json",
+          "size_bytes": 5069337
+        },
+        {
+          "filename": "IE-zh/EE/FewFC/dev.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-zh/EE/FewFC/schema.json",
+          "size_bytes": 1191
+        },
+        {
+          "filename": "IE-zh/EE/FewFC/test.json",
+          "size_bytes": 1550369
+        },
+        {
+          "filename": "IE-zh/EE/FewFC/train.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-zh/EE/ccf_law/dev.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-zh/EE/ccf_law/schema.json",
+          "size_bytes": 831
+        },
+        {
+          "filename": "IE-zh/EE/ccf_law/test.json",
+          "size_bytes": 1751439
+        },
+        {
+          "filename": "IE-zh/EE/ccf_law/train.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-zh/NER/.DS_Store",
+          "size_bytes": 6148
+        },
+        {
+          "filename": "IE-zh/NER/MSRA/dev.json",
+          "size_bytes": 1264329
+        },
+        {
+          "filename": "IE-zh/NER/MSRA/schema.json",
+          "size_bytes": 49
+        },
+        {
+          "filename": "IE-zh/NER/MSRA/test.json",
+          "size_bytes": 997076
+        },
+        {
+          "filename": "IE-zh/NER/MSRA/train.json",
+          "size_bytes": 11227771
+        },
+        {
+          "filename": "IE-zh/NER/WEIBONER/dev.json",
+          "size_bytes": 64348
+        },
+        {
+          "filename": "IE-zh/NER/WEIBONER/schema.json",
+          "size_bytes": 53
+        },
+        {
+          "filename": "IE-zh/NER/WEIBONER/test.json",
+          "size_bytes": 64847
+        },
+        {
+          "filename": "IE-zh/NER/WEIBONER/train.json",
+          "size_bytes": 291863
+        },
+        {
+          "filename": "IE-zh/NER/boson/dev.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-zh/NER/boson/schema.json",
+          "size_bytes": 67
+        },
+        {
+          "filename": "IE-zh/NER/boson/test.json",
+          "size_bytes": 207058
+        },
+        {
+          "filename": "IE-zh/NER/boson/train.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-zh/NER/clue/dev.json",
+          "size_bytes": 282930
+        },
+        {
+          "filename": "IE-zh/NER/clue/schema.json",
+          "size_bytes": 113
+        },
+        {
+          "filename": "IE-zh/NER/clue/test.json",
+          "size_bytes": 356278
+        },
+        {
+          "filename": "IE-zh/NER/clue/train.json",
+          "size_bytes": 2541939
+        },
+        {
+          "filename": "IE-zh/NER/resume_ner/dev.json",
+          "size_bytes": 106672
+        },
+        {
+          "filename": "IE-zh/NER/resume_ner/schema.json",
+          "size_bytes": 87
+        },
+        {
+          "filename": "IE-zh/NER/resume_ner/test.json",
+          "size_bytes": 116132
+        },
+        {
+          "filename": "IE-zh/NER/resume_ner/train.json",
+          "size_bytes": 945774
+        },
+        {
+          "filename": "IE-zh/RE/.DS_Store",
+          "size_bytes": 6148
+        },
+        {
+          "filename": "IE-zh/RE/CMeIE/schema.json",
+          "size_bytes": 2848
+        },
+        {
+          "filename": "IE-zh/RE/CMeIE/test.json",
+          "size_bytes": 3086881
+        },
+        {
+          "filename": "IE-zh/RE/CMeIE/train.json",
+          "size_bytes": 12344056
+        },
+        {
+          "filename": "IE-zh/RE/COAE2016/dev.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-zh/RE/COAE2016/schema.json",
+          "size_bytes": 257
+        },
+        {
+          "filename": "IE-zh/RE/COAE2016/test.json",
+          "size_bytes": 261262
+        },
+        {
+          "filename": "IE-zh/RE/COAE2016/train.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-zh/RE/DuIE2.0/schema.json",
+          "size_bytes": 1972
+        },
+        {
+          "filename": "IE-zh/RE/DuIE2.0/test.json",
+          "size_bytes": 9421530
+        },
+        {
+          "filename": "IE-zh/RE/DuIE2.0/train.json",
+          "size_bytes": 77761575
+        },
+        {
+          "filename": "IE-zh/RE/IPRE/dev.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-zh/RE/IPRE/schema.json",
+          "size_bytes": 779
+        },
+        {
+          "filename": "IE-zh/RE/IPRE/test.json",
+          "size_bytes": 789491
+        },
+        {
+          "filename": "IE-zh/RE/IPRE/train.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-zh/RE/SKE2020/dev.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "IE-zh/RE/SKE2020/schema.json",
+          "size_bytes": 1979
+        },
+        {
+          "filename": "IE-zh/RE/SKE2020/test.json",
+          "size_bytes": 1565079
+        },
+        {
+          "filename": "IE-zh/RE/SKE2020/train.json",
+          "size_bytes": 0
+        },
+        {
+          "filename": "README.md",
+          "size_bytes": 19503
+        },
+        {
+          "filename": "README_ZH.md",
+          "size_bytes": 18462
+        },
+        {
+          "filename": "assets/iepile.jpg",
+          "size_bytes": 455017
+        },
+        {
+          "filename": "assets/statistic.jpg",
+          "size_bytes": 263388
+        },
+        {
+          "filename": "assets/supervision_ee.jpg",
+          "size_bytes": 204237
+        },
+        {
+          "filename": "assets/supervision_ner.jpg",
+          "size_bytes": 300903
+        },
+        {
+          "filename": "assets/supervision_re.jpg",
+          "size_bytes": 188273
+        },
+        {
+          "filename": "assets/zero_en.jpg",
+          "size_bytes": 272096
+        },
+        {
+          "filename": "assets/zero_zh.jpg",
+          "size_bytes": 238082
+        },
+        {
+          "filename": "dev.json",
+          "size_bytes": 28931427
+        },
+        {
+          "filename": "train.json",
+          "size_bytes": 1443409761
+        }
+      ],
+      "file_count": 279,
+      "readme_path": "data/raw/public_audit/zjunlp__iepile/README.md",
+      "readme_sha256": "c82ba46dc178105934c42aeda4d8bbdcd9aa09c82190b4a42d28cae8b49cb0f6",
+      "training_data_downloaded": false,
+      "training_enabled": false,
+      "commercial_use_approved": false
+    }
+  ],
+  "external_sources": [
+    {
+      "dataset": "OCNLI",
+      "official_url": "https://github.com/CLUEbenchmark/OCNLI",
+      "declared_license": "CC BY-NC 2.0",
+      "task": "Chinese natural language inference",
+      "review_status": "NONCOMMERCIAL_RESTRICTED",
+      "local_download_verified": false,
+      "training_enabled": false
+    },
+    {
+      "dataset": "ContractNLI",
+      "official_url": "https://stanfordnlp.github.io/contract-nli/",
+      "declared_license": "CC BY 4.0",
+      "task": "Document NLI and evidence identification",
+      "review_status": "MANUAL_TERMS_REVIEW_REQUIRED",
+      "local_download_verified": false,
+      "training_enabled": false
+    }
+  ],
+  "huggingface_accessible": 3,
+  "huggingface_total": 3,
+  "training_enabled_count": 0,
+  "training_started": false,
+  "status": "AUDIT_COMPLETED"
+}

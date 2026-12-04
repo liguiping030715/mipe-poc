@@ -1,0 +1,434 @@
+[
+  {
+    "document_id": "IMG-001",
+    "project_id": "PROJECT-DEMO-001",
+    "filename": "db01_encryption_enabled.png",
+    "file_type": "png",
+    "size_bytes": 57818,
+    "sha256": "35563b3ef6c50ed687ff71d764b3a11eb29bf9dae7d73e9db09b4b8db21c5474",
+    "width": 1200,
+    "height": 650,
+    "parser": "RapidOCR",
+    "parse_status": "PARSED",
+    "parse_seconds": 0.7525,
+    "verified": false,
+    "warnings": [],
+    "block_count": 6,
+    "blocks": [
+      {
+        "block_id": "IMG-001-B0001",
+        "location": "Image:(37,24,421,71)",
+        "kind": "ocr_text",
+        "content": "数据库安全管理系统",
+        "confidence": 0.99974,
+        "polygon": [
+          [
+            37,
+            24
+          ],
+          [
+            421,
+            24
+          ],
+          [
+            421,
+            71
+          ],
+          [
+            37,
+            71
+          ]
+        ],
+        "bbox": [
+          37,
+          24,
+          421,
+          71
+        ],
+        "low_confidence": false,
+        "verified": false
+      },
+      {
+        "block_id": "IMG-001-B0002",
+        "location": "Image:(51,142,357,189)",
+        "kind": "ocr_text",
+        "content": "对象编号：DB-01",
+        "confidence": 0.99985,
+        "polygon": [
+          [
+            51,
+            145
+          ],
+          [
+            357,
+            142
+          ],
+          [
+            357,
+            186
+          ],
+          [
+            51,
+            189
+          ]
+        ],
+        "bbox": [
+          51,
+          142,
+          357,
+          189
+        ],
+        "low_confidence": false,
+        "verified": false
+      },
+      {
+        "block_id": "IMG-001-B0003",
+        "location": "Image:(53,231,437,275)",
+        "kind": "ocr_text",
+        "content": "存储加密状态：已启用",
+        "confidence": 0.99981,
+        "polygon": [
+          [
+            53,
+            231
+          ],
+          [
+            437,
+            231
+          ],
+          [
+            437,
+            275
+          ],
+          [
+            53,
+            275
+          ]
+        ],
+        "bbox": [
+          53,
+          231,
+          437,
+          275
+        ],
+        "low_confidence": false,
+        "verified": false
+      },
+      {
+        "block_id": "IMG-001-B0004",
+        "location": "Image:(54,316,329,358)",
+        "kind": "ocr_text",
+        "content": "密码算法：SM4",
+        "confidence": 0.99986,
+        "polygon": [
+          [
+            54,
+            316
+          ],
+          [
+            329,
+            316
+          ],
+          [
+            329,
+            358
+          ],
+          [
+            54,
+            358
+          ]
+        ],
+        "bbox": [
+          54,
+          316,
+          329,
+          358
+        ],
+        "low_confidence": false,
+        "verified": false
+      },
+      {
+        "block_id": "IMG-001-B0005",
+        "location": "Image:(53,401,477,444)",
+        "kind": "ocr_text",
+        "content": "配置来源：模拟测试环境",
+        "confidence": 0.99977,
+        "polygon": [
+          [
+            53,
+            401
+          ],
+          [
+            477,
+            401
+          ],
+          [
+            477,
+            444
+          ],
+          [
+            53,
+            444
+          ]
+        ],
+        "bbox": [
+          53,
+          401,
+          477,
+          444
+        ],
+        "low_confidence": false,
+        "verified": false
+      },
+      {
+        "block_id": "IMG-001-B0006",
+        "location": "Image:(54,488,438,528)",
+        "kind": "ocr_text",
+        "content": "本截图仅用于工程验证",
+        "confidence": 0.99998,
+        "polygon": [
+          [
+            54,
+            488
+          ],
+          [
+            438,
+            488
+          ],
+          [
+            438,
+            528
+          ],
+          [
+            54,
+            528
+          ]
+        ],
+        "bbox": [
+          54,
+          488,
+          438,
+          528
+        ],
+        "low_confidence": false,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "document_id": "IMG-002",
+    "project_id": "PROJECT-DEMO-001",
+    "filename": "db04_encryption_disabled.png",
+    "file_type": "png",
+    "size_bytes": 57419,
+    "sha256": "3bf41acd8b5ac7d7719d9ba91416224d4ec63fd413cd16deef19e96822785c1a",
+    "width": 1200,
+    "height": 650,
+    "parser": "RapidOCR",
+    "parse_status": "PARSED",
+    "parse_seconds": 0.6014,
+    "verified": false,
+    "warnings": [],
+    "block_count": 6,
+    "blocks": [
+      {
+        "block_id": "IMG-002-B0001",
+        "location": "Image:(37,25,421,72)",
+        "kind": "ocr_text",
+        "content": "数据库安全管理系统",
+        "confidence": 0.9997,
+        "polygon": [
+          [
+            37,
+            25
+          ],
+          [
+            421,
+            25
+          ],
+          [
+            421,
+            72
+          ],
+          [
+            37,
+            72
+          ]
+        ],
+        "bbox": [
+          37,
+          25,
+          421,
+          72
+        ],
+        "low_confidence": false,
+        "verified": false
+      },
+      {
+        "block_id": "IMG-002-B0002",
+        "location": "Image:(51,142,364,189)",
+        "kind": "ocr_text",
+        "content": "对象编号：DB-04",
+        "confidence": 0.99985,
+        "polygon": [
+          [
+            51,
+            145
+          ],
+          [
+            363,
+            142
+          ],
+          [
+            364,
+            186
+          ],
+          [
+            51,
+            189
+          ]
+        ],
+        "bbox": [
+          51,
+          142,
+          364,
+          189
+        ],
+        "low_confidence": false,
+        "verified": false
+      },
+      {
+        "block_id": "IMG-002-B0003",
+        "location": "Image:(52,229,437,275)",
+        "kind": "ocr_text",
+        "content": "存储加密状态：未启用",
+        "confidence": 0.99988,
+        "polygon": [
+          [
+            52,
+            229
+          ],
+          [
+            437,
+            231
+          ],
+          [
+            436,
+            275
+          ],
+          [
+            52,
+            273
+          ]
+        ],
+        "bbox": [
+          52,
+          229,
+          437,
+          275
+        ],
+        "low_confidence": false,
+        "verified": false
+      },
+      {
+        "block_id": "IMG-002-B0004",
+        "location": "Image:(53,315,288,359)",
+        "kind": "ocr_text",
+        "content": "密码算法：无",
+        "confidence": 0.99987,
+        "polygon": [
+          [
+            53,
+            315
+          ],
+          [
+            288,
+            315
+          ],
+          [
+            288,
+            359
+          ],
+          [
+            53,
+            359
+          ]
+        ],
+        "bbox": [
+          53,
+          315,
+          288,
+          359
+        ],
+        "low_confidence": false,
+        "verified": false
+      },
+      {
+        "block_id": "IMG-002-B0005",
+        "location": "Image:(53,401,476,444)",
+        "kind": "ocr_text",
+        "content": "配置来源：模拟测试环境",
+        "confidence": 0.99976,
+        "polygon": [
+          [
+            53,
+            401
+          ],
+          [
+            476,
+            401
+          ],
+          [
+            476,
+            444
+          ],
+          [
+            53,
+            444
+          ]
+        ],
+        "bbox": [
+          53,
+          401,
+          476,
+          444
+        ],
+        "low_confidence": false,
+        "verified": false
+      },
+      {
+        "block_id": "IMG-002-B0006",
+        "location": "Image:(54,488,438,528)",
+        "kind": "ocr_text",
+        "content": "本截图仅用于工程验证",
+        "confidence": 0.99998,
+        "polygon": [
+          [
+            54,
+            488
+          ],
+          [
+            438,
+            488
+          ],
+          [
+            438,
+            528
+          ],
+          [
+            54,
+            528
+          ]
+        ],
+        "bbox": [
+          54,
+          488,
+          438,
+          528
+        ],
+        "low_confidence": false,
+        "verified": false
+      }
+    ]
+  }
+]

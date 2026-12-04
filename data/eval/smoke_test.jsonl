@@ -1,0 +1,4 @@
+{"id": "eval_001", "question": "数字签名是否天然提供数据保密性？", "choices": {"A": "是", "B": "否"}, "answer": "B", "category": "数字签名", "source_id": "eval_knowledge_001"}
+{"id": "eval_002", "question": "密码学安全随机数能否使用固定常量替代？", "choices": {"A": "不能", "B": "可以"}, "answer": "A", "category": "随机数", "source_id": "eval_knowledge_002"}
+{"id": "eval_003", "question": "编码与加密是否属于完全相同的操作？", "choices": {"A": "是", "B": "否"}, "answer": "B", "category": "密码基础", "source_id": "eval_knowledge_003"}
+{"id": "eval_004", "question": "数字证书是否可以用于建立身份与公钥之间的关联？", "choices": {"A": "可以", "B": "不可以"}, "answer": "A", "category": "数字证书", "source_id": "eval_knowledge_004"}

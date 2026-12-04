@@ -1,0 +1,150 @@
+{
+  "experiment": "P4",
+  "stage": "CPT",
+  "input_model": "models/base/Qwen3-0.6B",
+  "output_model": "models/merged/M1",
+  "adapter_path": "models/checkpoints/M1_cpt_adapter",
+  "dataset": "data/cpt/smoke_train.jsonl",
+  "dataset_sha256": "fb24b8262c282f60ca3db943b72c7e7cf7eb4509b6d68df9edeaea06539586a7",
+  "dataset_samples": 8,
+  "dataset_tokens_including_eos": 156,
+  "epochs": 2,
+  "learning_rate": 0.0002,
+  "training_steps": 16,
+  "updated_lora_tensors": 112,
+  "merged_changed_tensors": 56,
+  "training_seconds": 3.832,
+  "peak_allocated_mib": 1216.19,
+  "peak_reserved_mib": 1274.0,
+  "history": [
+    {
+      "epoch": 1,
+      "step": 1,
+      "sample_id": "cpt_0004",
+      "sequence_length": 15,
+      "loss": 6.021636009216309,
+      "grad_norm": 4.938305854797363
+    },
+    {
+      "epoch": 1,
+      "step": 2,
+      "sample_id": "cpt_0005",
+      "sequence_length": 19,
+      "loss": 5.311426639556885,
+      "grad_norm": 4.1208577156066895
+    },
+    {
+      "epoch": 1,
+      "step": 3,
+      "sample_id": "cpt_0007",
+      "sequence_length": 17,
+      "loss": 6.144510269165039,
+      "grad_norm": 3.7385060787200928
+    },
+    {
+      "epoch": 1,
+      "step": 4,
+      "sample_id": "cpt_0008",
+      "sequence_length": 20,
+      "loss": 5.1996917724609375,
+      "grad_norm": 4.4653849601745605
+    },
+    {
+      "epoch": 1,
+      "step": 5,
+      "sample_id": "cpt_0003",
+      "sequence_length": 23,
+      "loss": 3.0857558250427246,
+      "grad_norm": 9.069120407104492
+    },
+    {
+      "epoch": 1,
+      "step": 6,
+      "sample_id": "cpt_0006",
+      "sequence_length": 23,
+      "loss": 5.435764789581299,
+      "grad_norm": 3.9676167964935303
+    },
+    {
+      "epoch": 1,
+      "step": 7,
+      "sample_id": "cpt_0001",
+      "sequence_length": 21,
+      "loss": 2.9895615577697754,
+      "grad_norm": 3.7034497261047363
+    },
+    {
+      "epoch": 1,
+      "step": 8,
+      "sample_id": "cpt_0002",
+      "sequence_length": 18,
+      "loss": 4.263797760009766,
+      "grad_norm": 5.479745864868164
+    },
+    {
+      "epoch": 2,
+      "step": 9,
+      "sample_id": "cpt_0004",
+      "sequence_length": 15,
+      "loss": 4.959763526916504,
+      "grad_norm": 4.887980937957764
+    },
+    {
+      "epoch": 2,
+      "step": 10,
+      "sample_id": "cpt_0008",
+      "sequence_length": 20,
+      "loss": 4.5460381507873535,
+      "grad_norm": 4.85674524307251
+    },
+    {
+      "epoch": 2,
+      "step": 11,
+      "sample_id": "cpt_0003",
+      "sequence_length": 23,
+      "loss": 2.4971137046813965,
+      "grad_norm": 3.6046292781829834
+    },
+    {
+      "epoch": 2,
+      "step": 12,
+      "sample_id": "cpt_0001",
+      "sequence_length": 21,
+      "loss": 2.58483624458313,
+      "grad_norm": 3.6466333866119385
+    },
+    {
+      "epoch": 2,
+      "step": 13,
+      "sample_id": "cpt_0005",
+      "sequence_length": 19,
+      "loss": 4.3411359786987305,
+      "grad_norm": 4.430392742156982
+    },
+    {
+      "epoch": 2,
+      "step": 14,
+      "sample_id": "cpt_0007",
+      "sequence_length": 17,
+      "loss": 5.2982635498046875,
+      "grad_norm": 4.512252330780029
+    },
+    {
+      "epoch": 2,
+      "step": 15,
+      "sample_id": "cpt_0006",
+      "sequence_length": 23,
+      "loss": 4.590503215789795,
+      "grad_norm": 5.011876583099365
+    },
+    {
+      "epoch": 2,
+      "step": 16,
+      "sample_id": "cpt_0002",
+      "sequence_length": 18,
+      "loss": 3.352818012237549,
+      "grad_norm": 5.843454837799072
+    }
+  ],
+  "status": "PASS"
+}

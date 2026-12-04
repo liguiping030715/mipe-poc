@@ -1,0 +1,146 @@
+[
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "UPLOAD-001",
+    "filename": "new_database_config.xlsx",
+    "file_sha256": "6dd4be13fc904a9074c8fd92520ecace0c2fe349e889a80ded70ce1b0f38dc58",
+    "object_id": "DB-01",
+    "field": "encryption_enabled",
+    "value": true,
+    "semantic_type": "CONFIG_DECLARATION",
+    "source_blocks": [
+      {
+        "block_id": "UPLOAD-001-B0004",
+        "location": "Sheet:Database!A2",
+        "content": "DB-01"
+      },
+      {
+        "block_id": "UPLOAD-001-B0005",
+        "location": "Sheet:Database!B2",
+        "content": "True"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "3b5ef70fbbab084f5e9a3a16b02cf909990f6669def0715d06c625d21bc5f278"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "UPLOAD-001",
+    "filename": "new_database_config.xlsx",
+    "file_sha256": "6dd4be13fc904a9074c8fd92520ecace0c2fe349e889a80ded70ce1b0f38dc58",
+    "object_id": "DB-01",
+    "field": "algorithm_name",
+    "value": "SM4",
+    "semantic_type": "CONFIG_DECLARATION",
+    "source_blocks": [
+      {
+        "block_id": "UPLOAD-001-B0004",
+        "location": "Sheet:Database!A2",
+        "content": "DB-01"
+      },
+      {
+        "block_id": "UPLOAD-001-B0006",
+        "location": "Sheet:Database!C2",
+        "content": "SM4"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "c11bbd22181c78bf98cd48cbded7772ba04f46b6e231d11faa33344e5ad565dd"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "UPLOAD-001",
+    "filename": "new_database_config.xlsx",
+    "file_sha256": "6dd4be13fc904a9074c8fd92520ecace0c2fe349e889a80ded70ce1b0f38dc58",
+    "object_id": "DB-02",
+    "field": "encryption_enabled",
+    "value": false,
+    "semantic_type": "CONFIG_DECLARATION",
+    "source_blocks": [
+      {
+        "block_id": "UPLOAD-001-B0007",
+        "location": "Sheet:Database!A3",
+        "content": "DB-02"
+      },
+      {
+        "block_id": "UPLOAD-001-B0008",
+        "location": "Sheet:Database!B3",
+        "content": "False"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "30ddaef904c6627372b0b8302ea952635e22fd36dce1d90e3ae17741a969b237"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "UPLOAD-001",
+    "filename": "new_database_config.xlsx",
+    "file_sha256": "6dd4be13fc904a9074c8fd92520ecace0c2fe349e889a80ded70ce1b0f38dc58",
+    "object_id": "DB-03",
+    "field": "encryption_enabled",
+    "value": false,
+    "semantic_type": "CONFIG_DECLARATION",
+    "source_blocks": [
+      {
+        "block_id": "UPLOAD-001-B0009",
+        "location": "Sheet:Database!A4",
+        "content": "DB-03"
+      },
+      {
+        "block_id": "UPLOAD-001-B0010",
+        "location": "Sheet:Database!B4",
+        "content": "False"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "b0cd7dcc32fad70d70486daa16005ca3c6959a357e64f026935ee417f767c562"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "UPLOAD-001",
+    "filename": "new_database_config.xlsx",
+    "file_sha256": "6dd4be13fc904a9074c8fd92520ecace0c2fe349e889a80ded70ce1b0f38dc58",
+    "object_id": "DB-04",
+    "field": "encryption_enabled",
+    "value": true,
+    "semantic_type": "CONFIG_DECLARATION",
+    "source_blocks": [
+      {
+        "block_id": "UPLOAD-001-B0011",
+        "location": "Sheet:Database!A5",
+        "content": "DB-04"
+      },
+      {
+        "block_id": "UPLOAD-001-B0012",
+        "location": "Sheet:Database!B5",
+        "content": "True"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "a4385f4d27d17d1edcd63e8660b8d6d576a3fd18e866094d0389c3ab6acc7267"
+  },
+  {
+    "project_id": "PROJECT-DEMO-001",
+    "document_id": "UPLOAD-001",
+    "filename": "new_database_config.xlsx",
+    "file_sha256": "6dd4be13fc904a9074c8fd92520ecace0c2fe349e889a80ded70ce1b0f38dc58",
+    "object_id": "DB-04",
+    "field": "algorithm_name",
+    "value": "AES",
+    "semantic_type": "CONFIG_DECLARATION",
+    "source_blocks": [
+      {
+        "block_id": "UPLOAD-001-B0011",
+        "location": "Sheet:Database!A5",
+        "content": "DB-04"
+      },
+      {
+        "block_id": "UPLOAD-001-B0013",
+        "location": "Sheet:Database!C5",
+        "content": "AES"
+      }
+    ],
+    "verified": false,
+    "candidate_id": "a5b8b3bfd98b9df2a2dfbf16c294e50ca8b26b1372987469c573e70f0cb997e5"
+  }
+]
